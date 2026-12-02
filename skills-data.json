@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T18:13:43.872Z",
+  "fetchedAt": "2026-12-02T23:29:37.353Z",
   "count": 35,
   "items": [
     {
@@ -7,10 +7,10 @@
       "fullName": "agentskills/agentskills",
       "description": "Specification and documentation for Agent Skills",
       "url": "https://github.com/agentskills/agentskills",
-      "stars": 27806,
-      "forks": 2104,
+      "stars": 27832,
+      "forks": 2108,
       "openIssues": 134,
-      "watchers": 27806,
+      "watchers": 27832,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -25,21 +25,21 @@
         "official",
         "agent-skills"
       ],
-      "updatedAt": "2026-12-01T18:04:17Z",
+      "updatedAt": "2026-12-02T21:43:49Z",
       "pushedAt": "2026-11-04T19:47:27Z",
       "archived": false,
       "homepage": "https://agentskills.io",
-      "lastFetchedAt": "2026-12-01T18:13:13.247Z"
+      "lastFetchedAt": "2026-12-02T23:29:08.341Z"
     },
     {
       "name": "skills",
       "fullName": "vercel-labs/skills",
       "description": "The open agent skills tool - npx skills",
       "url": "https://github.com/vercel-labs/skills",
-      "stars": 41592,
-      "forks": 3705,
-      "openIssues": 820,
-      "watchers": 41592,
+      "stars": 42006,
+      "forks": 3741,
+      "openIssues": 805,
+      "watchers": 42006,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -53,21 +53,21 @@
         "installer",
         "popular"
       ],
-      "updatedAt": "2026-12-01T17:57:59Z",
-      "pushedAt": "2026-12-01T08:02:05Z",
+      "updatedAt": "2026-12-02T23:22:12Z",
+      "pushedAt": "2026-12-02T06:40:10Z",
       "archived": false,
       "homepage": "https://skills.sh",
-      "lastFetchedAt": "2026-12-01T18:13:14.090Z"
+      "lastFetchedAt": "2026-12-02T23:29:09.281Z"
     },
     {
       "name": "SkillSpector",
       "fullName": "NVIDIA/SkillSpector",
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "url": "https://github.com/NVIDIA/SkillSpector",
-      "stars": 28417,
-      "forks": 2556,
-      "openIssues": 191,
-      "watchers": 28417,
+      "stars": 28588,
+      "forks": 2572,
+      "openIssues": 203,
+      "watchers": 28588,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -104,21 +104,21 @@
         "security-workflow",
         "supply-chain-security"
       ],
-      "updatedAt": "2026-12-01T18:12:21Z",
-      "pushedAt": "2026-11-29T12:22:43Z",
+      "updatedAt": "2026-12-02T23:24:04Z",
+      "pushedAt": "2026-12-02T20:32:49Z",
       "archived": false,
       "homepage": "https://docs.nvidia.com/skills/scanning-agent-skills",
-      "lastFetchedAt": "2026-12-01T18:13:15.082Z"
+      "lastFetchedAt": "2026-12-02T23:29:10.209Z"
     },
     {
       "name": "SkillOpt",
       "fullName": "microsoft/SkillOpt",
       "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
       "url": "https://github.com/microsoft/SkillOpt",
-      "stars": 19488,
-      "forks": 1857,
-      "openIssues": 104,
-      "watchers": 19488,
+      "stars": 19523,
+      "forks": 1861,
+      "openIssues": 111,
+      "watchers": 19523,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -128,30 +128,40 @@
       ],
       "githubTopics": [
         "agent-skills",
-        "self-evolving-agents"
+        "self-evolving-agents",
+        "agentopt",
+        "ai-agents",
+        "llm-agents",
+        "prompt-optimization",
+        "skill-learning"
       ],
       "topics": [
         "tooling",
         "optimization",
         "research",
         "agent-skills",
-        "self-evolving-agents"
+        "self-evolving-agents",
+        "agentopt",
+        "ai-agents",
+        "llm-agents",
+        "prompt-optimization",
+        "skill-learning"
       ],
-      "updatedAt": "2026-12-01T17:36:28Z",
-      "pushedAt": "2026-12-01T11:03:16Z",
+      "updatedAt": "2026-12-02T23:10:43Z",
+      "pushedAt": "2026-12-02T18:58:58Z",
       "archived": false,
       "homepage": "https://aka.ms/skillopt",
-      "lastFetchedAt": "2026-12-01T18:13:15.904Z"
+      "lastFetchedAt": "2026-12-02T23:29:11.050Z"
     },
     {
       "name": "Skill_Seekers",
       "fullName": "yusufkaraaslan/Skill_Seekers",
       "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
       "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
-      "stars": 15398,
-      "forks": 1578,
-      "openIssues": 59,
-      "watchers": 15398,
+      "stars": 15403,
+      "forks": 1579,
+      "openIssues": 60,
+      "watchers": 15403,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -200,21 +210,21 @@
         "github-scraper",
         "multi-source"
       ],
-      "updatedAt": "2026-12-01T16:58:31Z",
+      "updatedAt": "2026-12-02T16:00:14Z",
       "pushedAt": "2026-11-27T11:31:40Z",
       "archived": false,
       "homepage": "https://skillseekersweb.com/",
-      "lastFetchedAt": "2026-12-01T18:13:16.879Z"
+      "lastFetchedAt": "2026-12-02T23:29:11.931Z"
     },
     {
       "name": "skills",
       "fullName": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 203146,
-      "forks": 23779,
-      "openIssues": 1606,
-      "watchers": 203146,
+      "stars": 203635,
+      "forks": 23841,
+      "openIssues": 1592,
+      "watchers": 203635,
       "language": "Python",
       "license": "None",
       "manualTags": [
@@ -231,21 +241,21 @@
         "popular",
         "agent-skills"
       ],
-      "updatedAt": "2026-12-01T18:13:07Z",
-      "pushedAt": "2026-11-16T14:22:50Z",
+      "updatedAt": "2026-12-02T23:28:58Z",
+      "pushedAt": "2026-12-01T23:11:29Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:17.765Z"
+      "lastFetchedAt": "2026-12-02T23:29:12.834Z"
     },
     {
       "name": "claude-plugins-official",
       "fullName": "anthropics/claude-plugins-official",
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "url": "https://github.com/anthropics/claude-plugins-official",
-      "stars": 48889,
-      "forks": 5163,
-      "openIssues": 1352,
-      "watchers": 48889,
+      "stars": 49002,
+      "forks": 5181,
+      "openIssues": 1349,
+      "watchers": 49002,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -266,21 +276,21 @@
         "mcp",
         "skills"
       ],
-      "updatedAt": "2026-12-01T18:04:28Z",
-      "pushedAt": "2026-12-01T17:24:55Z",
+      "updatedAt": "2026-12-02T23:26:37Z",
+      "pushedAt": "2026-12-02T21:28:11Z",
       "archived": false,
       "homepage": "https://code.claude.com/docs/en/plugins",
-      "lastFetchedAt": "2026-12-01T18:13:18.568Z"
+      "lastFetchedAt": "2026-12-02T23:29:13.744Z"
     },
     {
       "name": "claude-cookbooks",
       "fullName": "anthropics/claude-cookbooks",
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "url": "https://github.com/anthropics/claude-cookbooks",
-      "stars": 55511,
-      "forks": 6774,
-      "openIssues": 404,
-      "watchers": 55511,
+      "stars": 55570,
+      "forks": 6779,
+      "openIssues": 403,
+      "watchers": 55570,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "manualTags": [
@@ -294,21 +304,21 @@
         "anthropic",
         "examples"
       ],
-      "updatedAt": "2026-12-01T17:36:01Z",
+      "updatedAt": "2026-12-02T23:27:01Z",
       "pushedAt": "2026-11-20T22:16:45Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:19.365Z"
+      "lastFetchedAt": "2026-12-02T23:29:14.539Z"
     },
     {
       "name": "skills",
       "fullName": "openai/skills",
       "description": "Skills Catalog for Codex",
       "url": "https://github.com/openai/skills",
-      "stars": 29257,
-      "forks": 2083,
+      "stars": 29281,
+      "forks": 2086,
       "openIssues": 301,
-      "watchers": 29257,
+      "watchers": 29281,
       "language": "Python",
       "license": "None",
       "manualTags": [
@@ -322,21 +332,21 @@
         "openai",
         "codex"
       ],
-      "updatedAt": "2026-12-01T17:59:23Z",
+      "updatedAt": "2026-12-02T20:50:14Z",
       "pushedAt": "2026-10-28T17:31:41Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:20.289Z"
+      "lastFetchedAt": "2026-12-02T23:29:15.406Z"
     },
     {
       "name": "skills",
       "fullName": "google/skills",
       "description": "Agent Skills for Google products and technologies",
       "url": "https://github.com/google/skills",
-      "stars": 25380,
-      "forks": 2099,
+      "stars": 25478,
+      "forks": 2107,
       "openIssues": 46,
-      "watchers": 25380,
+      "watchers": 25478,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -354,21 +364,21 @@
         "googlecloud",
         "skills"
       ],
-      "updatedAt": "2026-12-01T17:19:29Z",
-      "pushedAt": "2026-12-01T12:10:44Z",
+      "updatedAt": "2026-12-02T23:02:52Z",
+      "pushedAt": "2026-12-02T22:05:22Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:21.289Z"
+      "lastFetchedAt": "2026-12-02T23:29:16.302Z"
     },
     {
       "name": "skills",
       "fullName": "huggingface/skills",
       "description": "Give your agents the power of the Hugging Face ecosystem",
       "url": "https://github.com/huggingface/skills",
-      "stars": 11448,
-      "forks": 810,
-      "openIssues": 89,
-      "watchers": 11448,
+      "stars": 11464,
+      "forks": 814,
+      "openIssues": 88,
+      "watchers": 11464,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -382,21 +392,21 @@
         "huggingface",
         "ml"
       ],
-      "updatedAt": "2026-12-01T17:52:57Z",
-      "pushedAt": "2026-11-26T15:52:32Z",
+      "updatedAt": "2026-12-02T20:10:30Z",
+      "pushedAt": "2026-12-02T11:39:32Z",
       "archived": false,
       "homepage": "https://huggingface.co",
-      "lastFetchedAt": "2026-12-01T18:13:22.198Z"
+      "lastFetchedAt": "2026-12-02T23:29:17.133Z"
     },
     {
       "name": "agent-skills",
       "fullName": "vercel-labs/agent-skills",
       "description": "Vercel's official collection of agent skills",
       "url": "https://github.com/vercel-labs/agent-skills",
-      "stars": 35299,
-      "forks": 3082,
-      "openIssues": 204,
-      "watchers": 35299,
+      "stars": 35362,
+      "forks": 3089,
+      "openIssues": 206,
+      "watchers": 35362,
       "language": "JavaScript",
       "license": "None",
       "manualTags": [
@@ -410,21 +420,21 @@
         "vercel",
         "web"
       ],
-      "updatedAt": "2026-12-01T18:08:54Z",
+      "updatedAt": "2026-12-02T22:26:43Z",
       "pushedAt": "2026-11-20T19:20:13Z",
       "archived": false,
       "homepage": "https://skills.sh/vercel-labs/agent-skills",
-      "lastFetchedAt": "2026-12-01T18:13:23.044Z"
+      "lastFetchedAt": "2026-12-02T23:29:17.973Z"
     },
     {
       "name": "skills",
       "fullName": "android/skills",
       "description": "",
       "url": "https://github.com/android/skills",
-      "stars": 10827,
-      "forks": 713,
+      "stars": 10842,
+      "forks": 715,
       "openIssues": 27,
-      "watchers": 10827,
+      "watchers": 10842,
       "language": "Kotlin",
       "license": "Apache-2.0",
       "manualTags": [
@@ -441,21 +451,21 @@
         "mobile",
         "skills"
       ],
-      "updatedAt": "2026-12-01T15:33:09Z",
+      "updatedAt": "2026-12-02T20:25:26Z",
       "pushedAt": "2026-11-23T13:39:36Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:23.950Z"
+      "lastFetchedAt": "2026-12-02T23:29:18.938Z"
     },
     {
       "name": "skills",
       "fullName": "trailofbits/skills",
       "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
       "url": "https://github.com/trailofbits/skills",
-      "stars": 8576,
-      "forks": 747,
+      "stars": 8617,
+      "forks": 748,
       "openIssues": 180,
-      "watchers": 8576,
+      "watchers": 8617,
       "language": "Python",
       "license": "CC-BY-SA-4.0",
       "manualTags": [
@@ -472,21 +482,21 @@
         "research",
         "agent-skills"
       ],
-      "updatedAt": "2026-12-01T18:03:04Z",
-      "pushedAt": "2026-12-01T15:50:04Z",
+      "updatedAt": "2026-12-02T21:56:36Z",
+      "pushedAt": "2026-12-02T16:36:49Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:24.875Z"
+      "lastFetchedAt": "2026-12-02T23:29:19.728Z"
     },
     {
       "name": "awesome-copilot",
       "fullName": "github/awesome-copilot",
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "url": "https://github.com/github/awesome-copilot",
-      "stars": 41739,
-      "forks": 5475,
-      "openIssues": 133,
-      "watchers": 41739,
+      "stars": 41794,
+      "forks": 5487,
+      "openIssues": 126,
+      "watchers": 41794,
       "language": "JavaScript",
       "license": "MIT",
       "manualTags": [
@@ -517,21 +527,21 @@
         "awesome",
         "custom-agents"
       ],
-      "updatedAt": "2026-12-01T18:12:09Z",
-      "pushedAt": "2026-12-01T01:43:40Z",
+      "updatedAt": "2026-12-02T21:38:39Z",
+      "pushedAt": "2026-12-02T21:30:48Z",
       "archived": false,
       "homepage": "https://awesome-copilot.github.com/",
-      "lastFetchedAt": "2026-12-01T18:13:25.705Z"
+      "lastFetchedAt": "2026-12-02T23:29:20.593Z"
     },
     {
       "name": "superpowers",
       "fullName": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 331544,
-      "forks": 29571,
-      "openIssues": 380,
-      "watchers": 331544,
+      "stars": 331405,
+      "forks": 29654,
+      "openIssues": 384,
+      "watchers": 331405,
       "language": "Shell",
       "license": "MIT",
       "manualTags": [
@@ -562,21 +572,21 @@
         "superpowers",
         "subagent-driven-development"
       ],
-      "updatedAt": "2026-12-01T18:13:10Z",
+      "updatedAt": "2026-12-02T23:28:49Z",
       "pushedAt": "2026-11-28T05:13:56Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:26.615Z"
+      "lastFetchedAt": "2026-12-02T23:29:21.441Z"
     },
     {
       "name": "agent-skills",
       "fullName": "addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
       "url": "https://github.com/addyosmani/agent-skills",
-      "stars": 121805,
-      "forks": 12671,
-      "openIssues": 124,
-      "watchers": 121805,
+      "stars": 122114,
+      "forks": 12707,
+      "openIssues": 132,
+      "watchers": 122114,
       "language": "JavaScript",
       "license": "MIT",
       "manualTags": [
@@ -603,21 +613,21 @@
         "skills",
         "codex"
       ],
-      "updatedAt": "2026-12-01T18:10:11Z",
+      "updatedAt": "2026-12-02T23:29:09Z",
       "pushedAt": "2026-11-24T07:11:17Z",
       "archived": false,
       "homepage": "https://skills.addy.ie",
-      "lastFetchedAt": "2026-12-01T18:13:27.494Z"
+      "lastFetchedAt": "2026-12-02T23:29:22.238Z"
     },
     {
       "name": "agents",
       "fullName": "wshobson/agents",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "url": "https://github.com/wshobson/agents",
-      "stars": 43110,
-      "forks": 4574,
-      "openIssues": 13,
-      "watchers": 43110,
+      "stars": 43163,
+      "forks": 4579,
+      "openIssues": 11,
+      "watchers": 43163,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -672,21 +682,21 @@
         "pi-coding-agent",
         "coding-agents"
       ],
-      "updatedAt": "2026-12-01T16:41:34Z",
-      "pushedAt": "2026-11-30T01:08:36Z",
+      "updatedAt": "2026-12-02T22:20:08Z",
+      "pushedAt": "2026-12-02T15:11:02Z",
       "archived": false,
       "homepage": "https://sethhobson.com",
-      "lastFetchedAt": "2026-12-01T18:13:28.399Z"
+      "lastFetchedAt": "2026-12-02T23:29:23.096Z"
     },
     {
       "name": "agentic-awesome-skills",
       "fullName": "sickn33/agentic-awesome-skills",
       "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 50669,
-      "forks": 7349,
-      "openIssues": 9,
-      "watchers": 50669,
+      "stars": 50744,
+      "forks": 7362,
+      "openIssues": 8,
+      "watchers": 50744,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -739,21 +749,21 @@
         "cursor",
         "kiro"
       ],
-      "updatedAt": "2026-12-01T17:31:07Z",
-      "pushedAt": "2026-12-01T12:54:44Z",
+      "updatedAt": "2026-12-02T23:16:48Z",
+      "pushedAt": "2026-12-02T21:40:07Z",
       "archived": false,
       "homepage": "https://aaskills.tech/",
-      "lastFetchedAt": "2026-12-01T18:13:29.264Z"
+      "lastFetchedAt": "2026-12-02T23:29:23.933Z"
     },
     {
       "name": "claude-skills",
       "fullName": "alirezarezvani/claude-skills",
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
       "url": "https://github.com/alirezarezvani/claude-skills",
-      "stars": 30763,
-      "forks": 4235,
-      "openIssues": 5,
-      "watchers": 30763,
+      "stars": 30825,
+      "forks": 4237,
+      "openIssues": 7,
+      "watchers": 30825,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -806,21 +816,21 @@
         "openclaw-skills",
         "openclaw-plugins"
       ],
-      "updatedAt": "2026-12-01T18:10:52Z",
-      "pushedAt": "2026-12-01T05:08:34Z",
+      "updatedAt": "2026-12-02T22:12:21Z",
+      "pushedAt": "2026-12-02T05:13:35Z",
       "archived": false,
       "homepage": "https://alirezarezvani.medium.com/",
-      "lastFetchedAt": "2026-12-01T18:13:30.108Z"
+      "lastFetchedAt": "2026-12-02T23:29:24.732Z"
     },
     {
       "name": "claude-skills",
       "fullName": "Jeffallan/claude-skills",
       "description": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
       "url": "https://github.com/Jeffallan/claude-skills",
-      "stars": 12571,
-      "forks": 1236,
-      "openIssues": 27,
-      "watchers": 12571,
+      "stars": 12591,
+      "forks": 1235,
+      "openIssues": 28,
+      "watchers": 12591,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -843,21 +853,21 @@
         "claude-marketplace",
         "claude-skills"
       ],
-      "updatedAt": "2026-12-01T18:10:10Z",
+      "updatedAt": "2026-12-02T23:15:10Z",
       "pushedAt": "2026-12-01T04:02:48Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:30.952Z"
+      "lastFetchedAt": "2026-12-02T23:29:25.485Z"
     },
     {
       "name": "pm-skills",
       "fullName": "phuryn/pm-skills",
       "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
       "url": "https://github.com/phuryn/pm-skills",
-      "stars": 28437,
-      "forks": 2910,
+      "stars": 28471,
+      "forks": 2916,
       "openIssues": 52,
-      "watchers": 28437,
+      "watchers": 28471,
       "language": "Unknown",
       "license": "MIT",
       "manualTags": [
@@ -883,21 +893,21 @@
         "claude-code-plugins",
         "claude-cowork-plugin"
       ],
-      "updatedAt": "2026-12-01T15:52:41Z",
+      "updatedAt": "2026-12-02T22:29:41Z",
       "pushedAt": "2026-11-08T23:10:04Z",
       "archived": false,
       "homepage": "https://www.productcompass.pm/p/pm-skills-2-red-team-ship",
-      "lastFetchedAt": "2026-12-01T18:13:31.803Z"
+      "lastFetchedAt": "2026-12-02T23:29:26.324Z"
     },
     {
       "name": "AI-Research-SKILLs",
       "fullName": "Orchestra-Research/AI-Research-SKILLs",
       "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
       "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-      "stars": 14960,
-      "forks": 1032,
+      "stars": 14983,
+      "forks": 1033,
       "openIssues": 28,
-      "watchers": 14960,
+      "watchers": 14983,
       "language": "TeX",
       "license": "MIT",
       "manualTags": [
@@ -940,21 +950,21 @@
         "skills",
         "vllm"
       ],
-      "updatedAt": "2026-12-01T16:40:16Z",
+      "updatedAt": "2026-12-02T22:33:01Z",
       "pushedAt": "2026-10-11T02:56:34Z",
       "archived": false,
       "homepage": "http://orchestra-research.com",
-      "lastFetchedAt": "2026-12-01T18:13:32.710Z"
+      "lastFetchedAt": "2026-12-02T23:29:27.118Z"
     },
     {
       "name": "scientific-agent-skills",
       "fullName": "K-Dense-AI/scientific-agent-skills",
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "stars": 59178,
-      "forks": 5156,
-      "openIssues": 103,
-      "watchers": 59178,
+      "stars": 59330,
+      "forks": 5168,
+      "openIssues": 104,
+      "watchers": 59330,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1003,21 +1013,21 @@
         "scientific-visualization",
         "agent-skills"
       ],
-      "updatedAt": "2026-12-01T18:07:33Z",
+      "updatedAt": "2026-12-02T23:26:42Z",
       "pushedAt": "2026-11-30T09:18:39Z",
       "archived": false,
       "homepage": "https://arxiv.org/abs/2609.00065",
-      "lastFetchedAt": "2026-12-01T18:13:33.569Z"
+      "lastFetchedAt": "2026-12-02T23:29:27.882Z"
     },
     {
       "name": "Anthropic-Cybersecurity-Skills",
       "fullName": "mukul975/Anthropic-Cybersecurity-Skills",
       "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
       "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-      "stars": 37010,
-      "forks": 4535,
+      "stars": 37062,
+      "forks": 4539,
       "openIssues": 78,
-      "watchers": 37010,
+      "watchers": 37062,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1069,21 +1079,21 @@
         "nist-csf",
         "threat-hunting"
       ],
-      "updatedAt": "2026-12-01T17:50:53Z",
+      "updatedAt": "2026-12-02T23:17:23Z",
       "pushedAt": "2026-08-31T04:32:44Z",
       "archived": false,
       "homepage": "https://mahipal.engineer/Anthropic-Cybersecurity-Skills/",
-      "lastFetchedAt": "2026-12-01T18:13:34.438Z"
+      "lastFetchedAt": "2026-12-02T23:29:28.666Z"
     },
     {
       "name": "obsidian-skills",
       "fullName": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "url": "https://github.com/obsidianmd/obsidian-skills",
-      "stars": 55549,
-      "forks": 3940,
-      "openIssues": 9,
-      "watchers": 55549,
+      "stars": 55849,
+      "forks": 3951,
+      "openIssues": 11,
+      "watchers": 55849,
       "language": "Shell",
       "license": "MIT",
       "manualTags": [
@@ -1137,21 +1147,21 @@
         "claude-skills",
         "grok-bot"
       ],
-      "updatedAt": "2026-12-01T18:03:56Z",
+      "updatedAt": "2026-12-02T23:17:18Z",
       "pushedAt": "2026-11-26T17:50:16Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:35.781Z"
+      "lastFetchedAt": "2026-12-02T23:29:29.906Z"
     },
     {
       "name": "ui-ux-pro-max-skill",
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 156870,
-      "forks": 16544,
+      "stars": 157602,
+      "forks": 16607,
       "openIssues": 91,
-      "watchers": 156870,
+      "watchers": 157602,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1202,21 +1212,21 @@
         "qoder",
         "trae"
       ],
-      "updatedAt": "2026-12-01T18:11:10Z",
-      "pushedAt": "2026-12-01T13:09:24Z",
+      "updatedAt": "2026-12-02T23:29:16Z",
+      "pushedAt": "2026-12-02T16:06:37Z",
       "archived": false,
       "homepage": "https://www.uupm.cc/",
-      "lastFetchedAt": "2026-12-01T18:13:36.598Z"
+      "lastFetchedAt": "2026-12-02T23:29:30.739Z"
     },
     {
       "name": "ui-skills",
       "fullName": "ibelick/ui-skills",
       "description": "Skills for Design Engineers",
       "url": "https://github.com/ibelick/ui-skills",
-      "stars": 11597,
-      "forks": 572,
+      "stars": 11641,
+      "forks": 573,
       "openIssues": 32,
-      "watchers": 11597,
+      "watchers": 11641,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1233,21 +1243,21 @@
         "skills",
         "ui-skills"
       ],
-      "updatedAt": "2026-12-01T17:35:32Z",
-      "pushedAt": "2026-11-30T16:44:14Z",
+      "updatedAt": "2026-12-02T23:12:48Z",
+      "pushedAt": "2026-12-02T13:47:05Z",
       "archived": false,
       "homepage": "https://www.ui-skills.com/",
-      "lastFetchedAt": "2026-12-01T18:13:37.504Z"
+      "lastFetchedAt": "2026-12-02T23:29:31.502Z"
     },
     {
       "name": "claude-ads",
       "fullName": "AgriciDaniel/claude-ads",
       "description": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
       "url": "https://github.com/AgriciDaniel/claude-ads",
-      "stars": 11469,
-      "forks": 1645,
-      "openIssues": 5,
-      "watchers": 11469,
+      "stars": 11498,
+      "forks": 1650,
+      "openIssues": 2,
+      "watchers": 11498,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1282,21 +1292,21 @@
         "paid-advertising",
         "ppc"
       ],
-      "updatedAt": "2026-12-01T17:12:59Z",
-      "pushedAt": "2026-11-01T21:08:14Z",
+      "updatedAt": "2026-12-02T22:42:45Z",
+      "pushedAt": "2026-12-02T00:01:44Z",
       "archived": false,
       "homepage": "skool.com/ai-marketing-hub-pro",
-      "lastFetchedAt": "2026-12-01T18:13:38.353Z"
+      "lastFetchedAt": "2026-12-02T23:29:32.307Z"
     },
     {
       "name": "Product-Manager-Skills",
       "fullName": "deanpeters/Product-Manager-Skills",
       "description": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
       "url": "https://github.com/deanpeters/Product-Manager-Skills",
-      "stars": 8212,
-      "forks": 981,
-      "openIssues": 2,
-      "watchers": 8212,
+      "stars": 8227,
+      "forks": 983,
+      "openIssues": 3,
+      "watchers": 8227,
       "language": "Python",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1318,21 +1328,21 @@
         "claude-skills",
         "pm-frameworks"
       ],
-      "updatedAt": "2026-12-01T18:08:26Z",
+      "updatedAt": "2026-12-02T21:43:04Z",
       "pushedAt": "2026-11-13T15:19:58Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:39.241Z"
+      "lastFetchedAt": "2026-12-02T23:29:33.152Z"
     },
     {
       "name": "awesome-claude-skills",
       "fullName": "ComposioHQ/awesome-claude-skills",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "stars": 80782,
-      "forks": 10001,
-      "openIssues": 1945,
-      "watchers": 80782,
+      "stars": 80872,
+      "forks": 10014,
+      "openIssues": 1947,
+      "watchers": 80872,
       "language": "Python",
       "license": "None",
       "manualTags": [
@@ -1379,21 +1389,21 @@
         "developer-tools",
         "openai-codex"
       ],
-      "updatedAt": "2026-12-01T18:10:51Z",
+      "updatedAt": "2026-12-02T23:22:38Z",
       "pushedAt": "2026-09-18T07:16:11Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:40.050Z"
+      "lastFetchedAt": "2026-12-02T23:29:33.927Z"
     },
     {
       "name": "awesome-agent-skills",
       "fullName": "VoltAgent/awesome-agent-skills",
       "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
       "url": "https://github.com/VoltAgent/awesome-agent-skills",
-      "stars": 37696,
-      "forks": 4282,
-      "openIssues": 23,
-      "watchers": 37696,
+      "stars": 37735,
+      "forks": 4299,
+      "openIssues": 35,
+      "watchers": 37735,
       "language": "Unknown",
       "license": "MIT",
       "manualTags": [
@@ -1430,21 +1440,21 @@
         "codex",
         "cursor"
       ],
-      "updatedAt": "2026-12-01T17:46:30Z",
+      "updatedAt": "2026-12-02T21:51:47Z",
       "pushedAt": "2026-11-29T12:06:43Z",
       "archived": false,
       "homepage": "https://mobile-starterkit.getdesign.md/",
-      "lastFetchedAt": "2026-12-01T18:13:40.898Z"
+      "lastFetchedAt": "2026-12-02T23:29:34.710Z"
     },
     {
       "name": "awesome-openclaw-skills",
       "fullName": "VoltAgent/awesome-openclaw-skills",
       "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
       "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
-      "stars": 54066,
+      "stars": 54089,
       "forks": 5081,
       "openIssues": 3,
-      "watchers": 54066,
+      "watchers": 54089,
       "language": "Unknown",
       "license": "MIT",
       "manualTags": [
@@ -1480,21 +1490,21 @@
         "awesome",
         "awesome-lists"
       ],
-      "updatedAt": "2026-12-01T18:09:07Z",
+      "updatedAt": "2026-12-02T21:47:21Z",
       "pushedAt": "2026-11-29T11:41:24Z",
       "archived": false,
       "homepage": "https://clawskills.sh/",
-      "lastFetchedAt": "2026-12-01T18:13:41.762Z"
+      "lastFetchedAt": "2026-12-02T23:29:35.570Z"
     },
     {
       "name": "awesome-claude-skills",
       "fullName": "travisvn/awesome-claude-skills",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code",
       "url": "https://github.com/travisvn/awesome-claude-skills",
-      "stars": 15987,
-      "forks": 2218,
-      "openIssues": 976,
-      "watchers": 15987,
+      "stars": 16002,
+      "forks": 2223,
+      "openIssues": 981,
+      "watchers": 16002,
       "language": "Unknown",
       "license": "None",
       "manualTags": [
@@ -1527,21 +1537,21 @@
         "anthropic",
         "awesome-lists"
       ],
-      "updatedAt": "2026-12-01T18:12:56Z",
+      "updatedAt": "2026-12-02T23:02:06Z",
       "pushedAt": "2026-04-28T19:30:24Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:42.665Z"
+      "lastFetchedAt": "2026-12-02T23:29:36.311Z"
     },
     {
       "name": "awesome-codex-skills",
       "fullName": "composio-community/awesome-codex-skills",
       "description": "A curated list of practical Codex skills for automating workflows across the Codex CLI and API.",
       "url": "https://github.com/composio-community/awesome-codex-skills",
-      "stars": 17485,
-      "forks": 1807,
-      "openIssues": 370,
-      "watchers": 17485,
+      "stars": 17497,
+      "forks": 1810,
+      "openIssues": 372,
+      "watchers": 17497,
       "language": "Python",
       "license": "None",
       "manualTags": [
@@ -1577,11 +1587,11 @@
         "awesome-lists",
         "awesome-resources"
       ],
-      "updatedAt": "2026-12-01T16:16:05Z",
+      "updatedAt": "2026-12-02T22:42:18Z",
       "pushedAt": "2026-07-26T01:14:54Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-01T18:13:43.621Z"
+      "lastFetchedAt": "2026-12-02T23:29:37.103Z"
     }
   ],
   "slugRedirects": [
