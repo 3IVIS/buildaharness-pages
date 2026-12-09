@@ -1,0 +1,352 @@
+---
+active_nav: libraries
+---
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="https://cdn.kiprotect.com/klaro/v0.7.18/klaro.js"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libraries — Build A Harness: open-source parts for reliable AI agents</title>
+<meta name="description" content="Open-source TypeScript libraries for the parts of a reliable agent: approval bound to what was shown, undo, spend caps, untrusted-content handling, memory, verification. Install what you need. Apache 2.0, public alpha.">
+<link rel="canonical" href="https://buildaharness.com/libraries">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/libraries">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Libraries — Build A Harness: open-source parts for reliable AI agents">
+<meta property="og:description" content="Open-source TypeScript libraries for the parts of a reliable agent: approval bound to what was shown, undo, spend caps, untrusted-content handling, memory, verification. Install what you need. Apache 2.0, public alpha.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Libraries — Build A Harness: open-source parts for reliable AI agents">
+<meta name="twitter:description" content="Open-source TypeScript libraries for the parts of a reliable agent: approval bound to what was shown, undo, spend caps, untrusted-content handling, memory, verification. Install what you need. Apache 2.0, public alpha.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261209">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">OPEN SOURCE · APACHE 2.0 · PUBLIC ALPHA</div>
+    <h1>The parts of a <em>reliable agent,</em> as libraries.</h1>
+    <p class="hero-sub">Approval, undo, spend caps, untrusted-content handling, memory, verification. Install the pieces you need and leave the rest.</p>
+    <p class="lede">Each part is plain TypeScript over ports you supply (a store, a clock, a model client), so it does not care which agent framework you use. Aielia Chat, Write and Email are built from them.</p>
+    <div class="cta-row">
+      <a class="btn" href="/parts">Browse all parts →</a>
+      <button type="button" class="install-line js-copy-cmd" data-copy="npm i @buildaharness/runtime"><span class="prompt">$</span><span>npm i @buildaharness/runtime</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="examples">
+  <div class="wrap">
+    <div class="section-eyebrow">TWO THAT RUN TODAY</div>
+    <h2>Approve what was shown. <em>Undo what was done.</em></h2>
+    <p class="section-lede">Both examples run as written against the published runtime {{ site.data.versions["runtime"] }}. The first is an approval that cannot be redirected after it was given. The second is an undo that refuses to overwrite later work.</p>
+
+    <div class="split">
+      <div>
+        <h3>Approval bound to what was shown</h3>
+        <p>An approval record carries a fingerprint of the exact action and the state it was previewed against. Approving with any other fingerprint applies nothing, and a record that was applied is gone.</p>
+        <p>This is the difference between "the person approved something" and "the person approved this".</p>
+      </div>
+      <div class="code-card"><div class="code-bar">approval.ts</div><pre><code>import { createApprovals, memoryStore }
+  from &#x27;@buildaharness/runtime/approval&#x27;
+
+const approvals = createApprovals({
+  store: memoryStore(),
+  kinds: {
+    send_email: {
+      parse: (raw) =&gt; raw,
+      preview: async (p) =&gt; ({
+        shown: {
+          summary: `Send to ${p.to}`,
+          details: p.body,
+          reversible: false,
+        },
+        basis: null,
+      }),
+      apply: async (p) =&gt; sendTheEmail(p),  // your code
+    },
+  },
+})
+
+const pending = await approvals.stage(&#x27;send_email&#x27;,
+  { to: &#x27;a@example.com&#x27;, body: &#x27;Hello&#x27; })
+
+// Show pending.shown to the person, then:
+await approvals.approve(pending.id, pending.fingerprint)
+// { status: &#x27;applied&#x27; }
+// Approve again:   { status: &#x27;refused&#x27;, reason: &#x27;unknown&#x27; }
+// Wrong fingerprint (not what was shown):
+//                  { status: &#x27;refused&#x27;, reason: &#x27;changed&#x27; }</code></pre></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>Change log and undo</h3>
+        <p>Describe what you can read and restore, and the log does the rest: it previews, writes the record before the change, applies, and undoes. Undo checks that nothing changed since, per item.</p>
+        <p>Where something cannot be restored (a sent email), say so: the log carries a <code class="inline-code">notUndoable</code> list instead of promising an undo.</p>
+      </div>
+      <div class="code-card"><div class="code-bar">undo.ts</div><pre><code>import { InMemoryAdapter } from &#x27;@buildaharness/runtime&#x27;
+import { createChangeLog, adapterLogStore }
+  from &#x27;@buildaharness/runtime/changes&#x27;
+
+// A subject is anything you can read and restore:
+// files, mail folders, records.
+const subject = {
+  read: async (id) =&gt; files.get(id) ?? null,
+  write: async (changes) =&gt; changes.map(({ id, to }) =&gt; {
+    to === null ? files.delete(id) : files.set(id, to)
+    return { id }
+  }),
+  same: (a, b) =&gt; a === b,
+}
+const log = createChangeLog({
+  kind: &#x27;edit&#x27;,
+  subject,
+  store: adapterLogStore(new InMemoryAdapter(),
+    { prefix: &#x27;changes&#x27;, retain: 50 }),
+})
+
+const preview = await log.preview(
+  [{ id: &#x27;notes.md&#x27;, next: () =&gt; &#x27;rewritten by the agent&#x27; }])
+const result = await log.apply(preview, { label: &#x27;agent edit&#x27; })
+// logged first, then written
+
+await log.undo(result.record.actionId)  // back to the first draft
+// If the file was edited after the agent&#x27;s change, undo refuses:
+// { restored: [], conflicts:
+//   [{ id: &#x27;notes.md&#x27;, reason: &#x27;changed_since&#x27; }] }</code></pre></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="packages">
+  <div class="wrap">
+    <div class="section-eyebrow">PACKAGES</div>
+    <h2>Six packages, <em>published on npm.</em></h2>
+    <p class="section-lede">Start with <code class="inline-code">runtime</code>: it holds the parts. The others add the harness engine, the Node-side ports, and the design-to-project tools. Also published: <a class="text-link" href="https://www.npmjs.com/package/@buildaharness/aielia">aielia</a> (the assistant and its command line), <a class="text-link" href="https://www.npmjs.com/package/@buildaharness/react">react</a> and <a class="text-link" href="https://www.npmjs.com/package/@buildaharness/canvas">canvas</a>.</p>
+    <div class="cell-grid cols-3">
+      <div class="cell">
+        <div class="pkg-ver">Approval · undo · memory · mail · v{{ site.data.versions["runtime"] }}</div>
+        <h3><a href="https://www.npmjs.com/package/@buildaharness/runtime">@buildaharness/runtime</a></h3>
+        <p>The parts themselves, as plain TypeScript: approval, change log and undo, spend caps, untrusted-content handling, fact memory, mail, the tool loop, and the flow executor. Browser and Node.</p>
+        <code class="install">npm i @buildaharness/runtime</code>
+      </div>
+      <div class="cell">
+        <div class="pkg-ver">The reference architecture · v{{ site.data.versions["harness"] }}</div>
+        <h3><a href="https://www.npmjs.com/package/@buildaharness/harness">@buildaharness/harness</a></h3>
+        <p>The 11-layer harness as a resumable async engine: world model, control state, verification, recovery and the reviewer pass.</p>
+        <code class="install">npm i @buildaharness/harness</code>
+      </div>
+      <div class="cell">
+        <div class="pkg-ver">Files · shell · CLI · v{{ site.data.versions["app-node"] }}</div>
+        <h3><a href="https://www.npmjs.com/package/@buildaharness/app-node">@buildaharness/app-node</a></h3>
+        <p>The Node-only half: files, config, shell, a command-line base, consent storage. Keeps the browser-safe parts free of Node built-ins.</p>
+        <code class="install">npm i @buildaharness/app-node</code>
+      </div>
+      <div class="cell">
+        <div class="pkg-ver">Schema · design file · v{{ site.data.versions["flow-spec"] }}</div>
+        <h3><a href="https://www.npmjs.com/package/@buildaharness/flow-spec">@buildaharness/flow-spec</a></h3>
+        <p>The FlowSpec schema and the app design file format, with a validator. One open JSON file you own.</p>
+        <code class="install">npm i @buildaharness/flow-spec</code>
+      </div>
+      <div class="cell">
+        <div class="pkg-ver">Design → project · v{{ site.data.versions["app-generator"] }}</div>
+        <h3><a href="https://www.npmjs.com/package/@buildaharness/app-generator">@buildaharness/app-generator</a></h3>
+        <p>Writes a standalone TypeScript app from a design file: straight-line code over the shared parts, a command line, and tests with a scripted model.</p>
+        <code class="install">npm i @buildaharness/app-generator</code>
+      </div>
+      <div class="cell">
+        <div class="pkg-ver">Design → framework · v{{ site.data.versions["app-exporter"] }}</div>
+        <h3><a href="https://www.npmjs.com/package/@buildaharness/app-exporter">@buildaharness/app-exporter</a></h3>
+        <p>Writes a design as a LangGraph, CrewAI, Mastra or Microsoft Agent Framework export. Support is partial for every target: see the note on /build.</p>
+        <code class="install">npm i @buildaharness/app-exporter</code>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="featured">
+  <div class="wrap">
+    <div class="section-eyebrow">PARTS TO START WITH</div>
+    <h2>Six parts <em>worth knowing first.</em></h2>
+    <p class="section-lede">A small selection from the catalogue. Each one came out of Aielia and was moved into a library so a second app could use it.</p>
+    <div class="cell-grid cols-3">
+      <div class="cell">
+        <h3>Approval bound to what was shown</h3>
+        <p>Stage an action, show a preview, and apply it only against the fingerprint of that preview. If the target changed in the meantime, nothing runs and the person sees the new preview. An approval is used once.</p>
+        <div class="part-exports">createApprovals · memoryStore · fileStore</div>
+        <div class="part-exports">from @buildaharness/runtime/approval</div>
+      </div>
+      <div class="cell">
+        <h3>Change log and undo</h3>
+        <p>Make a change, log it first, and undo it later. Undo never overwrites an item that changed since, and a change that cannot be undone is marked as such instead of hidden.</p>
+        <div class="part-exports">createChangeLog · adapterLogStore · fileLogStore</div>
+        <div class="part-exports">from @buildaharness/runtime/changes</div>
+      </div>
+      <div class="cell">
+        <h3>Spend cap</h3>
+        <p>A model client with a spending cap in dollars, and a record of what each type of call cost.</p>
+        <div class="part-exports">createCappedClient · createCapMeter</div>
+        <div class="part-exports">from @buildaharness/runtime</div>
+      </div>
+      <div class="cell">
+        <h3>Untrusted content</h3>
+        <p>Marks outside text as data for a model: tags around it, look-alike tags inside it neutralised, and a warning in front of text that is flagged.</p>
+        <div class="part-exports">wrapUntrusted · defangUntrustedTags</div>
+        <div class="part-exports">from @buildaharness/runtime</div>
+      </div>
+      <div class="cell">
+        <h3>Fact memory</h3>
+        <p>What an assistant may remember about a person: a write gate that redacts secrets and holds instruction-shaped claims, keyed facts that replace older ones, an audit log with undo. You supply the store.</p>
+        <div class="part-exports">the rules, without the storage</div>
+        <div class="part-exports">from @buildaharness/runtime</div>
+      </div>
+      <div class="cell">
+        <h3>Tool loop and tool gate</h3>
+        <p>The generic half of a tool-using turn: ask the model, gate each proposed call by its declared effect, run it, record it, feed it back, and stop with an answer, a pause for approval or an escalation.</p>
+        <div class="part-exports">stepToolLoop · runToolIterations · evaluateToolGate</div>
+        <div class="part-exports">from @buildaharness/runtime</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="all-parts">
+  <div class="wrap">
+    <div class="section-eyebrow">THE FULL CATALOGUE</div>
+    <h2><span id="part-total">Every part</span>, <em>in one list.</em></h2>
+    <p class="section-lede">The catalogue lists each part with what it does, what it needs from you, which package exports it, and whether its actions can be undone. Searchable, with a filter for what has been released.</p>
+    <div class="proof" id="part-proof" hidden>
+      <div><b data-k="count">-</b><span>parts in the catalogue</span></div>
+      <div><b data-k="released">-</b><span>in the released runtime</span></div>
+      <div><b data-k="groups">7</b><span>areas</span></div>
+      <div><b data-k="version">-</b><span>runtime version</span></div>
+    </div>
+    <p style="margin-top:28px;"><a class="btn" href="/parts">Browse all parts →</a></p>
+  </div>
+</section>
+
+<section class="section" id="fit">
+  <div class="wrap">
+    <div class="section-eyebrow">HOW THEY FIT TOGETHER</div>
+    <h2>One reference architecture, <em>if you want the whole thing.</em></h2>
+    <p class="section-lede">The parts grew out of an 11-layer harness: world model, control state, verification, recovery and a reviewer pass around an agent. You can use that engine through <code class="inline-code">@buildaharness/harness</code>, read how Aielia runs it on every turn, or take only the parts and ignore the layers.</p>
+    <p><a class="text-link" href="/harness-engineering">What harness engineering is →</a> &nbsp;·&nbsp; <a class="text-link" href="https://myaielia.com/harness-architecture">The 11 layers in Aielia →</a> &nbsp;·&nbsp; <a class="text-link" href="/build">Design an app from parts →</a></p>
+    <div class="note-box"><b>Public alpha.</b> The packages are 0.x and will change. Exports from a design file to LangGraph, CrewAI, Microsoft Agent Framework and Mastra are partial for every target. Individual parts have tests, but they have mostly been used in Aielia so far, so expect rough edges when you use them elsewhere, and tell us where.</div>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="wrap">
+    <div class="section-eyebrow">FAQ</div>
+    <h2>Questions, <em>answered.</em></h2>
+    <div class="faq-box">
+      <div><h3>Can I use one part without the rest?</h3><p>Yes. Parts are functions and small factories over ports (a store, a clock, a model client), and the runtime has subpath exports such as <code class="inline-code">/approval</code>, <code class="inline-code">/changes</code>, <code class="inline-code">/web</code> and <code class="inline-code">/mail</code> so a small consumer does not load the flow engine.</p></div>
+      <div><h3>Do I need a particular agent framework?</h3><p>No. The examples above use no framework. The parts sit around whatever calls your model and runs your tools, whether that is your own loop, LangGraph, Mastra or something else.</p></div>
+      <div><h3>Where do they run?</h3><p>The runtime is browser-safe and also runs on Node. Anything that needs Node built-ins (files, shell, a command line) is in <code class="inline-code">app-node</code>.</p></div>
+      <div><h3>How stable are they?</h3><p>They are 0.x. The approval and change-log parts have the most use because Aielia depends on them; others have less. Pin a version.</p></div>
+      <div><h3>Is it open source?</h3><p>Yes, Apache 2.0, and it needs no cloud account. The source is at <a class="text-link" href="https://github.com/3IVIS/buildaharness">github.com/3IVIS/buildaharness</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+
+{% include footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var box=document.getElementById('part-proof'); if(!box) return;
+  fetch('/parts-data.json').then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(!d) return;
+    box.querySelector('[data-k=count]').textContent=d.count;
+    box.querySelector('[data-k=released]').textContent=d.released;
+    box.querySelector('[data-k=version]').textContent=d.runtimeVersion;
+    var groups={}; d.parts.forEach(function(p){groups[p.group]=1});
+    box.querySelector('[data-k=groups]').textContent=Object.keys(groups).length;
+    box.hidden=false;
+    document.getElementById('part-total').textContent=d.count+' parts';
+  }).catch(function(){});
+})();
+</script>
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

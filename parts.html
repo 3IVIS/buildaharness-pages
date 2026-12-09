@@ -1,0 +1,191 @@
+---
+active_nav: libraries
+---
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="https://cdn.kiprotect.com/klaro/v0.7.18/klaro.js"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All parts — Build A Harness catalogue of shared agent parts</title>
+<meta name="description" content="Every shared part in the Build A Harness catalogue: approval, undo, spend caps, memory, mail, writing, the tool loop and more. What each does, what it needs from you, and where to import it. Updated daily.">
+<link rel="canonical" href="https://buildaharness.com/parts">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/parts">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="All parts — Build A Harness catalogue of shared agent parts">
+<meta property="og:description" content="Every shared part in the Build A Harness catalogue: approval, undo, spend caps, memory, mail, writing, the tool loop and more. What each does, what it needs from you, and where to import it. Updated daily.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="All parts — Build A Harness catalogue of shared agent parts">
+<meta name="twitter:description" content="Every shared part in the Build A Harness catalogue: approval, undo, spend caps, memory, mail, writing, the tool loop and more. What each does, what it needs from you, and where to import it. Updated daily.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261209">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">THE CATALOGUE · UPDATED DAILY</div>
+    <h1>Every part, <em>in one list.</em></h1>
+    <p class="hero-sub">What each part does, what it needs from you, and where to import it.</p>
+    <p class="lede" id="parts-summary">Loading the catalogue…</p>
+    <div class="cta-row"><a class="btn" href="/libraries">← Libraries</a><a class="btn" style="background:transparent;color:var(--ink);border-color:var(--line);" href="https://github.com/3IVIS/buildaharness/blob/main/packages/nodes/parts.json">parts.json on GitHub ↗</a></div>
+  </div>
+</section>
+
+<section class="section" id="list">
+  <div class="wrap">
+    <div class="parts-controls">
+      <input type="search" id="q" placeholder="Search parts, descriptions and exports (for example: undo, mail, claim, approval)" aria-label="Search parts">
+      <select id="g" aria-label="Area"><option value="">All areas</option></select>
+      <label><input type="checkbox" id="rel"> Released only</label>
+    </div>
+    <div class="parts-count" id="count" aria-live="polite"></div>
+    <div id="out"></div>
+    <noscript><p class="empty-note">The catalogue needs JavaScript. The same list is in <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/packages/nodes/parts.json">parts.json</a>.</p></noscript>
+
+    <div class="note-box" style="margin-top:44px;">
+      <b>Reading the chips.</b>
+      <span class="pchip">reversible</span> the part's actions can be undone; <span class="pchip warn">irreversible</span> they cannot; <span class="pchip">read</span> it only reads.
+      <span class="pchip accent">stages approval</span> the part holds an action for approval itself; <span class="pchip">approval by caller</span> your code decides.
+      <span class="pchip">uses a model</span> the part makes model calls. <span class="pchip warn">unreleased</span> it is in the repository but not yet in the latest published runtime.
+      A part is a function or small factory over ports you supply, so it does not choose your storage, clock or model.
+    </div>
+  </div>
+</section>
+
+
+{% include footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var data=null,out=document.getElementById('out'),q=document.getElementById('q'),g=document.getElementById('g'),rel=document.getElementById('rel'),count=document.getElementById('count');
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function chip(text,cls){return el('span','pchip'+(cls?' '+cls:''),text);}
+  function row(p){
+    var r=el('div','part-row');
+    r.appendChild(el('div','part-id',p.id));
+    var d=el('p','part-desc');var full=p.description,short=full.length>230?full.slice(0,full.lastIndexOf(' ',230))+'…':full;
+    var t=document.createElement('span');t.textContent=short;d.appendChild(t);
+    if(short!==full){var b=el('button','more-btn','more');b.type='button';var open=false;b.addEventListener('click',function(){open=!open;t.textContent=open?full:short;b.textContent=open?'less':'more';});d.appendChild(b);}
+    if(p.exports&&p.exports.length)d.appendChild(el('div','part-exports',p.exports.join(' · ')));
+    r.appendChild(d);
+    var m=el('div','part-meta');var cr=el('div','chip-row');
+    if(p.effect==='irreversible')cr.appendChild(chip('irreversible','warn'));
+    else if(p.effect==='reversible')cr.appendChild(chip('reversible'));
+    else if(p.effect==='read')cr.appendChild(chip('read'));
+    if(p.approval==='built_in')cr.appendChild(chip('stages approval','accent'));
+    else if(p.approval==='caller')cr.appendChild(chip('approval by caller'));
+    if(p.modelCalls&&p.modelCalls!=='0')cr.appendChild(chip('uses a model'));
+    if(!p.released)cr.appendChild(chip('unreleased','warn'));
+    m.appendChild(cr);m.appendChild(el('div','imp',p.import||''));r.appendChild(m);
+    return r;
+  }
+  function render(){
+    var term=q.value.trim().toLowerCase(),grp=g.value,only=rel.checked,n=0;
+    var by={};
+    data.parts.forEach(function(p){
+      if(grp&&p.group!==grp)return; if(only&&!p.released)return;
+      if(term&&(p.id+' '+p.description+' '+(p.exports||[]).join(' ')+' '+p.group).toLowerCase().indexOf(term)<0)return;
+      (by[p.group]=by[p.group]||[]).push(p);n++;
+    });
+    out.textContent='';
+    Object.keys(by).sort().forEach(function(k){
+      var s=el('div','parts-group');var h=el('h3',null,k);h.appendChild(el('span','gcount',by[k].length));s.appendChild(h);
+      by[k].forEach(function(p){s.appendChild(row(p));});out.appendChild(s);
+    });
+    if(!n)out.appendChild(el('p','empty-note','No part matches. Try a shorter search.'));
+    count.textContent=n+' of '+data.count+' parts';
+  }
+  fetch('/parts-data.json').then(function(r){return r.json()}).then(function(d){
+    data=d;
+    var groups={};d.parts.forEach(function(p){groups[p.group]=(groups[p.group]||0)+1});
+    Object.keys(groups).sort().forEach(function(k){var o=el('option',null,k+' ('+groups[k]+')');o.value=k;g.appendChild(o);});
+    document.getElementById('parts-summary').textContent=d.count+' parts, '+d.released+' of them in the released runtime ('+d.runtimeVersion+'); the rest are in the repository and ship with the next release.';
+    var hash=location.hash.replace('#','');if(hash){q.value=decodeURIComponent(hash);}
+    render();
+    q.addEventListener('input',render);g.addEventListener('change',render);rel.addEventListener('change',render);
+  }).catch(function(){document.getElementById('parts-summary').textContent='The catalogue could not be loaded.';});
+})();
+</script>
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

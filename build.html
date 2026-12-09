@@ -54,22 +54,22 @@ active_nav: build
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Build Your Own Harness — Visual Canvas, FlowSpec, 4 Framework Adapters</title>
+<title>Design an App from Parts, or Draw a Harness — Generator, Visual Canvas, FlowSpec</title>
 
-<meta name="description" content="Build A Harness is an open-source visual canvas for production AI agent harnesses. Draw the graph once in FlowSpec and compile the same file to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework, with built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment.">
+<meta name="description" content="Describe an app in a design file and generate a standalone TypeScript project over the shared Build A Harness parts, or draw a harness on a canvas in FlowSpec and compile it to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Apache 2.0, public alpha.">
 
 <link rel="canonical" href="https://buildaharness.com/build">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://buildaharness.com/build">
 <meta property="og:site_name" content="Build A Harness">
-<meta property="og:title" content="Build Your Own Harness — Visual Canvas, FlowSpec, 4 Framework Adapters">
-<meta property="og:description" content="Draw an AI agent harness once in FlowSpec and compile the same file to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework — 27 node types, Langfuse tracing, HITL, and REST/MCP/A2A deployment.">
+<meta property="og:title" content="Design an App from Parts, or Draw a Harness — Generator, Visual Canvas, FlowSpec">
+<meta property="og:description" content="Describe an app in a design file and generate a standalone TypeScript project over the shared Build A Harness parts, or draw a harness on a canvas in FlowSpec and compile it to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Apache 2.0, public alpha.">
 <meta property="og:image" content="https://buildaharness.com/og-image.png">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Build Your Own Harness — Visual Canvas, FlowSpec, 4 Framework Adapters">
-<meta name="twitter:description" content="Draw an AI agent harness once in FlowSpec and compile the same file to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework — 27 node types, Langfuse tracing, HITL, and REST/MCP/A2A deployment.">
+<meta name="twitter:title" content="Design an App from Parts, or Draw a Harness — Generator, Visual Canvas, FlowSpec">
+<meta name="twitter:description" content="Describe an app in a design file and generate a standalone TypeScript project over the shared Build A Harness parts, or draw a harness on a canvas in FlowSpec and compile it to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Apache 2.0, public alpha.">
 <meta name="twitter:image" content="https://buildaharness.com/og-image.png">
 <meta name="twitter:image:alt" content="Build A Harness — visual canvas comparing a simple agent loop with a full 11-layer AI agent harness.">
 
@@ -1107,6 +1107,7 @@ pre{
   }
 }
 </style>
+<link rel="stylesheet" href="/assets/library.css?v=20261209">
 <link rel="stylesheet" href="/assets/site-nav.css">
 </head>
 
@@ -1125,14 +1126,14 @@ pre{
       </div>
 
       <h1>
-        Draw your harness once.<br>
-        <em>Run it on any engine.</em>
+        Design from parts.<br>
+        <em>Or draw a harness once.</em>
       </h1>
 
       <p class="hero-sub">
-        Build A Harness is an open-source visual canvas for production AI agent harnesses.
-        Draw the graph and it is written to FlowSpec — an open JSON format you own. The same
-        file compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework.
+        Two ways to build with Build A Harness. Describe an app in a design file and generate a
+        project over the shared parts, or draw a harness on a canvas and compile its FlowSpec to
+        LangGraph, CrewAI, Mastra, or Microsoft Agent Framework.
       </p>
 
       <p class="lede">
@@ -1165,13 +1166,13 @@ pre{
         Go deeper:
         <a href="/harness-engineering" style="color:var(--accent-ink);">Harness engineering</a> ·
         <a href="https://myaielia.com/harness-architecture" style="color:var(--accent-ink);">Inside one turn</a><br>
-        Looking for the assistant? <a href="https://myaielia.com/how-it-works" style="color:var(--accent-ink);">Meet Aielia →</a>
+        Looking for the apps built from the parts? <a href="/apps" style="color:var(--accent-ink);">Meet the apps →</a>
       </p>
 
     </div>
 
     <div class="blueprint">
-      <p class="sr-only">Diagram: a simple agent loop (input → LLM call → tool call → output) compared with a full Build A Harness — an 11-layer architecture across 27 nodes that adds caller state, a world model, reasoning, a 5-tier control layer, planning, execution, 9-layer verification, recovery, memory, optional learning, and an output reviewer pass.</p>
+      <p class="sr-only">Diagram: a simple agent loop (input → LLM call → tool call → output) compared with a full Build A Harness — an 11-layer architecture across 29 nodes that adds caller state, a world model, reasoning, a 5-tier control layer, planning, execution, 9-layer verification, recovery, memory, optional learning, and an output reviewer pass.</p>
       <div class="hd-root">
 
         <!-- LEFT: simple agent loop -->
@@ -1249,7 +1250,7 @@ pre{
             </div>
           </div>
           <div class="hd-footnote hd-anim" style="--d:1.35s">
-            27 nodes · 11 layers · world model + 5-tier control · 9-layer verification
+            29 nodes · 11 layers · world model + 5-tier control · 9-layer verification
           </div>
         </div>
 
@@ -1258,6 +1259,29 @@ pre{
 
   </div>
 
+</section>
+
+<section class="section" id="two-ways">
+  <div class="wrap">
+    <div class="section-eyebrow">TWO WAYS TO BUILD</div>
+    <h2>From a design file, <em>or from a canvas.</em></h2>
+    <p class="section-lede">Both write an open file you own. Use whichever fits how you work, and use the <a class="text-link" href="/libraries">libraries</a> directly if you would rather write the code yourself.</p>
+    <div class="cell-grid cols-2">
+      <div class="cell">
+        <div class="chip-row"><span class="pchip accent">design file</span><span class="pchip warn">exports partial</span></div>
+        <h3>Generate an app over the shared parts</h3>
+        <p>Describe the app: its actions, settings, judgements and the parts it uses. <code class="inline-code">buildaharness-generate</code> writes a standalone TypeScript project with a command line and tests that run against a scripted model. You then edit the code freely; nothing is synced back. The screens are yours.</p>
+        <p><code class="inline-code">npm i @buildaharness/app-generator @buildaharness/flow-spec</code></p>
+        <p style="font-size:14px;"><b>Exports.</b> <code class="inline-code">buildaharness-export</code> writes the same design as a LangGraph, CrewAI, Mastra or Microsoft Agent Framework project. Support is partial for every target and varies by part, so check the support table in the repository (<code class="inline-code">spec/support.json</code>) before relying on it.</p>
+      </div>
+      <div class="cell">
+        <div class="chip-row"><span class="pchip accent">FlowSpec</span><span class="pchip">visual canvas</span></div>
+        <h3>Draw a harness, compile it anywhere</h3>
+        <p>The canvas below: draw the graph and it is written to FlowSpec, an open JSON format. The same file compiles to four engines, with a compile-time capability check that flags what a target cannot fully support instead of degrading it silently.</p>
+        <p>Compose three nodes or all eleven layers; every subset is valid FlowSpec, traced in Langfuse and deployable as a REST endpoint, an MCP tool and an A2A agent.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="section" id="why">
@@ -1310,7 +1334,7 @@ pre{
     </div>
 
     <p style="font-size:14px;color:var(--ink-3);margin-top:28px;font-family:'IBM Plex Mono',monospace;text-align:center;">
-      27 node types · 14 execution + 13 harness · 4 framework adapters · Langfuse observability
+      29 node types · 16 execution + 13 harness · 4 framework adapters · Langfuse observability
     </p>
 
   </div>
@@ -1330,7 +1354,7 @@ pre{
     </h2>
 
     <p class="section-lede">
-      27 node types — 14 execution, 13 harness. Use what your agent needs: a minimal harness might be three nodes, the full stack runs to eleven layers. Both are valid FlowSpec.
+      29 node types — 16 execution, 13 harness. Use what your agent needs: a minimal harness might be three nodes, the full stack runs to eleven layers. Both are valid FlowSpec.
     </p>
 
     <!-- composability diagram: two valid harness graphs side by side -->
@@ -1429,7 +1453,7 @@ pre{
         </div>
       </div>
       <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--line);">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-3);">27 nodes · 11 layers · 759 harness-layer tests</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-3);">29 nodes · 11 layers</span>
       </div>
     </div>
 
@@ -1557,7 +1581,7 @@ docker compose up</pre>
         <div class="feature-list">
           <div class="feature-item">
             <strong>Canvas — <code style="font-size:13px">localhost:3000</code></strong>
-            <p>The visual harness editor. Design with 27 node types — 14 execution nodes and 13 harness nodes including world model, control state, verify gate, and recovery.</p>
+            <p>The visual harness editor. Design with 29 node types — 16 execution nodes and 13 harness nodes including world model, control state, verify gate, and recovery.</p>
           </div>
           <div class="feature-item">
             <strong>API — <code style="font-size:13px">localhost:8000</code></strong>
@@ -1803,7 +1827,7 @@ docker compose up</pre>
         <h3>Mastra</h3>
         <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px;">TypeScript · Apache 2.0</div>
         <p>
-          The only TypeScript-native orchestrator with first-class harness support. Full HITL pause and resume and native vector memory — all from the same FlowSpec that also runs on LangGraph or CrewAI if you switch later. Streaming and durable checkpointing aren't implemented in this adapter yet.
+          A TypeScript-native orchestrator with first-class harness support. Full HITL pause and resume and native vector memory — all from the same FlowSpec that also runs on LangGraph or CrewAI if you switch later. Streaming and durable checkpointing aren't implemented in this adapter yet.
         </p>
         <ul style="margin:12px 0 0;padding-left:16px;display:flex;flex-direction:column;gap:6px;">
           <li style="font-size:13.5px;color:var(--ink-2);">Full HITL — pause, inspect state, resume from the canvas</li>
@@ -2117,7 +2141,7 @@ docker compose up</pre>
       <div style="padding:26px 24px 24px;background:var(--paper);display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line);">
         <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.18em;">track <b style="color:var(--accent-ink);font-weight:500;">A</b> · run &amp; report</div>
         <h3 style="margin:0;font-size:19px;font-weight:500;letter-spacing:-.01em;line-height:1.25;">Run it against real flows</h3>
-        <p style="margin:0;font-size:14.5px;line-height:1.55;color:var(--ink-2);">One <code style="font-size:13px;">docker compose up</code> starts all twelve services. Point it at a real flow — your actual use case, not a toy example. When something breaks, crashes silently, or produces wrong output, open a bug report with your FlowSpec JSON, the runtime you used, and the full error. The more specific, the faster it gets fixed.</p>
+        <p style="margin:0;font-size:14.5px;line-height:1.55;color:var(--ink-2);">One <code style="font-size:13px;">docker compose up</code> starts all thirteen services. Point it at a real flow — your actual use case, not a toy example. When something breaks, crashes silently, or produces wrong output, open a bug report with your FlowSpec JSON, the runtime you used, and the full error. The more specific, the faster it gets fixed.</p>
         <a href="https://github.com/3IVIS/buildaharness/issues/new?template=bug_report.md" target="_blank" rel="noopener" style="margin-top:auto;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--accent-ink);text-decoration:none;border-bottom:1px solid currentColor;align-self:flex-start;padding-bottom:1px;">Report a bug →</a>
       </div>
 
@@ -2160,7 +2184,7 @@ docker compose up</pre>
 
       <div style="padding:24px 26px;border-bottom:1px solid var(--line);background:var(--paper);">
         <h3 style="margin:0 0 8px;font-size:18px;font-weight:500;letter-spacing:-.01em;color:var(--ink);">What is Build A Harness?</h3>
-        <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.6;">Build A Harness is an open-source (Apache 2.0) visual canvas for designing, testing, and deploying production AI agent harnesses. Draw the full architecture using 27 node types — 14 execution nodes plus 13 harness nodes that implement the complete 11-layer control architecture: world model, 5-tier control state, 9-layer verification, 6 recovery strategies, and cross-run learning. A single FlowSpec export compiles the same design to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework — no rewriting the design, and a compile-time capability check fails fast if a target runtime can't fully support what the spec needs rather than silently degrading it. Every run is traced automatically via Langfuse, HITL controls let humans pause and resume any flow, and one API call publishes the harness simultaneously as a REST endpoint, an MCP tool, and an A2A agent. Everything runs locally via Docker — no cloud account required.</p>
+        <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.6;">Build A Harness is an open-source (Apache 2.0) visual canvas for designing, testing, and deploying production AI agent harnesses. Draw the full architecture using 29 node types — 16 execution nodes plus 13 harness nodes that implement the complete 11-layer control architecture: world model, 5-tier control state, 9-layer verification, 6 recovery strategies, and cross-run learning. A single FlowSpec export compiles the same design to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework — no rewriting the design, and a compile-time capability check fails fast if a target runtime can't fully support what the spec needs rather than silently degrading it. Every run is traced automatically via Langfuse, HITL controls let humans pause and resume any flow, and one API call publishes the harness simultaneously as a REST endpoint, an MCP tool, and an A2A agent. Everything runs locally via Docker — no cloud account required.</p>
       </div>
 
       <div style="padding:24px 26px;border-bottom:1px solid var(--line);background:var(--paper);">
@@ -2207,7 +2231,7 @@ docker compose up</pre>
     {
       "@type": "Question",
       "name": "What is Build A Harness?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Build A Harness is an open-source (Apache 2.0) visual canvas for designing, testing, and deploying production AI agent harnesses. Draw the full architecture using 27 node types — 14 execution nodes plus 13 harness nodes that implement the complete 11-layer control architecture: world model, 5-tier control state, 9-layer verification, 6 recovery strategies, and cross-run learning. A single FlowSpec export compiles the same design to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework — no rewriting the design, and a compile-time capability check fails fast if a target runtime can't fully support what the spec needs rather than silently degrading it. Every run is traced automatically via Langfuse, HITL controls let humans pause and resume any flow, and one API call publishes the harness as a REST endpoint, an MCP tool, and an A2A agent simultaneously. Everything runs locally via Docker — no cloud account required." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Build A Harness is an open-source (Apache 2.0) visual canvas for designing, testing, and deploying production AI agent harnesses. Draw the full architecture using 29 node types — 16 execution nodes plus 13 harness nodes that implement the complete 11-layer control architecture: world model, 5-tier control state, 9-layer verification, 6 recovery strategies, and cross-run learning. A single FlowSpec export compiles the same design to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework — no rewriting the design, and a compile-time capability check fails fast if a target runtime can't fully support what the spec needs rather than silently degrading it. Every run is traced automatically via Langfuse, HITL controls let humans pause and resume any flow, and one API call publishes the harness as a REST endpoint, an MCP tool, and an A2A agent simultaneously. Everything runs locally via Docker — no cloud account required." }
     },
     {
       "@type": "Question",

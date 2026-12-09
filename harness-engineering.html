@@ -56,7 +56,7 @@ active_nav: harness-engineering
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Build A Harness — The Harness Engineering Tool for Production AI Agents</title>
 
-<meta name="description" content="Build A Harness is an open-source tool built for harness engineering — visual canvas, 27 node types, compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Apache 2.0.">
+<meta name="description" content="Build A Harness is a set of open-source libraries and a visual canvas for harness engineering: approval, undo, spend caps, memory and verification as parts you install, plus 29 node types that compile to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework.">
 
 <link rel="canonical" href="https://buildaharness.com/harness-engineering">
 
@@ -64,7 +64,7 @@ active_nav: harness-engineering
 <meta property="og:url" content="https://buildaharness.com/harness-engineering">
 <meta property="og:site_name" content="Build A Harness">
 <meta property="og:title" content="Build A Harness — The Harness Engineering Tool for Production AI Agents">
-<meta property="og:description" content="Build A Harness is an open-source tool built for harness engineering — visual canvas, 27 node types, compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Apache 2.0.">
+<meta property="og:description" content="Build A Harness is a set of open-source libraries and a visual canvas for harness engineering: approval, undo, spend caps, memory and verification as parts you install, plus 29 node types that compile to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework.">
 <meta property="og:image" content="https://buildaharness.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -73,7 +73,7 @@ active_nav: harness-engineering
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Build A Harness — The Harness Engineering Tool for Production AI Agents">
-<meta name="twitter:description" content="Build A Harness is an open-source tool built for harness engineering — visual canvas, 27 node types, compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Apache 2.0.">
+<meta name="twitter:description" content="Build A Harness is a set of open-source libraries and a visual canvas for harness engineering: approval, undo, spend caps, memory and verification as parts you install, plus 29 node types that compile to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework.">
 <meta name="twitter:image" content="https://buildaharness.com/og-image.png">
 <meta name="twitter:image:alt" content="Build A Harness — visual canvas for harness engineering and AI agent harnesses.">
 
@@ -101,8 +101,8 @@ active_nav: harness-engineering
       "applicationSubCategory": "Harness engineering tool",
       "operatingSystem": "Docker (Linux, macOS, Windows)",
       "softwareVersion": "0.8.0",
-      "releaseNotes": "Public alpha: visual canvas, 27 node types, 4 framework adapters, built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment.",
-      "description": "An open-source tool built for harness engineering. Visual canvas with 27 node types (14 execution + 13 harness), compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework via FlowSpec, built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment.",
+      "releaseNotes": "Public alpha: visual canvas, 29 node types, 4 framework adapters, built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment.",
+      "description": "An open-source tool built for harness engineering. Visual canvas with 29 node types (16 execution + 13 harness), compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework via FlowSpec, built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment.",
       "url": "https://buildaharness.com/harness-engineering",
       "downloadUrl": "https://github.com/3IVIS/buildaharness",
       "softwareRequirements": "Docker",
@@ -118,7 +118,7 @@ active_nav: harness-engineering
       "@id": "https://buildaharness.com/harness-engineering#webpage",
       "url": "https://buildaharness.com/harness-engineering",
       "name": "Build A Harness — The Harness Engineering Tool for Production AI Agents",
-      "description": "Build A Harness is an open-source tool built for harness engineering — visual canvas, 27 node types, compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework.",
+      "description": "Build A Harness is a set of open-source libraries and a visual canvas for harness engineering — 29 node types, compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework.",
       "datePublished": "2026-06-21",
       "dateModified": "2026-06-21",
       "publisher": { "@id": "https://buildaharness.com/#org" },
@@ -160,7 +160,7 @@ active_nav: harness-engineering
         {
           "@type": "Question",
           "name": "What is the harness engineering tool?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Build A Harness is an open-source tool built specifically for harness engineering. It provides a visual canvas with 27 node types (14 execution + 13 harness nodes), compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework via the runtime-neutral FlowSpec format, and includes built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment. It is Apache 2.0 and runs locally via Docker." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Build A Harness is an open-source tool built specifically for harness engineering. It provides a visual canvas with 29 node types (16 execution + 13 harness nodes), compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework via the runtime-neutral FlowSpec format, and includes built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment. It is Apache 2.0 and runs locally via Docker." }
         },
         {
           "@type": "Question",
@@ -170,7 +170,7 @@ active_nav: harness-engineering
         {
           "@type": "Question",
           "name": "How do I get started with harness engineering?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The fastest path is Build A Harness: run ./scripts/setup-env.sh && docker compose up to start all twelve services (canvas on localhost:3000, API on localhost:8000, Langfuse on localhost:3001). Five ready-made harnesses are included to fork: RAG Agent, Content Moderation + Human Review, Parallel Risk Assessment, Research Crew, and Debate Agent. Draw your architecture on the canvas, compile to FlowSpec, and run on any supported framework. No cloud account required. Apache 2.0." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The fastest path is Build A Harness: run ./scripts/setup-env.sh && docker compose up to start all thirteen services (canvas on localhost:3000, API on localhost:8000, Langfuse on localhost:3001). Five ready-made harnesses are included to fork: RAG Agent, Content Moderation + Human Review, Parallel Risk Assessment, Research Crew, and Debate Agent. Draw your architecture on the canvas, compile to FlowSpec, and run on any supported framework. No cloud account required. Apache 2.0." }
         },
         {
           "@type": "Question",
@@ -463,6 +463,7 @@ pre{
   .tool-callout{flex-direction:column;gap:8px;}
 }
 </style>
+<link rel="stylesheet" href="/assets/library.css?v=20261209">
 <link rel="stylesheet" href="/assets/site-nav.css">
 </head>
 
@@ -481,32 +482,28 @@ pre{
     <div class="eyebrow">BUILD A HARNESS · THE HARNESS ENGINEERING TOOL · APACHE 2.0</div>
 
     <h1>
-      The only tool built for<br>
+      A tool built for<br>
       <em>harness engineering.</em>
     </h1>
 
     <p class="hero-lede">
-      Build A Harness is the open-source visual canvas for harness engineering — the discipline of building AI agents that are reliable in production. This page covers the discipline. The tool is how you build it.
+      Build A Harness is a set of open-source libraries, and a visual canvas, for harness engineering — the discipline of building AI agents that are reliable in production. This page covers the discipline. The tool is how you build it.
     </p>
 
     <div class="stat-row" role="list">
-      <div class="stat" role="listitem">
-        <span class="stat-n">88%</span>
-        <span class="stat-l">of AI agent projects never reach production — the bottleneck is the harness, not the model</span>
-      </div>
       <div class="stat" role="listitem">
         <span class="stat-n">11</span>
         <span class="stat-l">layers in a complete production harness — world model through output reviewer pass</span>
       </div>
       <div class="stat" role="listitem">
-        <span class="stat-n">~1.6%</span>
-        <span class="stat-l">of a production agent is AI decision logic — the other 98.4% is harness infrastructure</span>
+        <span class="stat-n">6</span>
+        <span class="stat-l">libraries on npm — the shared parts, the harness engine and the design-to-project tools</span>
       </div>
     </div>
 
     <div class="cta-row">
       <a class="btn" href="https://github.com/3IVIS/buildaharness">Get the tool — GitHub</a>
-      <a class="btn btn-ghost" href="/">See Build A Harness →</a>
+      <a class="btn btn-ghost" href="/libraries">See the libraries →</a>
       <a class="btn btn-ghost" href="#definition">What is harness engineering? ↓</a>
     </div>
 
@@ -736,7 +733,7 @@ pre{
       <div class="process-step">
         <span class="process-step-n">Step 1 — Design</span>
         <span class="process-step-title">Visual canvas</span>
-        <span class="process-step-sub">Draw your harness architecture using 27 node types — 14 execution nodes and 13 harness nodes that implement the full 11-layer control architecture, grouped Observation → State → Policy → Control Flow → Effect in the sidebar. Switch to Intent mode for click-to-insert templates instead of the full palette.</span>
+        <span class="process-step-sub">Draw your harness architecture using 29 node types — 16 execution nodes and 13 harness nodes that implement the full 11-layer control architecture, grouped Observation → State → Policy → Control Flow → Effect in the sidebar. Switch to Intent mode for click-to-insert templates instead of the full palette.</span>
         <span class="process-step-detail">
           input · output · llm_call · tool_invoke<br>
           agent_role · agent_debate · condition<br>
@@ -805,7 +802,7 @@ pre{
       <pre><span style="color:var(--ink-3)"># 1. Generate secrets and configure environment</span>
 ./scripts/setup-env.sh
 
-<span style="color:var(--ink-3)"># 2. Start all twelve services</span>
+<span style="color:var(--ink-3)"># 2. Start all thirteen services</span>
 docker compose up</pre>
     </div>
 
@@ -853,7 +850,7 @@ docker compose up</pre>
 
       <div class="faq-item">
         <h3>What is the harness engineering tool?</h3>
-        <p>Build A Harness is an open-source tool built specifically for harness engineering. It provides a visual canvas with 27 node types (14 execution + 13 harness nodes), compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework via FlowSpec, and includes built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment. Apache 2.0, runs locally via Docker. <a href="https://github.com/3IVIS/buildaharness" style="color:var(--accent-ink);">Get it on GitHub →</a></p>
+        <p>Build A Harness is an open-source tool built specifically for harness engineering. It provides a visual canvas with 29 node types (16 execution + 13 harness nodes), compiles to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework via FlowSpec, and includes built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment. Apache 2.0, runs locally via Docker. <a href="https://github.com/3IVIS/buildaharness" style="color:var(--accent-ink);">Get it on GitHub →</a></p>
       </div>
 
       <div class="faq-item">
@@ -893,7 +890,7 @@ docker compose up</pre>
       <div class="cta-text">
         <div class="section-label">BUILD A HARNESS · PUBLIC ALPHA</div>
         <h2>The open-source tool<br>for <em>harness engineering.</em></h2>
-        <p>Visual canvas, 27 node types, 4 framework adapters, built-in Langfuse observability, HITL controls, REST/MCP/A2A deployment, and the full 11-layer harness architecture — implemented and tested, with architectural invariants enforced as CI gates. Apache 2.0. Runs locally via Docker.</p>
+        <p>Visual canvas, 29 node types, 4 framework adapters, built-in Langfuse observability, HITL controls, REST/MCP/A2A deployment, and the full 11-layer harness architecture — implemented and tested, with architectural invariants enforced as CI gates. Apache 2.0. Runs locally via Docker.</p>
       </div>
       <div class="cta-actions">
         <a class="btn" href="https://github.com/3IVIS/buildaharness">Star on GitHub</a>

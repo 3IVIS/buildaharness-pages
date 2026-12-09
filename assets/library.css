@@ -1,0 +1,116 @@
+/* Components for the library-plus-apps pages (home blocks, /libraries, /parts, /apps).
+   Uses the colour and type variables of the home page; load after site-base.css or the home page's own styles. */
+
+.page-hero{padding:72px 0 64px}
+.page-hero h1{max-width:900px}
+.page-hero .lede{max-width:720px}
+
+.mono{font-family:"IBM Plex Mono",monospace}
+
+/* install line with copy button */
+.install-line{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:10px 16px;border:1px solid var(--line);border-radius:6px;background:var(--paper);
+  font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink);cursor:pointer;
+}
+.install-line:hover{border-color:var(--accent)}
+.install-line .prompt{color:var(--ink-3)}
+
+/* chips */
+.chip-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.pchip{
+  display:inline-block;padding:2px 8px;border-radius:4px;border:1px solid var(--line);
+  font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.04em;color:var(--ink-2);background:var(--bg);
+}
+.pchip.ok{background:var(--green-tint);color:var(--green);border-color:oklch(.72 .09 148)}
+.pchip.warn{background:oklch(.95 .05 80);color:oklch(.42 .1 70);border-color:oklch(.8 .09 80)}
+.pchip.accent{color:var(--accent-ink);border-color:var(--accent)}
+
+/* grids of bordered cells */
+.cell-grid{
+  display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;
+}
+.cell-grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.cell-grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.cell{background:var(--paper);padding:24px 28px 28px}
+.cell h3{margin:0 0 10px;font-size:19px;font-weight:500;letter-spacing:-.01em;padding-top:14px;border-top:2px solid var(--accent)}
+.cell h3 a{color:inherit;text-decoration:none}
+.cell h3 a:hover{color:var(--accent-ink)}
+.cell p{margin:0 0 12px;font-size:15px;color:var(--ink-2)}
+.cell .pkg-ver{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-3);margin-bottom:10px;letter-spacing:.04em}
+.cell code,.inline-code{font-family:"IBM Plex Mono",monospace;font-size:12.5px}
+.cell .install{
+  display:block;margin-top:14px;padding:8px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);
+  font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink);overflow-x:auto;white-space:nowrap;
+}
+.cell .more{font-family:"IBM Plex Mono",monospace;font-size:12px;margin-top:14px;display:block}
+.cell .more a,.text-link{color:var(--accent-ink)}
+
+/* two columns: text and a code example */
+.split{display:grid;grid-template-columns:.8fr 1.4fr;gap:48px;align-items:start}
+.split + .split{margin-top:56px}
+.split h3{font-size:24px;font-weight:400;letter-spacing:-.02em;margin:0 0 12px}
+.split p{color:var(--ink-2);font-size:16px;margin:0 0 14px}
+.split .code-card{min-width:0}
+.code-card pre{font-size:12.5px}
+.code-note{margin:10px 0 0;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-3)}
+
+/* proof strip */
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:36px}
+.proof div{background:var(--paper);padding:18px 22px}
+.proof b{display:block;font-size:30px;font-weight:300;letter-spacing:-.03em;color:var(--accent-ink)}
+.proof span{font-family:"IBM Plex Mono",monospace;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3)}
+
+/* parts page */
+.parts-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 20px}
+.parts-controls input[type=search],.parts-controls select{
+  padding:10px 14px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);
+  font-family:"IBM Plex Sans",sans-serif;font-size:14px;
+}
+.parts-controls input[type=search]{flex:1;min-width:240px}
+.parts-controls label{font-size:13px;color:var(--ink-2);display:flex;align-items:center;gap:6px}
+.parts-count{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-3);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.parts-group{margin-top:34px}
+.parts-group h3{font-size:20px;font-weight:500;margin:0 0 4px;letter-spacing:-.01em}
+.parts-group .gcount{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-3);letter-spacing:.08em;margin-left:8px}
+.part-row{display:grid;grid-template-columns:230px 1fr 190px;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}
+.part-row:first-of-type{border-top:1px solid var(--line);margin-top:12px}
+.part-id{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--accent-ink);word-break:break-word}
+.part-desc{font-size:14.5px;color:var(--ink-2);margin:0}
+.part-desc .more-btn{background:none;border:0;padding:0;margin-left:6px;color:var(--accent-ink);cursor:pointer;font:inherit;font-size:13px}
+.part-meta{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.part-meta .imp{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-3);word-break:break-all}
+.part-exports{margin-top:6px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-3);word-break:break-word}
+.empty-note{padding:40px 0;color:var(--ink-3);font-size:15px}
+
+/* faq blocks reuse the home page look */
+.faq-box{border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:8px}
+.faq-box > div{padding:24px 26px;border-bottom:1px solid var(--line);background:var(--paper)}
+.faq-box > div:last-child{border-bottom:0}
+.faq-box h3{margin:0 0 8px;font-size:18px;font-weight:500;letter-spacing:-.01em;color:var(--ink)}
+.faq-box p{margin:0;font-size:15px;color:var(--ink-2);line-height:1.6}
+
+/* note box */
+.note-box{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;background:var(--paper);padding:18px 22px;margin-top:28px;font-size:15px;color:var(--ink-2)}
+.note-box b{color:var(--ink)}
+
+@media(max-width:980px){
+  .cell-grid.cols-3,.cell-grid.cols-2,.proof{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:24px}
+  .part-row{grid-template-columns:1fr;gap:6px}
+  .page-hero{padding:48px 0 40px}
+}
+
+/* home hero: libraries -> apps */
+.hero-split{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.stack{border:1px solid var(--line);border-radius:6px;background:var(--paper);padding:22px}
+.stack-h{font-family:"IBM Plex Mono",monospace;font-size:10.5px;text-transform:uppercase;letter-spacing:.16em;color:var(--ink-3);margin:0 0 12px}
+.stack-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);margin-bottom:8px}
+.stack-row b{font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:500;color:var(--accent-ink)}
+.stack-row span{font-size:12.5px;color:var(--ink-2);text-align:right}
+.stack-arrow{text-align:center;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);padding:8px 0 14px}
+.stack-apps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stack-app{border:1px solid var(--accent);border-radius:4px;padding:12px 10px;text-align:center;font-size:13.5px;color:var(--ink);background:var(--paper)}
+.stack-app small{display:block;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-top:4px}
+.stack-own{margin-top:8px;border:1px dashed var(--line);border-radius:4px;padding:10px;text-align:center;font-size:13px;color:var(--ink-3)}
+@media(max-width:980px){.hero-split{grid-template-columns:1fr;gap:32px}}

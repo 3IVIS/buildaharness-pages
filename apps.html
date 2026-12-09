@@ -1,0 +1,174 @@
+---
+active_nav: apps
+---
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="https://cdn.kiprotect.com/klaro/v0.7.18/klaro.js"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps — Aielia Chat, Write and Email, built from Build A Harness parts</title>
+<meta name="description" content="Aielia Chat, Write and Email are open-source apps built from the same Build A Harness libraries you can install. What each one is, what it is built from, and what is still early.">
+<link rel="canonical" href="https://buildaharness.com/apps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/apps">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Apps — Aielia Chat, Write and Email, built from Build A Harness parts">
+<meta property="og:description" content="Aielia Chat, Write and Email are open-source apps built from the same Build A Harness libraries you can install. What each one is, what it is built from, and what is still early.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Apps — Aielia Chat, Write and Email, built from Build A Harness parts">
+<meta name="twitter:description" content="Aielia Chat, Write and Email are open-source apps built from the same Build A Harness libraries you can install. What each one is, what it is built from, and what is still early.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261209">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">THE PROOF</div>
+    <h1>Three apps, <em>built from the same parts.</em></h1>
+    <p class="hero-sub">Aielia Chat, Write and Email run on the libraries you can install.</p>
+    <p class="lede">A library is easier to trust when something real depends on it. These are the apps that do, and each one shows what the parts do under real use. They also keep the parts honest: when a part is fixed, every app gets the fix.</p>
+    <div class="cta-row"><a class="btn" href="https://myaielia.com">Open Aielia ↗</a><a class="btn" style="background:transparent;color:var(--ink);border-color:var(--line);" href="/libraries">The libraries →</a></div>
+  </div>
+</section>
+
+<section class="section" id="apps">
+  <div class="wrap">
+    <div class="section-eyebrow">THE APPS</div>
+    <h2>Chat, Write and Email, <em>one codebase of parts.</em></h2>
+    <p class="section-lede">Screens and platform code stay in each app. Anything that a second app could use has been moved into a library and imported back.</p>
+    <div class="cell-grid cols-3">
+      
+      <div class="cell">
+        <div class="chip-row"><span class="pchip ok">available</span><span class="pchip">CLI · browser · desktop</span></div>
+        <h3>Aielia Chat</h3>
+        <p>A general assistant you can hand multi-step work to. Anything that cannot be undone (writing a file, running a command, sending an email) is staged for your approval first.</p>
+        <p style="font-size:14px;"><b>Built from:</b> approval bound to what was shown, change log and undo, the tool loop and gate, spend cap, fact memory, the 11-layer harness.</p>
+        <span class="more"><a href="https://myaielia.com">myaielia.com</a> · <a href="https://myaielia.com/install">install</a></span>
+      </div>
+      
+      <div class="cell">
+        <div class="chip-row"><span class="pchip warn">alpha</span><span class="pchip">browser · desktop</span></div>
+        <h3>Aielia Write</h3>
+        <p>A page for writing an article with the assistant beside it. It tracks claims and their sources, checks claims against web pages, code files and repositories, and changes the text only as suggestions you accept.</p>
+        <p style="font-size:14px;"><b>Built from:</b> claim checks, text anchors that survive edits, source passages, versions, suggestions before changes, untrusted-content wrapping.</p>
+        <span class="more"><a href="https://myaielia.com/write">myaielia.com/write</a></span>
+      </div>
+      
+      <div class="cell">
+        <div class="chip-row"><span class="pchip warn">in development</span><span class="pchip">desktop</span></div>
+        <h3>Aielia Email</h3>
+        <p>Review, to-dos, rules and filing for a mailbox, with sending and moving staged for approval. Mail providers include IMAP, Gmail, Microsoft Graph and Apple Mail. It has not yet been tested on real accounts, so treat it as early.</p>
+        <p style="font-size:14px;"><b>Built from:</b> mail triage, rules, send and move with approval and undo, provider ports, wrapping of mail text as untrusted.</p>
+        <span class="more">in the Aielia desktop app</span>
+      </div>
+    </div>
+    <div class="note-box"><b>What the apps still own.</b> Screens, platform glue (terminal, browser, desktop shell) and anything tied to one app's data stay in that app. The parts are what is shared, not the product.</div>
+  </div>
+</section>
+
+<section class="section alt" id="why">
+  <div class="wrap">
+    <div class="section-eyebrow">WHY IT MATTERS FOR YOU</div>
+    <h2>A fix to a part <em>reaches every app.</em></h2>
+    <div class="split">
+      <div>
+        <h3>What that gives you</h3>
+        <p>When an approval or undo bug is fixed, it is fixed once in the library, and Chat, Write and Email pick it up. The same goes for you if you depend on the library.</p>
+        <p>It also means the parts are exercised by apps with different shapes: a chat loop, a long-form editor and a mailbox, not one demo.</p>
+      </div>
+      <div>
+        <h3>Build your own</h3>
+        <p>Describe an app in a design file, and the generator writes a standalone project over the same parts, with a command line and tests. The screens are yours.</p>
+        <p><a class="text-link" href="/build">Design an app from parts →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+{% include footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

@@ -9,7 +9,7 @@
 import fs from 'fs';
 
 const OUT = '_data/versions.json';
-const PACKAGES = ['aielia', 'harness', 'runtime', 'react', 'canvas'];
+const PACKAGES = ['aielia', 'harness', 'runtime', 'react', 'canvas', 'flow-spec', 'app-node', 'app-generator', 'app-exporter'];
 const REPO = '3IVIS/buildaharness';
 const SEMVER = /^\d+\.\d+\.\d+$/;
 

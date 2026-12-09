@@ -53,33 +53,33 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Build A Harness — Open-Source Visual Canvas for AI Agent Harnesses</title>
+<title>Build A Harness — Open-Source Libraries for Reliable AI Agents, Proven by Three Apps</title>
 
-<meta name="description" content="Build A Harness is an open-source visual canvas and runtime for the control layer around AI agents: an 11-layer harness with a world model, control state, verification, and recovery. Compile one FlowSpec to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Apache 2.0.">
+<meta name="description" content="Open-source TypeScript libraries for approval, undo, spend caps, memory and verification in AI agents. Aielia Chat, Write and Email are built from them. Apache 2.0, public alpha.">
 
 <link rel="canonical" href="https://buildaharness.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://buildaharness.com/">
 <meta property="og:site_name" content="Build A Harness">
-<meta property="og:title" content="Build A Harness — Open-Source Visual Canvas for AI Agent Harnesses">
-<meta property="og:description" content="Build A Harness is an open-source visual canvas and runtime for the control layer around AI agents: an 11-layer harness with a world model, control state, verification, and recovery. Compile one FlowSpec to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Apache 2.0.">
+<meta property="og:title" content="Build A Harness — Open-Source Libraries for Reliable AI Agents, Proven by Three Apps">
+<meta property="og:description" content="Open-source TypeScript libraries for approval, undo, spend caps, memory and verification in AI agents. Aielia Chat, Write and Email are built from them. Apache 2.0, public alpha.">
 <meta property="og:image" content="https://buildaharness.com/og-image.png">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Build A Harness — Open-Source Visual Canvas for AI Agent Harnesses">
-<meta name="twitter:description" content="Build A Harness is an open-source visual canvas and runtime for the control layer around AI agents: an 11-layer harness with a world model, control state, verification, and recovery. Compile one FlowSpec to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Apache 2.0.">
+<meta name="twitter:title" content="Build A Harness — Open-Source Libraries for Reliable AI Agents, Proven by Three Apps">
+<meta name="twitter:description" content="Open-source TypeScript libraries for approval, undo, spend caps, memory and verification in AI agents. Aielia Chat, Write and Email are built from them. Apache 2.0, public alpha.">
 <meta name="twitter:image" content="https://buildaharness.com/og-image.png">
-<meta name="twitter:image:alt" content="Build A Harness — visual canvas comparing a simple agent loop with a full 11-layer AI agent harness.">
+<meta name="twitter:image:alt" content="Build A Harness — open-source libraries for reliable AI agents.">
 
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Build A Harness — visual canvas for AI agent harnesses.">
+<meta property="og:image:alt" content="Build A Harness — open-source libraries for reliable AI agents.">
 <meta property="og:locale" content="en_US">
 
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="3IVIS">
-<meta name="keywords" content="AI agent harness, harness engineering, agent reliability, visual canvas, LangGraph, CrewAI, Mastra, Microsoft Agent Framework, Langfuse, MCP, A2A, FlowSpec, agent evaluation, open source">
+<meta name="keywords" content="AI agent library, agent approval, undo for AI agents, agent spend cap, agent memory, harness engineering, open source, TypeScript, LangGraph, Mastra, MCP, Aielia">
 
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
@@ -121,10 +121,10 @@
       "@id": "https://buildaharness.com/#software",
       "name": "Build A Harness",
       "applicationCategory": "DeveloperApplication",
-      "applicationSubCategory": "AI agent orchestration",
+      "applicationSubCategory": "AI agent libraries",
       "operatingSystem": "Docker (Linux, macOS, Windows)",
       "softwareVersion": "0.8.0",
-      "releaseNotes": "Public alpha: assistant, visual canvas, 4 framework adapters, and Langfuse observability.",
+      "releaseNotes": "Public alpha: parts libraries on npm, three apps built from them, a visual canvas and framework adapters.",
       "datePublished": "2025-01-01",
       "dateModified": "2026-09-04",
       "image": "https://buildaharness.com/og-image.png",
@@ -133,8 +133,8 @@
       "softwareRequirements": "Docker",
       "programmingLanguage": ["Python", "TypeScript"],
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
-      "description": "Open-source visual canvas for production AI agent harnesses. Draw a workflow once and compile the same FlowSpec to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework, with built-in Langfuse observability, HITL controls, and REST/MCP/A2A deployment.",
-      "keywords": "AI agent harness, agent orchestration, visual canvas, LangGraph, CrewAI, Mastra, Microsoft Agent Framework, Langfuse, MCP, A2A, FlowSpec",
+      "description": "Open-source TypeScript libraries for the parts of a reliable agent (approval bound to what was shown, undo, spend caps, untrusted-content handling, memory, verification), proven by three apps built from them: Aielia Chat, Write and Email. Also a visual canvas and framework adapters.",
+      "keywords": "AI agent library, agent approval, undo for AI agents, spend cap, agent memory, harness engineering, FlowSpec, LangGraph, Mastra, MCP",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "author": { "@id": "https://buildaharness.com/#org" },
       "isAccessibleForFree": true
@@ -162,7 +162,7 @@
       "url": "https://buildaharness.com/",
       "dateModified": "2026-09-04",
       "publisher": { "@id": "https://buildaharness.com/#org" },
-      "description": "Open-source AI agent that does real work, held in bounds by a harness, plus a visual canvas for production AI agent harnesses."
+      "description": "Open-source libraries for reliable AI agents, proven by three apps built from them."
     }
   ]
 }
@@ -1127,6 +1127,7 @@ pre{
   }
 }
 </style>
+<link rel="stylesheet" href="/assets/library.css?v=20261209">
 <link rel="stylesheet" href="/assets/site-nav.css">
 </head>
 
@@ -1136,129 +1137,173 @@ pre{
 
 <section class="hero">
 
-  <div class="wrap hero-grid">
+  <div class="wrap hero-split">
 
     <div>
 
       <div class="eyebrow">
-        OPEN SOURCE · APACHE 2.0 · SELF-HOSTED
+        OPEN SOURCE · APACHE 2.0 · PUBLIC ALPHA
       </div>
 
       <h1>
-        Build a harness<br>
-        <em>around your agent.</em>
+        A harness library,<br>
+        <em>proven by three apps.</em>
       </h1>
 
       <p class="hero-sub">
-        An open-source visual canvas and runtime for the layer that makes agents reliable —
-        world model, control state, verification, recovery. Draw it once, compile the same
-        FlowSpec to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework.
+        Open-source parts for approval, undo, spend caps, memory and verification.
+        Install the ones you need.
       </p>
 
       <p class="lede">
-        A <strong>harness</strong> is the governance and reliability control plane around an
-        autonomous agent — the agent proposes, the harness decides what happens next. Use three
-        nodes or all eleven layers. The reference application, <a href="https://myaielia.com" style="color:var(--accent-ink);">Aielia</a>,
-        runs the full implementation on every turn.
+        Aielia Chat, Write and Email are built from the same libraries you can install, so a fix
+        to a part reaches every app. Use one part, the whole 11-layer harness, or
+        <a href="/build" style="color:var(--accent-ink);">design an app from parts</a>.
       </p>
 
       <div class="cta-row">
-        <a class="btn" href="/build">
-          Build your own harness →
+        <a class="btn" href="/libraries">
+          Browse the libraries →
         </a>
 
-        <button type="button" class="btn js-copy-cmd" data-copy="./scripts/setup-env.sh &amp;&amp; docker compose up"
-          style="background:transparent;color:var(--ink);border-color:var(--line);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;cursor:pointer;">
-          ./scripts/setup-env.sh &amp;&amp; docker compose up
-        </button>
+        <button type="button" class="install-line js-copy-cmd" data-copy="npm i @buildaharness/runtime"><span class="prompt">$</span><span>npm i @buildaharness/runtime</span></button>
+
+        <a class="btn" href="/apps" style="background:transparent;color:var(--ink);border-color:var(--line);">
+          See the apps →
+        </a>
       </div>
 
     </div>
 
-    <div class="blueprint">
-      <p class="sr-only">Diagram: a simple agent loop (input → LLM call → tool call → output) compared with a full Build A Harness — an 11-layer architecture across 27 nodes that adds caller state, a world model, reasoning, a 5-tier control layer, planning, execution, 9-layer verification, recovery, memory, optional learning, and an output reviewer pass.</p>
-      <div class="hd-root">
-
-        <!-- LEFT: simple agent loop -->
-        <div class="hd-panel">
-          <div class="hd-panel-head hd-head-simple hd-anim" style="--d:.05s">Simple Agent Loop</div>
-          <div class="hd-nodes">
-            <div class="hd-node hd-flow-node hd-anim" style="--d:.1s">
-              <span class="hd-dot" style="background:#0891b2"></span>Input / Caller
-            </div>
-            <div class="hd-arrow hd-anim" style="--d:.2s"></div>
-            <div class="hd-node hd-flow-node hd-anim" style="--d:.3s">
-              <span class="hd-dot" style="background:#7c3aed"></span>LLM Call
-            </div>
-            <div class="hd-arrow hd-anim" style="--d:.4s"></div>
-            <div class="hd-node hd-flow-node hd-anim" style="--d:.5s">
-              <span class="hd-dot" style="background:#d97706"></span>Tool Call<span class="hd-loop-tag">↺ loop</span>
-            </div>
-            <div class="hd-arrow hd-anim" style="--d:.6s"></div>
-            <div class="hd-node hd-flow-node hd-anim" style="--d:.7s">
-              <span class="hd-dot" style="background:#059669"></span>Output
-            </div>
-          </div>
-          <div class="hd-footnote hd-anim" style="--d:.9s">
-            prompt in → answer out<br>no world model · no control state · no verification
-          </div>
-        </div>
-
-        <!-- DIVIDER -->
-        <div class="hd-vs-col">
-          <div class="hd-vs-line"></div>
-          <div class="hd-vs-badge">vs</div>
-          <div class="hd-vs-line"></div>
-        </div>
-
-        <!-- RIGHT: full harness -->
-        <div class="hd-panel">
-          <div class="hd-panel-head hd-head-harness hd-anim" style="--d:.05s">Full Harness — Implemented</div>
-          <div class="hd-layers">
-            <div class="hd-layer hd-anim" style="--d:.15s;--lc:#0891b2">
-              <span class="hd-ln">Caller State</span><span class="hd-ld">constraints · clarification · propagation</span>
-            </div>
-            <div class="hd-layer hd-anim" style="--d:.28s;--lc:#7c3aed">
-              <span class="hd-ln">World Model</span><span class="hd-ld">beliefs · contradictions · generation_id</span>
-            </div>
-            <div class="hd-layer hd-anim" style="--d:.41s;--lc:#16a34a">
-              <span class="hd-ln">Reasoning</span><span class="hd-ld">evidence · hypotheses (4 sources) · VOI</span>
-            </div>
-            <div class="hd-layer hd-layer-key hd-anim" style="--d:.54s;--lc:#a21caf">
-              <span class="hd-ln">Control</span><span class="hd-ld">5-tier resolver · deadlock detect</span><span class="hd-key-badge">key</span>
-            </div>
-            <div class="hd-layer hd-anim" style="--d:.67s;--lc:#2563eb">
-              <span class="hd-ln">Planning</span><span class="hd-ld">task graph (6-state) · parallel concurrency</span>
-            </div>
-            <div class="hd-pair hd-anim" style="--d:.8s">
-              <div class="hd-layer" style="--lc:#d97706">
-                <span class="hd-ln">Execution</span><span class="hd-ld">VOI · review gate</span>
-              </div>
-              <div class="hd-layer" style="--lc:#dc2626">
-                <span class="hd-ln">Verification</span><span class="hd-ld">9 layers</span>
-              </div>
-            </div>
-            <div class="hd-pair hd-anim" style="--d:.93s">
-              <div class="hd-layer" style="--lc:#ea580c">
-                <span class="hd-ln">Recovery</span><span class="hd-ld">6 strategies</span>
-              </div>
-              <div class="hd-layer" style="--lc:#65a30d">
-                <span class="hd-ln">Memory</span><span class="hd-ld">compression · journal</span>
-              </div>
-            </div>
-            <div class="hd-layer hd-layer-opt hd-anim" style="--d:1.06s;--lc:#64748b">
-              <span class="hd-ln">Learning</span><span class="hd-ld">experience store · warm start (optional)</span>
-            </div>
-            <div class="hd-layer hd-anim" style="--d:1.19s;--lc:#059669">
-              <span class="hd-ln">Output &amp; Reviewer Pass</span><span class="hd-ld">contract · 3-lens review</span>
-            </div>
-          </div>
-          <div class="hd-footnote hd-anim" style="--d:1.35s">
-            27 nodes · 11 layers · world model + 5-tier control · 9-layer verification
-          </div>
-        </div>
-
+    <div class="stack" aria-label="Libraries on npm are imported by the apps">
+      <p class="stack-h">Libraries · on npm</p>
+      <div class="stack-row"><b>runtime</b><span>approval · undo · memory · mail</span></div>
+      <div class="stack-row"><b>harness</b><span>the 11-layer engine</span></div>
+      <div class="stack-row"><b>app-node</b><span>files · shell · command line</span></div>
+      <div class="stack-row"><b>flow-spec · generator · exporter</b><span>design → project</span></div>
+      <div class="stack-arrow">imported by</div>
+      <p class="stack-h">Apps · built from them</p>
+      <div class="stack-apps">
+        <div class="stack-app">Chat<small>available</small></div>
+        <div class="stack-app">Write<small>alpha</small></div>
+        <div class="stack-app">Email<small>in development</small></div>
       </div>
+      <div class="stack-own">…and the app you design</div>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="section" id="parts">
+
+  <div class="wrap">
+
+    <div class="section-eyebrow">
+      THE PARTS
+    </div>
+
+    <h2>
+      Install the part, <em>not the platform.</em>
+    </h2>
+
+    <p class="section-lede">
+      Each part is plain TypeScript over ports you supply (a store, a clock, a model client), so it
+      works with whatever calls your model and runs your tools. These came out of Aielia and were
+      moved into libraries so a second app could use them.
+    </p>
+
+    <div class="cell-grid cols-3">
+      <div class="cell">
+        <h3>Approval bound to what was shown</h3>
+        <p>Stage an action, show a preview, and apply it only against the fingerprint of that preview. If the target changed, nothing runs.</p>
+      </div>
+      <div class="cell">
+        <h3>Change log and undo</h3>
+        <p>Log a change first, undo it later. Undo never overwrites an item that changed since, and what cannot be undone is marked as such.</p>
+      </div>
+      <div class="cell">
+        <h3>Spend cap</h3>
+        <p>A model client with a spending cap in dollars and a record of what each type of call cost.</p>
+      </div>
+      <div class="cell">
+        <h3>Untrusted content</h3>
+        <p>Outside text is marked as data for the model: wrapped, with look-alike tags neutralised and flagged text warned about.</p>
+      </div>
+      <div class="cell">
+        <h3>Fact memory</h3>
+        <p>A write gate that redacts secrets and holds instruction-shaped claims, keyed facts, and an audit log with undo. You supply the store.</p>
+      </div>
+      <div class="cell">
+        <h3>Tool loop and gate</h3>
+        <p>The generic half of a tool-using turn: gate each call by its declared effect, run it, record it, and stop with an answer, a pause for approval or an escalation.</p>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:48px;">
+      <div>
+        <h3>How it reads</h3>
+        <p>Approval is a few calls. The person approves a fingerprint of exactly what they were shown, and a record that was applied cannot be applied again.</p>
+        <p><a class="text-link" href="/libraries">The full example, and the undo one →</a></p>
+      </div>
+      <div class="code-card"><div class="code-bar">approval.ts</div><pre><code>const pending = await approvals.stage('send_email',
+  { to: 'a@example.com', body: 'Hello' })
+
+// The person sees pending.shown, then approves:
+await approvals.approve(pending.id, pending.fingerprint)
+// Applied once, and only against what was shown.</code></pre></div>
+    </div>
+
+    <div class="cta-row" style="margin-top:36px;">
+      <a class="btn" href="/libraries">Browse the libraries →</a>
+      <a class="btn" href="/parts" style="background:transparent;color:var(--ink);border-color:var(--line);">All <span id="home-part-count">300</span> parts →</a>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="section alt" id="apps">
+
+  <div class="wrap">
+
+    <div class="section-eyebrow">
+      THE PROOF
+    </div>
+
+    <h2>
+      Three apps, <em>one set of parts.</em>
+    </h2>
+
+    <p class="section-lede">
+      Aielia Chat, Write and Email depend on these libraries. When a part is fixed, every app gets
+      the fix, and the parts are exercised by a chat loop, a long-form editor and a mailbox, not a
+      single demo. Screens and platform code stay in each app.
+    </p>
+
+    <div class="cell-grid cols-3">
+      <div class="cell">
+        <div class="chip-row"><span class="pchip ok">available</span><span class="pchip">CLI · browser · desktop</span></div>
+        <h3>Aielia Chat</h3>
+        <p>A general assistant for multi-step work. Anything that cannot be undone (a file write, a command, an email) is staged for your approval first.</p>
+        <span class="more"><a href="https://myaielia.com">myaielia.com</a> · <code>npx @buildaharness/aielia</code></span>
+      </div>
+      <div class="cell">
+        <div class="chip-row"><span class="pchip warn">alpha</span><span class="pchip">browser · desktop</span></div>
+        <h3>Aielia Write</h3>
+        <p>Write an article with the assistant beside it. It tracks claims and their sources, checks claims against what you point it at, and changes the text only as suggestions you accept.</p>
+        <span class="more"><a href="https://myaielia.com/write">myaielia.com/write</a></span>
+      </div>
+      <div class="cell">
+        <div class="chip-row"><span class="pchip warn">in development</span><span class="pchip">desktop</span></div>
+        <h3>Aielia Email</h3>
+        <p>Review, to-dos, rules and filing for a mailbox, with sending and moving staged for approval. Not yet tested on real accounts, so treat it as early.</p>
+        <span class="more"><a href="/apps">What it is built from →</a></span>
+      </div>
+    </div>
+
+    <div class="cta-row" style="margin-top:32px;">
+      <a class="btn" href="/apps">See what each app is built from →</a>
     </div>
 
   </div>
@@ -1270,16 +1315,18 @@ pre{
   <div class="wrap">
 
     <div class="section-eyebrow">
-      WHY A HARNESS, NOT JUST A WORKFLOW
+      WHERE THE PARTS CAME FROM
     </div>
 
     <h2>
-      A harness does what a
-      <em>workflow can't.</em>
+      An 11-layer harness, <em>if you want the whole thing.</em>
     </h2>
 
     <p class="section-lede">
-      A workflow routes prompts from node to node. A harness governs what the AI believes, what it's allowed to do, how it catches its own mistakes, and what it learns for next time. Use three nodes or eleven — the same FlowSpec runs either.
+      The parts grew out of a reference architecture: a world model, control state, verification and
+      recovery around an agent, which Aielia runs. A workflow routes prompts from node to node; a
+      harness governs what the AI believes, what it is allowed to do, and how it catches its own
+      mistakes. Use the engine (<code style="font-size:14px">@buildaharness/harness</code>) as a whole, or take only the parts.
     </p>
 
     <div class="cards">
@@ -1315,7 +1362,7 @@ pre{
     </div>
 
     <p style="font-size:14px;color:var(--ink-3);margin-top:28px;font-family:'IBM Plex Mono',monospace;text-align:center;">
-      27 node types · 14 execution + 13 harness · 4 framework adapters · Langfuse observability
+      29 node types · 16 execution + 13 harness · 4 framework adapters · Langfuse observability
     </p>
 
   </div>
@@ -1330,13 +1377,13 @@ pre{
     </div>
 
     <h2>
-      Underneath the assistant is
-      <em>a visual builder.</em>
+      Design an app from parts, <em>or draw a harness.</em>
     </h2>
 
     <p class="section-lede">
-      The same 11 layers Aielia runs are node types on a canvas. Draw the graph and it is
-      written to FlowSpec — an open JSON file you own — and the same file compiles to
+      Describe an app in a design file and the generator writes a standalone TypeScript project
+      over the shared parts, with a command line and tests. Or draw the 11 layers as nodes on a
+      canvas: they are written to FlowSpec, an open JSON file you own, which compiles to
       LangGraph, CrewAI, Mastra, or Microsoft Agent Framework. Use three nodes or all eleven;
       every subset is valid.
     </p>
@@ -1344,8 +1391,8 @@ pre{
     <div class="cards">
 
       <div class="card">
-        <h3>27 node types</h3>
-        <p>14 execution nodes and 13 harness nodes — world model, 5-tier control state, 9-layer verify gate, six recovery strategies, adversarial reviewer pass. Mix and match any subset.</p>
+        <h3>29 node types</h3>
+        <p>16 execution nodes and 13 harness nodes — world model, 5-tier control state, 9-layer verify gate, six recovery strategies, adversarial reviewer pass. Mix and match any subset.</p>
       </div>
 
       <div class="card">
@@ -1371,7 +1418,7 @@ pre{
     </div>
 
     <p style="font-size:14px;color:var(--ink-3);margin-top:24px;font-family:'IBM Plex Mono',monospace;text-align:center;">
-      27 nodes · 11 layers · FlowSpec v1.0.0 · open, portable JSON · Apache 2.0
+      29 nodes · 11 layers · FlowSpec v1.0.0 · open, portable JSON · Apache 2.0
     </p>
 
   </div>
@@ -1553,7 +1600,7 @@ pre{
     </h2>
 
     <p class="section-lede">
-      The canvas, framework adapters, observability layer, and the full harness node library are working and ready to use. Your real harnesses, bug reports, and contributions shape what gets fixed and what gets prioritised next.
+      The libraries, the three apps, the canvas, framework adapters, observability layer, and the full harness node library are working and ready to use. Your real harnesses, bug reports, and contributions shape what gets fixed and what gets prioritised next.
     </p>
 
     <div style="display:flex;gap:16px;align-items:flex-start;border:1px solid oklch(.78 .090 60);border-left:3px solid oklch(.62 .14 60);border-radius:4px;padding:18px 20px;background:oklch(.96 .030 60);margin-bottom:36px;">
@@ -1571,7 +1618,7 @@ pre{
       <div style="padding:26px 24px 24px;background:var(--paper);display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line);">
         <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.18em;">track <b style="color:var(--accent-ink);font-weight:500;">A</b> · run &amp; report</div>
         <h3 style="margin:0;font-size:19px;font-weight:500;letter-spacing:-.01em;line-height:1.25;">Run it against real flows</h3>
-        <p style="margin:0;font-size:14.5px;line-height:1.55;color:var(--ink-2);">One <code style="font-size:13px;">docker compose up</code> starts all twelve services. Point it at a real flow — your actual use case, not a toy example. When something breaks, crashes silently, or produces wrong output, open a bug report with your FlowSpec JSON, the runtime you used, and the full error. The more specific, the faster it gets fixed.</p>
+        <p style="margin:0;font-size:14.5px;line-height:1.55;color:var(--ink-2);">One <code style="font-size:13px;">docker compose up</code> starts all thirteen services. Point it at a real flow — your actual use case, not a toy example. When something breaks, crashes silently, or produces wrong output, open a bug report with your FlowSpec JSON, the runtime you used, and the full error. The more specific, the faster it gets fixed.</p>
         <a href="https://github.com/3IVIS/buildaharness/issues/new?template=bug_report.md" target="_blank" rel="noopener" style="margin-top:auto;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--accent-ink);text-decoration:none;border-bottom:1px solid currentColor;align-self:flex-start;padding-bottom:1px;">Report a bug →</a>
       </div>
 
@@ -1612,12 +1659,12 @@ pre{
 
       <div style="padding:24px 26px;border-bottom:1px solid var(--line);background:var(--paper);">
         <h3 style="margin:0 0 8px;font-size:18px;font-weight:500;letter-spacing:-.01em;color:var(--ink);">What is Build A Harness?</h3>
-        <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.6;">Build A Harness is an open-source (Apache 2.0) visual canvas for designing, testing, and deploying production AI agent harnesses. Draw the full architecture using 27 node types — 14 execution nodes plus 13 harness nodes that implement the complete 11-layer control architecture: world model, 5-tier control state, 9-layer verification, 6 recovery strategies, and cross-run learning. A single FlowSpec export compiles the same design to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework — no rewriting the design, and a compile-time capability check fails fast if a target runtime can't fully support what the spec needs rather than silently degrading it. Every run is traced automatically via Langfuse, HITL controls let humans pause and resume any flow, and one API call publishes the harness simultaneously as a REST endpoint, an MCP tool, and an A2A agent. Everything runs locally via Docker — no cloud account required.</p>
+        <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.6;">Build A Harness is a set of open-source (Apache 2.0) TypeScript libraries for the parts of a reliable agent: approval bound to what was shown, undo, spend caps, untrusted-content handling, memory and verification. Aielia Chat, Write and Email are built from them. It also includes a visual canvas that compiles a FlowSpec to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework, and an 11-layer harness engine that the parts grew out of.</p>
       </div>
 
       <div style="padding:24px 26px;border-bottom:1px solid var(--line);background:var(--paper);">
-        <h3 style="margin:0 0 8px;font-size:18px;font-weight:500;letter-spacing:-.01em;color:var(--ink);">Is there an assistant built on it?</h3>
-        <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.6;">Yes — <a href="https://myaielia.com" style="color:var(--accent-ink);">Aielia</a>, an open-source AI agent that takes on multi-step work while the full 11-layer harness controls what it may do, believe, and spend — and stages anything irreversible (sending email, writing a file, running a command) for your approval. It has its own site at <a href="https://myaielia.com" style="color:var(--accent-ink);">myaielia.com</a>; the source lives in <code style="font-size:13px">packages/aielia</code> of this repository.</p>
+        <h3 style="margin:0 0 8px;font-size:18px;font-weight:500;letter-spacing:-.01em;color:var(--ink);">Are there apps built on it?</h3>
+        <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.6;">Yes. <a href="/apps" style="color:var(--accent-ink);">Three of them</a>: Aielia Chat, Write and Email. Chat is <a href="https://myaielia.com" style="color:var(--accent-ink);">Aielia</a>, an open-source AI agent that takes on multi-step work while the full 11-layer harness controls what it may do, believe, and spend — and stages anything irreversible (sending email, writing a file, running a command) for your approval. It has its own site at <a href="https://myaielia.com" style="color:var(--accent-ink);">myaielia.com</a>; the source lives in <code style="font-size:13px">packages/aielia</code> of this repository.</p>
       </div>
 <div style="padding:24px 26px;border-bottom:1px solid var(--line);background:var(--paper);">
         <h3 style="margin:0 0 8px;font-size:18px;font-weight:500;letter-spacing:-.01em;color:var(--ink);">What's the difference between a harness and a workflow?</h3>
@@ -1626,7 +1673,7 @@ pre{
 
       <div style="padding:24px 26px;border-bottom:1px solid var(--line);background:var(--paper);">
         <h3 style="margin:0 0 8px;font-size:18px;font-weight:500;letter-spacing:-.01em;color:var(--ink);">Can I build my own harness?</h3>
-        <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.6;">Yes. <a href="/build" style="color:var(--accent-ink);">Build your own</a> covers the visual canvas, the 27 node types, FlowSpec, the four framework adapters, Langfuse tracing, and REST/MCP/A2A deployment. FlowSpec v1.0.0 is stable and open for third-party node packs (<code style="font-size:13px">@buildaharness/nodes/…</code>).</p>
+        <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.6;">Yes, in two ways. Install the <a href="/libraries" style="color:var(--accent-ink);">libraries</a> and use the parts you need, or <a href="/build" style="color:var(--accent-ink);">design an app from parts</a>, which covers the visual canvas, the 29 node types, FlowSpec, the four framework adapters, Langfuse tracing, and REST/MCP/A2A deployment. FlowSpec v1.0.0 is stable and open for third-party node packs (<code style="font-size:13px">@buildaharness/nodes/…</code>).</p>
       </div>
 
       <div style="padding:24px 26px;border-bottom:1px solid var(--line);background:var(--paper);">
@@ -1653,12 +1700,12 @@ pre{
     {
       "@type": "Question",
       "name": "What is Build A Harness?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Build A Harness is an open-source (Apache 2.0) visual canvas for designing, testing, and deploying production AI agent harnesses. Draw the full architecture using 27 node types — 14 execution nodes plus 13 harness nodes that implement the complete 11-layer control architecture: world model, 5-tier control state, 9-layer verification, 6 recovery strategies, and cross-run learning. A single FlowSpec export compiles the same design to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework — no rewriting the design, and a compile-time capability check fails fast if a target runtime can't fully support what the spec needs rather than silently degrading it. Every run is traced automatically via Langfuse, HITL controls let humans pause and resume any flow, and one API call publishes the harness as a REST endpoint, an MCP tool, and an A2A agent simultaneously. Everything runs locally via Docker — no cloud account required." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Build A Harness is a set of open-source (Apache 2.0) TypeScript libraries for the parts of a reliable agent: approval bound to what was shown, undo, spend caps, untrusted-content handling, memory and verification. Aielia Chat, Write and Email are built from them. It also includes a visual canvas that compiles a FlowSpec to LangGraph, CrewAI, Mastra, or Microsoft Agent Framework, and an 11-layer harness engine that the parts grew out of." }
     },
     {
       "@type": "Question",
-      "name": "Is there an assistant built on it?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes — Aielia, an open-source AI agent that takes on multi-step work while the full 11-layer harness controls what it may do, believe, and spend — and stages anything irreversible (sending email, writing a file, running a command) for your approval. It has its own site at myaielia.com; the source lives in packages/aielia of this repository." }
+      "name": "Are there apps built on it?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Three of them: Aielia Chat, Write and Email. Chat is Aielia, an open-source AI agent that takes on multi-step work while the full 11-layer harness controls what it may do, believe, and spend, and stages anything irreversible (sending email, writing a file, running a command) for your approval. Write is in alpha and Email is in development. Aielia has its own site at myaielia.com; the source lives in packages/aielia of this repository." }
     },
     {
       "@type": "Question",
@@ -1668,7 +1715,7 @@ pre{
     {
       "@type": "Question",
       "name": "Can I build my own harness?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Build your own page covers the visual canvas, the 27 node types, FlowSpec, the four framework adapters (LangGraph, CrewAI, Mastra, Microsoft Agent Framework), Langfuse tracing, and REST/MCP/A2A deployment. FlowSpec v1.0.0 is stable and open for third-party node packs (@buildaharness/nodes/…)." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, in two ways. Install the libraries and use the parts you need, or design an app from parts, which covers the visual canvas, the 29 node types, FlowSpec, the four framework adapters (LangGraph, CrewAI, Mastra, Microsoft Agent Framework), Langfuse tracing, and REST/MCP/A2A deployment. FlowSpec v1.0.0 is stable and open for third-party node packs (@buildaharness/nodes/…)." }
     },
     {
       "@type": "Question",
@@ -1687,44 +1734,6 @@ pre{
 
 {% include footer.html %}
 
-
-<script>
-(function(){
-  function ready(fn){document.readyState!=='loading'?fn():document.addEventListener('DOMContentLoaded',fn);}
-  ready(function(){
-    var flowNodes=document.querySelectorAll('.hd-flow-node');
-    var layers=document.querySelectorAll('.hd-layer');
-    if(!flowNodes.length)return;
-
-    // Simple loop: INPUT → LLM → TOOL → LLM (loop back) → OUTPUT, repeat
-    var loopSeq=[0,1,2,1,3];
-    var fi=0;
-    function tickFlow(){
-      flowNodes.forEach(function(n){n.classList.remove('hd-active');});
-      flowNodes[loopSeq[fi]].classList.add('hd-active');
-      fi=(fi+1)%loopSeq.length;
-    }
-
-    // Harness: cycle through all layers
-    var li=0;
-    function tickLayers(){
-      layers.forEach(function(l){l.classList.remove('hd-active');});
-      layers[li%layers.length].classList.add('hd-active');
-      li++;
-    }
-
-    // Start after initial fade-in completes
-    setTimeout(function(){
-      tickFlow();
-      setInterval(tickFlow,750);
-    },2000);
-    setTimeout(function(){
-      tickLayers();
-      setInterval(tickLayers,550);
-    },2300);
-  });
-})();
-</script>
 
 <script>
 (function(){
@@ -1754,6 +1763,13 @@ pre{
       }).catch(function(){});
     });
   });
+})();
+</script>
+
+<script>
+(function(){
+  var n=document.getElementById('home-part-count'); if(!n) return;
+  fetch('/parts-data.json').then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.count)n.textContent=d.count;}).catch(function(){});
 })();
 </script>
 

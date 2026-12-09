@@ -1,0 +1,31 @@
+name: Fetch Parts Catalogue
+
+on:
+  schedule:
+    - cron: '45 3 * * *'   # daily, after the versions workflow
+  workflow_dispatch:
+  repository_dispatch:
+    types: [product-release]   # sent by the product repo's release workflow
+
+jobs:
+  fetch-parts:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch the catalogue into parts-data.json
+        run: node scripts/fetch-parts.mjs
+      - name: Commit if changed
+        run: |
+          if ! git diff --quiet -- parts-data.json || [ -n "$(git ls-files --others --exclude-standard parts-data.json)" ]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add parts-data.json
+            git commit -m "chore: refresh parts catalogue [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+            git pull --rebase origin main
+            git push
+          fi
