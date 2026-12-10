@@ -1,0 +1,1180 @@
+---
+active_nav: canvas
+---
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="https://cdn.kiprotect.com/klaro/v0.7.18/klaro.js"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build A Harness Canvas — Draw an Agent Harness and Compile It</title>
+
+<meta name="description" content="A visual canvas for agent flows: draw with execution and harness nodes, save as open FlowSpec JSON, and compile to LangGraph, CrewAI, Mastra or Microsoft Agent Framework. Runs on your machine. Apache 2.0, public alpha.">
+
+<link rel="canonical" href="https://buildaharness.com/canvas">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/canvas">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Build A Harness Canvas — Draw an Agent Harness and Compile It">
+<meta property="og:description" content="A visual canvas for agent flows: draw with execution and harness nodes, save as open FlowSpec JSON, and compile to LangGraph, CrewAI, Mastra or Microsoft Agent Framework. Runs on your machine. Apache 2.0, public alpha.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Build A Harness Canvas — Draw an Agent Harness and Compile It">
+<meta name="twitter:description" content="A visual canvas for agent flows: draw with execution and harness nodes, save as open FlowSpec JSON, and compile to LangGraph, CrewAI, Mastra or Microsoft Agent Framework. Runs on your machine. Apache 2.0, public alpha.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="twitter:image:alt" content="Build A Harness — visual canvas comparing a simple agent loop with a full 11-layer AI agent harness.">
+
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Build A Harness — visual canvas for AI agent harnesses.">
+<meta property="og:locale" content="en_US">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<meta name="keywords" content="open source AI assistant, self-hosted AI assistant, AI assistant with human approval, OpenClaw alternative, Hermes Agent alternative, AI agent harness, harness engineering, visual canvas, LangGraph, CrewAI, Mastra, Microsoft Agent Framework, Langfuse, MCP, A2A, FlowSpec">
+
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+<meta name="theme-color" content="#4F46E5">
+
+
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+
+
+<style>
+:root{
+  --bg:oklch(.972 .008 270);
+  --bg-2:oklch(.948 .012 270);
+  --paper:oklch(.985 .008 270);
+  --ink:oklch(.19 .024 270);
+  --ink-2:oklch(.37 .02 270);
+  --ink-3:oklch(.55 .018 270);
+  --line:oklch(.84 .014 270);
+  --accent:oklch(.46 .16 268);
+  --accent-ink:oklch(.36 .16 270);
+  --green:oklch(.38 .12 148);
+  --green-tint:oklch(.93 .04 148);
+}
+
+*{box-sizing:border-box}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+html,body{
+  margin:0;
+  padding:0;
+  background:var(--bg);
+  color:var(--ink);
+}
+
+body{
+  font-family:"IBM Plex Sans",sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+.wrap{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 40px;
+}
+
+/* header */
+
+header{
+  border-bottom:1px solid var(--line);
+  background:var(--paper);
+  position:relative;
+}
+
+.site-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding-top:18px;padding-bottom:18px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  color:var(--ink);
+}
+
+.brand .name{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:15px;
+  white-space:nowrap;
+}
+
+.hdr-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 16px;
+  border-radius:6px;
+  text-decoration:none;
+  background:var(--ink);
+  color:white;
+  font-family:"IBM Plex Mono",monospace;
+  font-size:12px;
+  border:1px solid var(--ink);
+}
+
+/* hero */
+
+.hero{
+  padding:72px 0 80px;
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+.eyebrow{
+  font-family:"IBM Plex Mono",monospace;
+  text-transform:uppercase;
+  font-size:11px;
+  letter-spacing:.16em;
+  color:var(--accent-ink);
+  margin-bottom:26px;
+}
+
+h1{
+  font-size:64px;
+  line-height:1.02;
+  letter-spacing:-.04em;
+  font-weight:300;
+  margin:0 0 28px;
+}
+
+h1 em{
+  font-family:"Instrument Serif",serif;
+  font-style:italic;
+  color:var(--accent-ink);
+  font-weight:400;
+}
+
+.hero-sub{
+  font-size:22px;
+  font-weight:300;
+  color:var(--ink);
+  letter-spacing:-.02em;
+  margin:0 0 20px;
+  line-height:1.3;
+}
+
+.lede{
+  font-size:18px;
+  color:var(--ink-2);
+  max-width:620px;
+  margin-bottom:28px;
+}
+
+.runtime-pills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:18px;
+}
+
+.rt-pill{
+  padding:6px 12px;
+  border-radius:4px;
+  background:var(--green-tint);
+  color:var(--green);
+  border:1px solid oklch(.72 .09 148);
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+}
+
+.hero-subnote{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.12em;
+  color:var(--ink-3);
+  margin-bottom:28px;
+}
+
+.cta-row{
+  display:flex;
+  align-items:center;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+.cta-note{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  color:var(--ink-3);
+  text-transform:uppercase;
+  letter-spacing:.12em;
+}
+
+/* hero diagram */
+
+.blueprint{
+  border-radius:6px;
+  border:1px solid var(--line);
+  background:var(--bg);
+  overflow:hidden;
+  height:500px;
+}
+
+.hd-root{
+  display:grid;
+  grid-template-columns:1fr 32px 1fr;
+  height:100%;
+  padding:18px 14px;
+}
+
+.hd-panel{
+  display:flex;
+  flex-direction:column;
+  padding:0 8px;
+  overflow:hidden;
+  min-width:0;
+}
+
+.hd-panel-head{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:9px;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  text-align:center;
+  padding:5px 10px;
+  border-radius:4px;
+  margin-bottom:14px;
+  white-space:nowrap;
+}
+
+.hd-head-simple{
+  color:var(--ink-3);
+  background:var(--bg-2);
+  border:1px solid var(--line);
+}
+
+.hd-head-harness{
+  color:var(--accent-ink);
+  background:oklch(.94 .02 268);
+  border:1px solid var(--accent);
+}
+
+.hd-nodes{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  flex:1;
+  justify-content:center;
+}
+
+.hd-node{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 12px;
+  border-radius:5px;
+  border:1px solid var(--line);
+  background:var(--paper);
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  color:var(--ink);
+  transition:background .25s,border-color .25s,box-shadow .25s;
+}
+
+.hd-node.hd-active{
+  background:oklch(.94 .02 268);
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px oklch(.94 .02 268 / .5);
+}
+
+.hd-dot{
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  flex-shrink:0;
+}
+
+.hd-loop-tag{
+  font-size:9px;
+  color:var(--ink-3);
+  margin-left:auto;
+  letter-spacing:.06em;
+}
+
+.hd-arrow{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  height:16px;
+  flex-shrink:0;
+}
+
+.hd-arrow::before{
+  content:"";
+  flex:1;
+  width:1px;
+  background:var(--line);
+}
+
+.hd-arrow::after{
+  content:"";
+  border-left:3px solid transparent;
+  border-right:3px solid transparent;
+  border-top:4px solid var(--line);
+}
+
+.hd-layers{
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+  flex:1;
+  justify-content:center;
+}
+
+.hd-layer{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  padding:5px 7px 5px 9px;
+  border-radius:4px;
+  border:1px solid var(--line);
+  border-left:3px solid var(--lc,var(--accent));
+  background:var(--paper);
+  transition:background .25s,box-shadow .25s;
+  min-width:0;
+}
+
+.hd-layer.hd-active{
+  background:oklch(.94 .02 268 / .35);
+  box-shadow:0 0 0 2px oklch(.94 .02 268 / .45);
+}
+
+.hd-layer-opt{
+  opacity:.6;
+  border-top-style:dashed;
+  border-right-style:dashed;
+  border-bottom-style:dashed;
+}
+
+.hd-layer-key{
+  border-left-width:4px;
+}
+
+.hd-ln{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:10px;
+  font-weight:500;
+  color:var(--ink);
+  flex-shrink:0;
+  white-space:nowrap;
+}
+
+.hd-ld{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:7.5px;
+  color:var(--ink-3);
+  margin-left:auto;
+  text-align:right;
+  min-width:0;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.hd-key-badge{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:7px;
+  padding:1px 5px;
+  border-radius:3px;
+  background:oklch(.92 .04 280);
+  color:var(--accent-ink);
+  border:1px solid oklch(.74 .09 270);
+  flex-shrink:0;
+  margin-left:4px;
+}
+
+.hd-pair{
+  display:flex;
+  gap:3px;
+}
+
+.hd-pair .hd-layer{
+  flex:1;
+  min-width:0;
+}
+
+.hd-vs-col{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding-top:24px;
+  padding-bottom:8px;
+}
+
+.hd-vs-line{
+  flex:1;
+  width:1px;
+  background:var(--line);
+}
+
+.hd-vs-badge{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:9px;
+  color:var(--ink-3);
+  border:1px solid var(--line);
+  border-radius:3px;
+  padding:3px 5px;
+  background:var(--paper);
+  line-height:1;
+}
+
+.hd-footnote{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:8px;
+  color:var(--ink-3);
+  text-align:center;
+  margin-top:10px;
+  line-height:1.65;
+  letter-spacing:.06em;
+}
+
+@keyframes hd-in{
+  from{opacity:0;transform:translateY(5px)}
+  to{opacity:1;transform:none}
+}
+
+.hd-anim{
+  opacity:0;
+  animation:hd-in .4s ease forwards;
+  animation-delay:var(--d,0s);
+}
+
+@media(max-width:980px){
+  .hd-root{grid-template-columns:1fr;height:auto;padding:16px;gap:16px;}
+  .hd-vs-col{display:none;}
+  .blueprint{height:auto;}
+}
+
+/* sections */
+
+.section{
+  padding:72px 0;
+  border-top:1px solid var(--line);
+}
+
+.section-eyebrow{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  color:var(--ink-3);
+  margin-bottom:16px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.section-eyebrow::before{
+  content:"";
+  display:inline-block;
+  width:20px;
+  height:1px;
+  background:var(--accent-ink);
+  opacity:.5;
+  flex-shrink:0;
+}
+
+h2{
+  font-size:40px;
+  line-height:1.15;
+  letter-spacing:-.03em;
+  font-weight:300;
+  margin:0 0 18px;
+  max-width:760px;
+}
+
+h2 em{
+  font-family:"Instrument Serif",serif;
+  font-style:italic;
+  color:var(--accent-ink);
+}
+
+.section-lede{
+  max-width:720px;
+  font-size:17px;
+  color:var(--ink-2);
+  margin-bottom:42px;
+}
+
+/* cards */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border:1px solid var(--line);
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.card{
+  padding:20px 28px 28px;
+  background:var(--paper);
+  border-right:1px solid var(--line);
+}
+
+.card:last-child{
+  border-right:none;
+}
+
+.card h3{
+  margin:0 0 12px;
+  font-size:20px;
+  font-weight:500;
+  padding-top:14px;
+  border-top:2px solid var(--accent);
+}
+
+.card p{
+  margin:0;
+  color:var(--ink-2);
+  font-size:15px;
+}
+
+/* flow */
+
+.flow-grid{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:22px;
+}
+
+.code-card{
+  border:1px solid var(--line);
+  border-radius:6px;
+  overflow:hidden;
+  background:var(--paper);
+}
+
+.code-bar{
+  padding:12px 16px;
+  border-bottom:1px solid var(--line);
+  background:var(--bg-2);
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.12em;
+}
+
+pre{
+  margin:0;
+  padding:18px;
+  overflow:auto;
+  font-size:12px;
+  line-height:1.7;
+  font-family:"IBM Plex Mono",monospace;
+}
+
+.feature-box{
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:var(--paper);
+  padding:24px;
+}
+
+.feature-box h3{
+  margin-top:0;
+  margin-bottom:20px;
+  font-size:20px;
+}
+
+.feature-list{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.feature-item strong{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:6px;
+}
+.feature-item strong::before{
+  content:"";
+  display:inline-block;
+  width:5px;
+  height:5px;
+  border-radius:50%;
+  background:var(--accent);
+  flex-shrink:0;
+}
+
+.feature-item p{
+  margin:0;
+  color:var(--ink-2);
+  font-size:15px;
+}
+
+/* runtimes */
+
+.runtime-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+  margin-top:30px;
+}
+
+.runtime-card{
+  border:1px solid var(--line);
+  border-top:2px solid var(--accent);
+  border-radius:6px;
+  background:var(--paper);
+  padding:26px;
+}
+
+.runtime-card h3{
+  margin:0 0 10px;
+}
+
+.runtime-card p{
+  margin:0;
+  color:var(--ink-2);
+}
+
+/* section alternation */
+.section.alt{
+  background:var(--bg);
+}
+
+/* langfuse */
+
+.obs-box{
+  border:1px solid oklch(.78 .06 148);
+  border-left:3px solid var(--green);
+  border-radius:6px;
+  padding:32px;
+  background:var(--green-tint);
+}
+
+
+/* roadmap section */
+
+.roadmap-phases{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-bottom:28px;
+}
+
+.phase-chip{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:7px 13px;
+  border-radius:5px;
+  border:1px solid var(--line);
+  background:var(--paper);
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  color:var(--ink-2);
+}
+
+.phase-chip.active{
+  border-color:var(--accent);
+  background:oklch(.94 .02 268);
+  color:var(--accent-ink);
+}
+
+.phase-chip.done{
+  background:var(--green-tint);
+  border-color:oklch(.72 .09 148);
+  color:var(--green);
+}
+
+.phase-dot{
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  flex-shrink:0;
+}
+
+.progress-bar-wrap{
+  height:4px;
+  background:var(--line);
+  border-radius:2px;
+  margin-bottom:28px;
+  overflow:hidden;
+}
+
+.progress-bar-fill{
+  height:100%;
+  border-radius:2px;
+  background:linear-gradient(90deg,var(--green),var(--accent));
+}
+
+.vision-box{
+  border:1px solid var(--line);
+  border-left:3px solid var(--accent);
+  border-radius:6px;
+  padding:26px 32px;
+  background:var(--paper);
+  margin-bottom:32px;
+}
+
+.harness-vs{
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  gap:24px;
+  align-items:start;
+  margin-top:32px;
+}
+
+.hv-col{
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:var(--paper);
+  padding:22px 24px;
+}
+
+.hv-label{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  color:var(--ink-3);
+  margin-bottom:14px;
+}
+
+.hv-layer{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  padding:7px 10px;
+  border-radius:4px;
+  border:1px solid var(--line);
+  margin-bottom:5px;
+  font-size:12px;
+}
+
+.hv-dot{
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  flex-shrink:0;
+}
+
+.hv-name{
+  font-weight:500;
+  font-size:12px;
+}
+
+.hv-sub{
+  font-size:11px;
+  color:var(--ink-3);
+  margin-left:auto;
+}
+
+/* composability diagram */
+
+.compose-diagram{
+  margin-bottom:36px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.compose-top{
+  padding:11px 20px;
+  background:var(--bg-2);
+  border-bottom:1px solid var(--line);
+  font-family:"IBM Plex Mono",monospace;
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  color:var(--ink-3);
+  text-align:center;
+}
+
+.compose-top b{
+  color:var(--ink-2);
+}
+
+.compose-cols{
+  display:grid;
+  grid-template-columns:1fr 28px 1fr;
+}
+
+.compose-col{
+  padding:16px 16px 18px;
+  background:var(--paper);
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+}
+
+.compose-col-label{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:9px;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  color:var(--ink-3);
+  text-align:center;
+  padding:4px 8px;
+  border-radius:3px;
+  background:var(--bg-2);
+  border:1px solid var(--line);
+  margin-bottom:10px;
+}
+
+.compose-col-label.full{
+  color:var(--accent-ink);
+  background:oklch(.94 .02 268);
+  border-color:oklch(.82 .04 268);
+}
+
+.cnode{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  padding:5px 10px;
+  border-radius:4px;
+  border:1px solid var(--line);
+  background:var(--bg);
+  font-family:"IBM Plex Mono",monospace;
+  font-size:10px;
+  color:var(--ink);
+  flex-shrink:0;
+}
+
+.cnode-dot{
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  flex-shrink:0;
+}
+
+.cnode-tag{
+  margin-left:auto;
+  font-size:8px;
+  color:var(--ink-3);
+  letter-spacing:.04em;
+  white-space:nowrap;
+}
+
+.cnode-opt{
+  opacity:.55;
+  border-style:dashed;
+}
+
+.cnode-pair{
+  display:flex;
+  gap:4px;
+}
+
+.cnode-pair .cnode{
+  flex:1;
+  min-width:0;
+}
+
+.carrow{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  height:11px;
+  flex-shrink:0;
+  margin:1px 0;
+}
+
+.carrow::before{
+  content:"";
+  flex:1;
+  width:1px;
+  background:var(--line);
+}
+
+.carrow::after{
+  content:"";
+  border-left:3px solid transparent;
+  border-right:3px solid transparent;
+  border-top:4px solid var(--line);
+}
+
+.compose-sep{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:var(--bg-2);
+  border-left:1px solid var(--line);
+  border-right:1px solid var(--line);
+  padding:12px 0;
+}
+
+.compose-sep-line{
+  flex:1;
+  width:1px;
+  background:var(--line);
+}
+
+.compose-sep-badge{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:8px;
+  color:var(--ink-3);
+  border:1px solid var(--line);
+  border-radius:3px;
+  padding:3px 5px;
+  background:var(--paper);
+  line-height:1;
+  margin:4px 0;
+}
+
+.compose-bottom{
+  padding:9px 20px;
+  background:var(--bg-2);
+  border-top:1px solid var(--line);
+  font-family:"IBM Plex Mono",monospace;
+  font-size:9.5px;
+  color:var(--ink-3);
+  text-align:center;
+  letter-spacing:.05em;
+}
+
+/* mobile */
+
+@media(max-width:980px){
+
+  .hero-grid,
+  .flow-grid,
+  .cards,
+  .runtime-grid,
+  .harness-vs,
+  .compose-cols{
+    grid-template-columns:1fr;
+  }
+
+  .compose-sep{
+    display:none;
+  }
+
+  h1{
+    font-size:48px;
+  }
+
+  h2{
+    font-size:32px;
+  }
+
+  .wrap{
+    padding:0 22px;
+  }
+}
+</style>
+<link rel="stylesheet" href="/assets/library.css?v=20261209">
+<link rel="stylesheet" href="/assets/site-nav.css">
+</head>
+
+<body>
+
+{% include header.html %}
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">THE CANVAS · OPEN SOURCE · PUBLIC ALPHA</div>
+    <h1>Draw your harness,<br><em>compile it to code.</em></h1>
+    <p class="lede">A visual editor for agent flows. Place the steps, add the checks around them, and compile the same drawing to the framework you use. It runs on your own machine.</p>
+    <div class="cta-row">
+      <a class="btn" href="#run">Run it locally ↓</a>
+      <a class="btn" href="https://github.com/3IVIS/buildaharness" style="background:transparent;color:var(--ink);border-color:var(--line);">GitHub ↗</a>
+    </div>
+    <figure class="shot">
+      <img src="/assets/img/canvas-harness.webp" width="1800" height="1012" alt="The canvas with a harness flow: gather evidence, update beliefs, check control state, run the task, verify, review, recover and ask a person to approve">
+      <figcaption>A task with a harness around it: evidence, control state, verification, review, recovery and a person's approval.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-eyebrow">HOW IT WORKS</div>
+    <h2>One drawing, <em>four targets.</em></h2>
+    <p class="section-lede">The canvas saves your flow as FlowSpec, an open JSON format you can read, diff and keep in git.</p>
+    <figure class="pipe" aria-label="A drawing is saved as FlowSpec JSON and compiled to one of four frameworks">
+      <div><span class="flow-k">1 · draw</span><b>29 node types: 16 execution, 13 harness</b></div>
+      <div class="pipe-arrow" aria-hidden="true">→</div>
+      <div><span class="flow-k">2 · saved as</span><b>flow.json (FlowSpec)</b></div>
+      <div class="pipe-arrow" aria-hidden="true">→</div>
+      <div><span class="flow-k">3 · compile to</span><b>LangGraph · CrewAI · Mastra · Microsoft Agent Framework</b></div>
+    </figure>
+    <div class="note-box"><b>Know before you rely on it:</b> basic nodes are graded fully supported on most targets, but the harness nodes are graded <b>partial</b> on all four today. The canvas shows the support level of each node for the target you pick, and compiling fails with a clear message when a flow needs something the target cannot do.</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-eyebrow">ORDINARY FLOWS TOO</div>
+    <h2>Branches, tools <em>and approval steps.</em></h2>
+    <p class="section-lede">You do not need the harness nodes to use it. This bundled example routes content by severity and sends the serious cases to a person.</p>
+    <figure class="shot">
+      <img src="/assets/img/canvas-example.webp" width="1800" height="1012" loading="lazy" alt="The canvas with the content moderation example: classify severity, route, human review for high severity, otherwise generate a response">
+    </figure>
+  </div>
+</section>
+
+<section class="section alt" id="run">
+  <div class="wrap">
+    <div class="section-eyebrow">RUN IT</div>
+    <h2>On your machine, <em>with Docker.</em></h2>
+    <div class="split">
+      <div><h3>The whole stack</h3><p>You need Docker, Node.js 20+ and a model: an OpenAI or Anthropic key, or a local one through Ollama.</p><p><a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/getting-started.md">Getting started →</a></p></div>
+      <div class="code-card"><pre><code>git clone https://github.com/3IVIS/buildaharness.git
+cd buildaharness
+./scripts/setup-env.sh    # creates secrets and .env
+docker compose up         # canvas on http://localhost:3000</code></pre></div>
+    </div>
+    <div class="split">
+      <div><h3>Or put the canvas in your own app</h3><p>The editor is a React component. You get the flow back on every change and run it however you like.</p></div>
+      <div class="code-card"><pre><code>npm install @buildaharness/canvas
+
+import { BuildAHarnessCanvas } from '@buildaharness/canvas'
+import '@buildaharness/canvas/styles.css'
+
+&lt;BuildAHarnessCanvas initialSpec={spec} onSpecChange={save} /&gt;</code></pre></div>
+    </div>
+    <p class="home-more">Rather write code? <a href="/#build-it">Build a harness from the parts →</a></p>
+  </div>
+</section>
+
+{% include footer.html %}
+
+<script>
+(function(){
+  function ready(fn){document.readyState!=='loading'?fn():document.addEventListener('DOMContentLoaded',fn);}
+  ready(function(){
+    var flowNodes=document.querySelectorAll('.hd-flow-node');
+    var layers=document.querySelectorAll('.hd-layer');
+    if(!flowNodes.length)return;
+
+    // Simple loop: INPUT → LLM → TOOL → LLM (loop back) → OUTPUT, repeat
+    var loopSeq=[0,1,2,1,3];
+    var fi=0;
+    function tickFlow(){
+      flowNodes.forEach(function(n){n.classList.remove('hd-active');});
+      flowNodes[loopSeq[fi]].classList.add('hd-active');
+      fi=(fi+1)%loopSeq.length;
+    }
+
+    // Harness: cycle through all layers
+    var li=0;
+    function tickLayers(){
+      layers.forEach(function(l){l.classList.remove('hd-active');});
+      layers[li%layers.length].classList.add('hd-active');
+      li++;
+    }
+
+    // Start after initial fade-in completes
+    setTimeout(function(){
+      tickFlow();
+      setInterval(tickFlow,750);
+    },2000);
+    setTimeout(function(){
+      tickLayers();
+      setInterval(tickLayers,550);
+    },2300);
+  });
+})();
+</script>
+
+<script>
+(function(){
+  const targets=document.querySelectorAll("[data-gh-stars]");
+  if(!targets.length)return;
+  const REPO="3IVIS/buildaharness",CACHE_KEY="gh-stars:"+REPO,CACHE_TTL=600000;
+  function format(n){return n>=1000?(n/1000).toFixed(n>=10000?0:1).replace(/\.0$/,"")+"k":String(n);}
+  function paint(n){const l="★ "+format(n);targets.forEach(el=>{el.textContent=l;});}
+  try{const c=JSON.parse(sessionStorage.getItem(CACHE_KEY)||"null");if(c&&Date.now()-c.t<CACHE_TTL&&typeof c.n==="number"){paint(c.n);return;}}catch(e){}
+  fetch("https://api.github.com/repos/"+REPO,{headers:{"Accept":"application/vnd.github+json"}})
+    .then(r=>r.ok?r.json():null)
+    .then(d=>{if(!d||typeof d.stargazers_count!=="number")return;paint(d.stargazers_count);try{sessionStorage.setItem(CACHE_KEY,JSON.stringify({n:d.stargazers_count,t:Date.now()}));}catch(e){}})
+    .catch(()=>{});
+})();
+</script>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.textContent;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||original.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.textContent=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>
