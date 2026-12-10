@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T17:56:50.380Z",
+  "fetchedAt": "2026-12-10T19:37:36.865Z",
   "count": 28,
   "frameworks": [
     {
@@ -39,34 +39,6 @@
         "agentic-memory-system"
       ],
       "lastFetchedAt": "2026-12-10T17:56:24.491Z"
-    },
-    {
-      "slug": "vectorize-io/hindsight",
-      "name": "hindsight",
-      "fullName": "hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "url": "https://github.com/hindsightai/hindsight",
-      "stars": 69506,
-      "forks": 8405,
-      "openIssues": 201,
-      "watchers": 69506,
-      "language": "Python",
-      "license": "MIT",
-      "homepage": "https://hindsight.ai/oss",
-      "archived": false,
-      "updatedAt": "2026-12-10T17:53:43Z",
-      "pushedAt": "2026-12-10T17:42:13Z",
-      "layer": "Framework",
-      "memoryClass": "Both (strong institutional)",
-      "architecture": "Multi-strategy hybrid",
-      "maturity": "Production",
-      "topics": [
-        "agentic-ai",
-        "memory",
-        "agents",
-        "ai-memory"
-      ],
-      "lastFetchedAt": "2026-12-10T17:56:26.119Z"
     },
     {
       "slug": "letta-ai/letta",
@@ -1008,12 +980,34 @@
         "retrieval-augmented-generation"
       ],
       "lastFetchedAt": "2026-12-10T17:56:50.129Z"
-    }
-  ],
-  "slugRedirects": [
+    },
     {
-      "old": "vectorize-io/hindsight",
-      "new": "https://api.github.com/repositories/1086419061"
+      "slug": "hindsightai/hindsight",
+      "name": "hindsight",
+      "fullName": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars": 69556,
+      "forks": 8416,
+      "openIssues": 201,
+      "watchers": 69556,
+      "language": "Python",
+      "license": "MIT",
+      "homepage": "https://hindsight.ai/oss",
+      "archived": false,
+      "updatedAt": "2026-12-10T19:35:35Z",
+      "pushedAt": "2026-12-10T17:42:13Z",
+      "layer": "Framework",
+      "memoryClass": "Both (strong institutional)",
+      "architecture": "Multi-strategy hybrid",
+      "maturity": "Production",
+      "topics": [
+        "agentic-ai",
+        "memory",
+        "agents",
+        "ai-memory"
+      ],
+      "lastFetchedAt": "2026-12-10T19:37:36.614Z"
     }
   ]
 }
