@@ -38,8 +38,8 @@ awslabs/mcp                         official-vendor,cloud,aws
 cloudflare/mcp-server-cloudflare    official-vendor,cloud
 hashicorp/terraform-mcp-server      official-vendor,cloud,infrastructure
 grafana/mcp-grafana                 official-vendor,observability
-getsentry/sentry-mcp                official-vendor,observability
-getsentry/XcodeBuildMCP             official-vendor,devtools,ios
+getsentry/toolkit                official-vendor,observability
+getsentry/MobileBuildMCP             official-vendor,devtools,ios
 supabase/mcp                        official-vendor,database
 googleapis/mcp-toolbox              official-vendor,database,google
 mongodb-js/mongodb-mcp-server       official-vendor,database

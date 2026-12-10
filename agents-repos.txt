@@ -18,7 +18,7 @@ anomalyco/opencode                  coding,terminal,model-agnostic,popular
 aaif-goose/goose                    coding,terminal,extensible,popular
 Aider-AI/aider                      coding,terminal,pair-programming
 charmbracelet/crush                 coding,terminal
-Hmbown/Codewhale                    coding,terminal,rust
+codewhale-hq/Codewhale                    coding,terminal,rust
 esengine/DeepSeek-Reasonix          coding,terminal,deepseek
 can1357/oh-my-pi                    coding,terminal,ide
 openinterpreter/openinterpreter     coding,terminal,open-models
@@ -37,9 +37,10 @@ OpenBMB/ChatDev                     coding,multi-agent
 
 # ─── Agent orchestrators (run many coding agents) ─────────────────────
 stablyai/orca                       orchestrator,coding,parallel
-superset-sh/superset                orchestrator,coding,parallel
+ParadevAI/Paradev                orchestrator,coding,parallel
 Yeachan-Heo/oh-my-claudecode        orchestrator,coding,multi-agent
 coleam00/Archon                     orchestrator,coding,harness
+paperclipai/paperclip               orchestrator,teams
 
 # ─── Personal & general-purpose assistants ────────────────────────────
 openclaw/openclaw                   personal-assistant,multi-platform,popular
@@ -49,10 +50,11 @@ zhayujie/CowAgent                   personal-assistant,harness
 agentscope-ai/QwenPaw               personal-assistant,self-hosted
 leon-ai/leon                        personal-assistant,self-hosted
 tinyhumansai/openhuman              personal-assistant,harness,local-first
-kortix-ai/suna                      general-purpose,autonomous
+kortix-ai/CompanyOS                      general-purpose,autonomous
 FoundationAgents/OpenManus          general-purpose,autonomous,popular
 Fosowl/agenticSeek                  general-purpose,local,autonomous
 agent0ai/agent-zero                 general-purpose,autonomous,framework
+eigent-ai/eigent                    general-purpose,desktop,multi-agent
 
 # ─── Browser & computer-use agents ────────────────────────────────────
 browser-use/browser-use             browser,computer-use,popular

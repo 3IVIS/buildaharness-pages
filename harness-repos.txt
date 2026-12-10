@@ -30,6 +30,9 @@ thClaws/thClaws                     runtime,rust,desktop
 HKUDS/OpenHarness                   runtime,personal-assistant
 tinyhumansai/openhuman              runtime,personal-assistant,local-first
 zhayujie/CowAgent                   runtime,personal-assistant
+microsoft/Agensh                    runtime,multi-agent,python
+osaurus-ai/osaurus                  runtime,personal-assistant,macos
+AgnesAI-Labs/agnes-harness          runtime,typescript,plugins
 
 # ─── Coding-agent harnesses ───────────────────────────────────────────
 xai-org/grok-build                  coding,terminal,tui
@@ -38,19 +41,23 @@ HKUDS/DeepCode                      coding,multi-agent
 mindfold-ai/Trellis                 coding,memory,specs
 code-yeongyu/lazycodex              coding,planning
 Waishnav/devspace                   coding,mcp,minimal
-maxritter/pilot-shell               coding,context-engineering
+maxritter/qualitylayer               coding,context-engineering
 first-fluke/oh-my-agent             coding,verification,hooks
 teaql/teaql-agent-kit               coding,verification
 QoderAI/better-harness              coding,harness-as-code,insights
 Prism-Shadow/penguin-harness        coding,multi-agent,self-improving
+1jehuang/jcode                      coding,rust,multi-agent
+microsoft/FreeHand                  coding,minimal
 
 # ─── Control planes and governance: sit above or around other harnesses ──
 loopx-project/loopx                 control-plane,long-horizon,governance
 FailproofAI/failproofai             control-plane,observability,enforcement
-Untrivial-ai/agent-orchestrator     control-plane,orchestration,parallel
-chaitanyagiri/munder-difflin        control-plane,multi-agent,local
+OrchestratorInc/agent-orchestrator     control-plane,orchestration,parallel
+HarnessMD/munder-difflin        control-plane,multi-agent,local
 onecli/onecli                       control-plane,sandbox,teams
 Infisical/agent-vault               control-plane,credentials,secrets
+omnigent-ai/omnigent                control-plane,meta-harness,policies
+HarnessRouter/harnessrouter         control-plane,unified-api,self-hosted
 
 # ─── Team and workplace ───────────────────────────────────────────────
 yc-software/qm                      team,slack,multiplayer

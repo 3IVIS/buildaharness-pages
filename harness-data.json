@@ -1,18 +1,16 @@
 {
-  "fetchedAt": "2026-12-10T16:04:59.742Z",
-  "count": 37,
-  "partial": true,
-  "partialReason": "Rate limited at 2026-12-10T16:04:59.490Z — remaining repos deferred to next run",
+  "fetchedAt": "2026-12-10T19:37:08.769Z",
+  "count": 44,
   "items": [
     {
       "name": "deepagents",
       "fullName": "langchain-ai/deepagents",
       "description": "The batteries-included agent harness.",
       "url": "https://github.com/langchain-ai/deepagents",
-      "stars": 31931,
+      "stars": 31934,
       "forks": 4533,
       "openIssues": 247,
-      "watchers": 31931,
+      "watchers": 31934,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -42,11 +40,11 @@
         "harness",
         "harness-engineering"
       ],
-      "updatedAt": "2026-12-10T15:56:48Z",
-      "pushedAt": "2026-12-10T15:51:29Z",
+      "updatedAt": "2026-12-10T19:25:54Z",
+      "pushedAt": "2026-12-10T19:36:03Z",
       "archived": false,
       "homepage": "https://docs.langchain.com/deepagents",
-      "lastFetchedAt": "2026-12-10T16:04:56.599Z"
+      "lastFetchedAt": "2026-12-10T19:36:17.783Z"
     },
     {
       "name": "deepagentsjs",
@@ -83,7 +81,7 @@
       "pushedAt": "2026-12-10T15:53:39Z",
       "archived": false,
       "homepage": "https://docs.langchain.com/oss/javascript/deepagents/overview",
-      "lastFetchedAt": "2026-12-10T16:04:57.577Z"
+      "lastFetchedAt": "2026-12-10T19:36:18.990Z"
     },
     {
       "name": "harness-sdk",
@@ -91,8 +89,8 @@
       "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
       "url": "https://github.com/strands-agents/harness-sdk",
       "stars": 9441,
-      "forks": 1641,
-      "openIssues": 1184,
+      "forks": 1642,
+      "openIssues": 1125,
       "watchers": 9441,
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -147,20 +145,20 @@
         "harness"
       ],
       "updatedAt": "2026-12-10T13:24:39Z",
-      "pushedAt": "2026-12-10T16:01:31Z",
+      "pushedAt": "2026-12-10T19:34:04Z",
       "archived": false,
       "homepage": "http://strandsagents.com/",
-      "lastFetchedAt": "2026-12-10T16:04:58.568Z"
+      "lastFetchedAt": "2026-12-10T19:36:20.410Z"
     },
     {
       "name": "trueforge",
       "fullName": "truefoundry/trueforge",
       "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
       "url": "https://github.com/truefoundry/trueforge",
-      "stars": 6734,
+      "stars": 6738,
       "forks": 598,
       "openIssues": 137,
-      "watchers": 6734,
+      "watchers": 6738,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -169,28 +167,41 @@
         "sandbox",
         "mcp"
       ],
-      "githubTopics": [],
+      "githubTopics": [
+        "agent",
+        "agentic-ai",
+        "agents",
+        "harness",
+        "harness-engineering",
+        "engineering-team"
+      ],
       "topics": [
         "runtime",
         "approvals",
         "sandbox",
-        "mcp"
+        "mcp",
+        "agent",
+        "agentic-ai",
+        "agents",
+        "harness",
+        "harness-engineering",
+        "engineering-team"
       ],
-      "updatedAt": "2026-12-10T15:54:40Z",
-      "pushedAt": "2026-12-10T15:56:47Z",
+      "updatedAt": "2026-12-10T18:03:28Z",
+      "pushedAt": "2026-12-10T19:14:53Z",
       "archived": false,
       "homepage": "https://trueforge.dev",
-      "lastFetchedAt": "2026-12-10T16:04:59.490Z"
+      "lastFetchedAt": "2026-12-10T19:36:21.513Z"
     },
     {
       "name": "deepseek-harness",
       "fullName": "deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 283332,
-      "forks": 35131,
+      "stars": 293074,
+      "forks": 36844,
       "openIssues": 0,
-      "watchers": 283332,
+      "watchers": 293074,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -213,21 +224,21 @@
         "dsh-plugin",
         "ai-agents"
       ],
-      "updatedAt": "2026-11-18T09:22:32Z",
-      "pushedAt": "2026-11-17T17:55:09Z",
+      "updatedAt": "2026-12-10T19:33:41Z",
+      "pushedAt": "2026-12-05T14:05:59Z",
       "archived": false,
       "homepage": "https://deepseek.com/harness",
-      "lastFetchedAt": "2026-11-18T09:23:10.369Z"
+      "lastFetchedAt": "2026-12-10T19:36:22.803Z"
     },
     {
       "name": "deer-flow",
       "fullName": "bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "url": "https://github.com/bytedance/deer-flow",
-      "stars": 85475,
-      "forks": 12054,
-      "openIssues": 1127,
-      "watchers": 85475,
+      "stars": 86347,
+      "forks": 12226,
+      "openIssues": 1034,
+      "watchers": 86347,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -278,21 +289,21 @@
         "harness",
         "superagent"
       ],
-      "updatedAt": "2026-11-18T09:15:50Z",
-      "pushedAt": "2026-11-18T06:30:45Z",
+      "updatedAt": "2026-12-10T17:45:59Z",
+      "pushedAt": "2026-12-10T15:55:27Z",
       "archived": false,
       "homepage": "https://deerflow.tech",
-      "lastFetchedAt": "2026-11-18T09:23:11.135Z"
+      "lastFetchedAt": "2026-12-10T19:36:24.008Z"
     },
     {
       "name": "hive",
       "fullName": "aden-hive/hive",
       "description": "Multi-Agent Harness for Production AI",
       "url": "https://github.com/aden-hive/hive",
-      "stars": 11171,
-      "forks": 5630,
-      "openIssues": 1108,
-      "watchers": 11171,
+      "stars": 11217,
+      "forks": 5627,
+      "openIssues": 1135,
+      "watchers": 11217,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -335,21 +346,21 @@
         "harness",
         "harness-engineering"
       ],
-      "updatedAt": "2026-11-18T08:08:59Z",
-      "pushedAt": "2026-11-17T17:53:37Z",
+      "updatedAt": "2026-12-10T14:22:10Z",
+      "pushedAt": "2026-12-10T00:33:54Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-11-18T09:23:12.018Z"
+      "lastFetchedAt": "2026-12-10T19:36:25.048Z"
     },
     {
       "name": "ruflo",
       "fullName": "ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "url": "https://github.com/ruvnet/ruflo",
-      "stars": 82000,
-      "forks": 9675,
-      "openIssues": 587,
-      "watchers": 82000,
+      "stars": 84025,
+      "forks": 9900,
+      "openIssues": 609,
+      "watchers": 84025,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -402,21 +413,21 @@
         "typescript",
         "vector-search"
       ],
-      "updatedAt": "2026-11-18T09:21:33Z",
-      "pushedAt": "2026-11-18T06:42:49Z",
+      "updatedAt": "2026-12-10T19:23:06Z",
+      "pushedAt": "2026-12-10T15:41:52Z",
       "archived": false,
       "homepage": "https://cognitum.one/ruPro",
-      "lastFetchedAt": "2026-11-18T09:23:12.789Z"
+      "lastFetchedAt": "2026-12-10T19:36:25.991Z"
     },
     {
       "name": "go-micro",
       "fullName": "micro/go-micro",
       "description": "A framework for agents, tools and services",
       "url": "https://github.com/micro/go-micro",
-      "stars": 23079,
-      "forks": 2434,
-      "openIssues": 4,
-      "watchers": 23079,
+      "stars": 23075,
+      "forks": 2429,
+      "openIssues": 7,
+      "watchers": 23075,
       "language": "Go",
       "license": "Apache-2.0",
       "manualTags": [
@@ -436,21 +447,21 @@
         "golang",
         "micro"
       ],
-      "updatedAt": "2026-11-18T09:00:37Z",
-      "pushedAt": "2026-11-15T13:23:54Z",
+      "updatedAt": "2026-12-09T12:27:48Z",
+      "pushedAt": "2026-12-10T17:37:20Z",
       "archived": false,
       "homepage": "https://go-micro.dev",
-      "lastFetchedAt": "2026-11-18T09:23:13.597Z"
+      "lastFetchedAt": "2026-12-10T19:36:27.175Z"
     },
     {
       "name": "exo",
       "fullName": "exoharness/exo",
       "description": "Exo is an agent + harness architecture that is fully recursive, able to safely edit all aspects of itself at runtime to get better at your tasks.",
       "url": "https://github.com/exoharness/exo",
-      "stars": 1703,
-      "forks": 132,
-      "openIssues": 124,
-      "watchers": 1703,
+      "stars": 1751,
+      "forks": 142,
+      "openIssues": 128,
+      "watchers": 1751,
       "language": "Rust",
       "license": "MIT",
       "manualTags": [
@@ -469,21 +480,21 @@
         "harness",
         "self-evolution"
       ],
-      "updatedAt": "2026-11-18T08:03:09Z",
-      "pushedAt": "2026-11-18T02:27:40Z",
+      "updatedAt": "2026-12-10T19:36:06Z",
+      "pushedAt": "2026-12-10T01:05:38Z",
       "archived": false,
       "homepage": "https://exoharness.ai/",
-      "lastFetchedAt": "2026-11-18T09:23:14.365Z"
+      "lastFetchedAt": "2026-12-10T19:36:28.209Z"
     },
     {
       "name": "thClaws",
       "fullName": "thClaws/thClaws",
       "description": "Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skills, plugins, agent teams.",
       "url": "https://github.com/thClaws/thClaws",
-      "stars": 1262,
-      "forks": 189,
-      "openIssues": 2,
-      "watchers": 1262,
+      "stars": 1280,
+      "forks": 192,
+      "openIssues": 7,
+      "watchers": 1280,
       "language": "Rust",
       "license": "Apache-2.0",
       "manualTags": [
@@ -537,21 +548,21 @@
         "openai",
         "telegram-bot"
       ],
-      "updatedAt": "2026-11-17T16:17:53Z",
-      "pushedAt": "2026-11-13T04:53:47Z",
+      "updatedAt": "2026-12-10T18:32:52Z",
+      "pushedAt": "2026-12-06T03:54:08Z",
       "archived": false,
       "homepage": "https://thclaws.ai",
-      "lastFetchedAt": "2026-11-18T09:23:15.139Z"
+      "lastFetchedAt": "2026-12-10T19:36:29.728Z"
     },
     {
       "name": "OpenHarness",
       "fullName": "HKUDS/OpenHarness",
       "description": "\"OpenHarness: Open Agent Harness with a Built-in Personal Agent--Ohmo!\"",
       "url": "https://github.com/HKUDS/OpenHarness",
-      "stars": 16225,
-      "forks": 2618,
-      "openIssues": 104,
-      "watchers": 16225,
+      "stars": 16306,
+      "forks": 2628,
+      "openIssues": 86,
+      "watchers": 16306,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -563,21 +574,21 @@
         "runtime",
         "personal-assistant"
       ],
-      "updatedAt": "2026-11-18T02:38:37Z",
-      "pushedAt": "2026-06-04T02:42:40Z",
+      "updatedAt": "2026-12-10T15:35:56Z",
+      "pushedAt": "2026-11-23T04:28:10Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-11-18T09:23:15.905Z"
+      "lastFetchedAt": "2026-12-10T19:36:30.773Z"
     },
     {
       "name": "openhuman",
       "fullName": "tinyhumansai/openhuman",
       "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
       "url": "https://github.com/tinyhumansai/openhuman",
-      "stars": 42741,
-      "forks": 4220,
-      "openIssues": 311,
-      "watchers": 42741,
+      "stars": 43123,
+      "forks": 4253,
+      "openIssues": 347,
+      "watchers": 43123,
       "language": "Rust",
       "license": "GPL-3.0",
       "manualTags": [
@@ -615,21 +626,21 @@
         "second-brain",
         "tauri"
       ],
-      "updatedAt": "2026-11-18T09:05:49Z",
-      "pushedAt": "2026-11-18T06:37:12Z",
+      "updatedAt": "2026-12-10T19:12:44Z",
+      "pushedAt": "2026-12-10T18:06:02Z",
       "archived": false,
       "homepage": "https://tinyhumans.ai/openhuman",
-      "lastFetchedAt": "2026-11-18T09:23:16.628Z"
+      "lastFetchedAt": "2026-12-10T19:36:31.840Z"
     },
     {
       "name": "CowAgent",
       "fullName": "zhayujie/CowAgent",
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "url": "https://github.com/zhayujie/CowAgent",
-      "stars": 47988,
-      "forks": 10434,
-      "openIssues": 72,
-      "watchers": 47988,
+      "stars": 48301,
+      "forks": 10462,
+      "openIssues": 61,
+      "watchers": 48301,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -676,21 +687,126 @@
         "multi-agent",
         "personal-agent"
       ],
-      "updatedAt": "2026-11-18T08:44:04Z",
-      "pushedAt": "2026-11-18T07:05:51Z",
+      "updatedAt": "2026-12-10T18:15:44Z",
+      "pushedAt": "2026-12-10T14:53:35Z",
       "archived": false,
       "homepage": "https://cowagent.ai",
-      "lastFetchedAt": "2026-11-18T09:23:17.338Z"
+      "lastFetchedAt": "2026-12-10T19:36:32.848Z"
+    },
+    {
+      "name": "Agensh",
+      "fullName": "microsoft/Agensh",
+      "description": "Multiagent Intelligence at Scale",
+      "url": "https://github.com/microsoft/Agensh",
+      "stars": 1013,
+      "forks": 125,
+      "openIssues": 7,
+      "watchers": 1013,
+      "language": "Python",
+      "license": "MIT",
+      "manualTags": [
+        "runtime",
+        "multi-agent",
+        "python"
+      ],
+      "githubTopics": [],
+      "topics": [
+        "runtime",
+        "multi-agent",
+        "python"
+      ],
+      "updatedAt": "2026-12-10T02:47:16Z",
+      "pushedAt": "2026-12-07T10:17:03Z",
+      "archived": false,
+      "homepage": "https://aka.ms/Agensh",
+      "lastFetchedAt": "2026-12-10T19:36:34.016Z"
+    },
+    {
+      "name": "osaurus",
+      "fullName": "osaurus-ai/osaurus",
+      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
+      "url": "https://github.com/osaurus-ai/osaurus",
+      "stars": 8290,
+      "forks": 507,
+      "openIssues": 253,
+      "watchers": 8290,
+      "language": "Swift",
+      "license": "MIT",
+      "manualTags": [
+        "runtime",
+        "personal-assistant",
+        "macos"
+      ],
+      "githubTopics": [
+        "llm",
+        "swift",
+        "apple-foundation-models",
+        "apple-intelligence",
+        "apple-neural-engine",
+        "mlx",
+        "mcp",
+        "mcp-server",
+        "anthropic",
+        "openai"
+      ],
+      "topics": [
+        "runtime",
+        "personal-assistant",
+        "macos",
+        "llm",
+        "swift",
+        "apple-foundation-models",
+        "apple-intelligence",
+        "apple-neural-engine",
+        "mlx",
+        "mcp",
+        "mcp-server",
+        "anthropic",
+        "openai"
+      ],
+      "updatedAt": "2026-12-10T18:03:52Z",
+      "pushedAt": "2026-12-10T19:22:30Z",
+      "archived": false,
+      "homepage": "https://osaurus.ai",
+      "lastFetchedAt": "2026-12-10T19:36:35.269Z"
+    },
+    {
+      "name": "agnes-harness",
+      "fullName": "AgnesAI-Labs/agnes-harness",
+      "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+      "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+      "stars": 4044,
+      "forks": 425,
+      "openIssues": 103,
+      "watchers": 4044,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "manualTags": [
+        "runtime",
+        "typescript",
+        "plugins"
+      ],
+      "githubTopics": [],
+      "topics": [
+        "runtime",
+        "typescript",
+        "plugins"
+      ],
+      "updatedAt": "2026-12-10T19:22:00Z",
+      "pushedAt": "2026-12-10T17:28:20Z",
+      "archived": false,
+      "homepage": "",
+      "lastFetchedAt": "2026-12-10T19:36:36.270Z"
     },
     {
       "name": "grok-build",
       "fullName": "xai-org/grok-build",
       "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
       "url": "https://github.com/xai-org/grok-build",
-      "stars": 27798,
-      "forks": 5248,
+      "stars": 28246,
+      "forks": 5297,
       "openIssues": 0,
-      "watchers": 27798,
+      "watchers": 28246,
       "language": "Rust",
       "license": "Apache-2.0",
       "manualTags": [
@@ -704,21 +820,21 @@
         "terminal",
         "tui"
       ],
-      "updatedAt": "2026-11-18T09:05:31Z",
+      "updatedAt": "2026-12-10T14:45:48Z",
       "pushedAt": "2026-09-29T16:57:13Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-11-18T09:23:17.986Z"
+      "lastFetchedAt": "2026-12-10T19:36:37.495Z"
     },
     {
       "name": "ZCode",
       "fullName": "zai-org/ZCode",
       "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
       "url": "https://github.com/zai-org/ZCode",
-      "stars": 5482,
-      "forks": 1563,
+      "stars": 9151,
+      "forks": 2861,
       "openIssues": 11,
-      "watchers": 5482,
+      "watchers": 9151,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -730,21 +846,21 @@
         "coding",
         "terminal"
       ],
-      "updatedAt": "2026-09-21T19:39:28Z",
-      "pushedAt": "2026-09-21T00:02:36Z",
+      "updatedAt": "2026-12-10T16:25:59Z",
+      "pushedAt": "2026-12-07T11:13:55Z",
       "archived": false,
       "homepage": "https://zcode.z.ai/",
-      "lastFetchedAt": "2026-09-21T19:44:10.880Z"
+      "lastFetchedAt": "2026-12-10T19:36:38.819Z"
     },
     {
       "name": "DeepCode",
       "fullName": "HKUDS/DeepCode",
       "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
       "url": "https://github.com/HKUDS/DeepCode",
-      "stars": 16609,
-      "forks": 2160,
-      "openIssues": 21,
-      "watchers": 16609,
+      "stars": 16914,
+      "forks": 2208,
+      "openIssues": 78,
+      "watchers": 16914,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -763,21 +879,21 @@
         "llm-agent",
         "harness-engineering"
       ],
-      "updatedAt": "2026-09-21T17:27:22Z",
-      "pushedAt": "2026-09-17T02:54:14Z",
+      "updatedAt": "2026-12-10T19:28:14Z",
+      "pushedAt": "2026-12-10T18:43:57Z",
       "archived": false,
       "homepage": "http://arxiv.org/abs/2512.07921",
-      "lastFetchedAt": "2026-09-21T19:44:11.824Z"
+      "lastFetchedAt": "2026-12-10T19:36:39.882Z"
     },
     {
       "name": "Trellis",
       "fullName": "mindfold-ai/Trellis",
       "description": "The best agent harness.",
       "url": "https://github.com/mindfold-ai/Trellis",
-      "stars": 14759,
-      "forks": 833,
-      "openIssues": 62,
-      "watchers": 14759,
+      "stars": 15215,
+      "forks": 922,
+      "openIssues": 91,
+      "watchers": 15215,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "manualTags": [
@@ -802,21 +918,21 @@
         "harness",
         "claudecode"
       ],
-      "updatedAt": "2026-09-21T17:28:57Z",
-      "pushedAt": "2026-09-11T18:03:19Z",
+      "updatedAt": "2026-12-10T15:05:41Z",
+      "pushedAt": "2026-09-29T12:35:32Z",
       "archived": false,
       "homepage": "https://docs.trytrellis.app",
-      "lastFetchedAt": "2026-09-21T19:44:12.930Z"
+      "lastFetchedAt": "2026-12-10T19:36:40.845Z"
     },
     {
       "name": "lazycodex",
       "fullName": "code-yeongyu/lazycodex",
       "description": "The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion inside Codex.",
       "url": "https://github.com/code-yeongyu/lazycodex",
-      "stars": 3543,
-      "forks": 221,
-      "openIssues": 16,
-      "watchers": 3543,
+      "stars": 3995,
+      "forks": 258,
+      "openIssues": 20,
+      "watchers": 3995,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -857,21 +973,21 @@
         "typescript",
         "lazycodex"
       ],
-      "updatedAt": "2026-09-21T19:36:14Z",
-      "pushedAt": "2026-09-21T12:40:57Z",
+      "updatedAt": "2026-12-10T12:17:49Z",
+      "pushedAt": "2026-12-06T14:29:50Z",
       "archived": false,
       "homepage": "https://lazycodex.ai",
-      "lastFetchedAt": "2026-09-21T19:44:13.808Z"
+      "lastFetchedAt": "2026-12-10T19:36:41.933Z"
     },
     {
       "name": "devspace",
       "fullName": "Waishnav/devspace",
       "description": "Minimal Coding Agent Harness on MCP for ChatGPT, Claude, Hermes, Grok Bot, OpenClaw",
       "url": "https://github.com/Waishnav/devspace",
-      "stars": 5043,
-      "forks": 568,
-      "openIssues": 47,
-      "watchers": 5043,
+      "stars": 5601,
+      "forks": 643,
+      "openIssues": 39,
+      "watchers": 5601,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -900,59 +1016,56 @@
         "pi-coding-agent",
         "dyanmic-workflow"
       ],
-      "updatedAt": "2026-09-21T18:40:29Z",
-      "pushedAt": "2026-09-19T17:28:56Z",
+      "updatedAt": "2026-12-10T15:47:13Z",
+      "pushedAt": "2026-12-05T09:07:24Z",
       "archived": false,
-      "homepage": "",
-      "lastFetchedAt": "2026-09-21T19:44:14.675Z"
+      "homepage": "https://devspace.run",
+      "lastFetchedAt": "2026-12-10T19:36:43.082Z"
     },
     {
-      "name": "pilot-shell",
-      "fullName": "maxritter/pilot-shell",
-      "description": "Professional context and harness engineering for Claude Code and OpenAI Codex. Build production-grade software with spec-driven development, TDD, persistent memory, quality gates, code intelligence, human oversight, and end-to-end verification.",
-      "url": "https://github.com/maxritter/pilot-shell",
-      "stars": 2074,
-      "forks": 178,
+      "name": "qualitylayer",
+      "fullName": "maxritter/qualitylayer",
+      "description": "Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.",
+      "url": "https://github.com/maxritter/qualitylayer",
+      "stars": 2180,
+      "forks": 181,
       "openIssues": 1,
-      "watchers": 2074,
-      "language": "JavaScript",
+      "watchers": 2180,
+      "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
         "coding",
         "context-engineering"
       ],
       "githubTopics": [
-        "anthropic",
         "claude-code",
         "spec-driven-development",
         "ai-coding",
         "codex",
-        "codex-cli",
-        "openai",
         "agent-skills",
         "agentic-engineering",
         "code-quality",
         "code-review",
         "coding-agents",
-        "context-engineering",
         "developer-tools",
         "harness-engineering",
-        "mcp",
         "persistent-memory",
         "software-engineering",
         "tdd",
-        "test-driven-development"
+        "human-in-the-loop",
+        "opencode",
+        "pi",
+        "visual-planning",
+        "qualitylayer",
+        "local-first"
       ],
       "topics": [
         "coding",
         "context-engineering",
-        "anthropic",
         "claude-code",
         "spec-driven-development",
         "ai-coding",
         "codex",
-        "codex-cli",
-        "openai",
         "agent-skills",
         "agentic-engineering",
         "code-quality",
@@ -960,27 +1073,31 @@
         "coding-agents",
         "developer-tools",
         "harness-engineering",
-        "mcp",
         "persistent-memory",
         "software-engineering",
         "tdd",
-        "test-driven-development"
+        "human-in-the-loop",
+        "opencode",
+        "pi",
+        "visual-planning",
+        "qualitylayer",
+        "local-first"
       ],
-      "updatedAt": "2026-09-20T15:37:09Z",
-      "pushedAt": "2026-09-18T06:28:19Z",
+      "updatedAt": "2026-12-08T22:05:00Z",
+      "pushedAt": "2026-12-10T14:26:15Z",
       "archived": false,
-      "homepage": "https://pilot-shell.com",
-      "lastFetchedAt": "2026-09-21T19:44:15.565Z"
+      "homepage": "https://qualitylayer.dev",
+      "lastFetchedAt": "2026-12-10T19:36:44.667Z"
     },
     {
       "name": "oh-my-agent",
       "fullName": "first-fluke/oh-my-agent",
-      "description": "Mechanical verification for AI coding agents — skills pack or full harness (stop-hook gates, artifact checks, independent judges).",
+      "description": "Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates.",
       "url": "https://github.com/first-fluke/oh-my-agent",
-      "stars": 1321,
-      "forks": 149,
-      "openIssues": 0,
-      "watchers": 1321,
+      "stars": 1504,
+      "forks": 163,
+      "openIssues": 1,
+      "watchers": 1504,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -996,7 +1113,14 @@
         "codex",
         "cursor",
         "cli",
-        "developer-tools"
+        "developer-tools",
+        "agent-orchestration",
+        "ai-agents",
+        "antigravity",
+        "claude-code-hooks",
+        "github-copilot",
+        "opencode",
+        "slash-commands"
       ],
       "topics": [
         "coding",
@@ -1009,24 +1133,31 @@
         "codex",
         "cursor",
         "cli",
-        "developer-tools"
+        "developer-tools",
+        "agent-orchestration",
+        "ai-agents",
+        "antigravity",
+        "claude-code-hooks",
+        "github-copilot",
+        "opencode",
+        "slash-commands"
       ],
-      "updatedAt": "2026-09-21T15:50:19Z",
-      "pushedAt": "2026-09-21T15:50:14Z",
+      "updatedAt": "2026-12-09T16:19:20Z",
+      "pushedAt": "2026-12-10T12:12:00Z",
       "archived": false,
       "homepage": "https://firstfluke.com/oh-my-agent/",
-      "lastFetchedAt": "2026-09-21T19:44:16.541Z"
+      "lastFetchedAt": "2026-12-10T19:36:45.805Z"
     },
     {
       "name": "teaql-agent-kit",
       "fullName": "teaql/teaql-agent-kit",
-      "description": "A model-mediated harness for reliable agentic software development.",
+      "description": "A model-driven harness for AI coding agents: semantic modeling, app generation, progressive API Assist and evidence-based verification.",
       "url": "https://github.com/teaql/teaql-agent-kit",
-      "stars": 2813,
-      "forks": 957,
-      "openIssues": 1,
-      "watchers": 2813,
-      "language": "Python",
+      "stars": 2825,
+      "forks": 954,
+      "openIssues": 2,
+      "watchers": 2825,
+      "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
         "coding",
@@ -1045,7 +1176,12 @@
         "rust",
         "semantic-guardrails",
         "semantic-modeling",
-        "harness-engineering"
+        "harness-engineering",
+        "ai-agents",
+        "ai-native",
+        "context-management",
+        "model-driven-development",
+        "progressive-disclosure"
       ],
       "topics": [
         "coding",
@@ -1062,23 +1198,28 @@
         "rust",
         "semantic-guardrails",
         "semantic-modeling",
-        "harness-engineering"
+        "harness-engineering",
+        "ai-agents",
+        "ai-native",
+        "context-management",
+        "model-driven-development",
+        "progressive-disclosure"
       ],
-      "updatedAt": "2026-09-21T06:24:44Z",
-      "pushedAt": "2026-09-14T15:13:57Z",
+      "updatedAt": "2026-12-08T15:38:35Z",
+      "pushedAt": "2026-11-10T10:21:25Z",
       "archived": false,
       "homepage": "https://teaql.io",
-      "lastFetchedAt": "2026-09-21T19:44:17.470Z"
+      "lastFetchedAt": "2026-12-10T19:36:46.891Z"
     },
     {
       "name": "better-harness",
       "fullName": "QoderAI/better-harness",
       "description": "An open-source Harness Engineering platform for coding agents—define harnesses as code, run controlled experiments, inspect evidence, and compare outcomes. Turn task evidence into actionable team and organization insights.",
       "url": "https://github.com/QoderAI/better-harness",
-      "stars": 2308,
-      "forks": 183,
-      "openIssues": 15,
-      "watchers": 2308,
+      "stars": 2499,
+      "forks": 214,
+      "openIssues": 16,
+      "watchers": 2499,
       "language": "JavaScript",
       "license": "MIT",
       "manualTags": [
@@ -1111,21 +1252,21 @@
         "qoder",
         "skill"
       ],
-      "updatedAt": "2026-09-21T09:10:32Z",
-      "pushedAt": "2026-09-21T09:21:50Z",
+      "updatedAt": "2026-12-09T03:07:07Z",
+      "pushedAt": "2026-11-11T15:06:54Z",
       "archived": false,
       "homepage": "https://qoderai.github.io/better-harness/",
-      "lastFetchedAt": "2026-09-21T19:44:18.419Z"
+      "lastFetchedAt": "2026-12-10T19:36:47.981Z"
     },
     {
       "name": "penguin-harness",
       "fullName": "Prism-Shadow/penguin-harness",
-      "description": "🐧 Harness for RSI. Let AI Build AI. Multi-Agent Auto-Dev Platform. Everything is Transparent.",
+      "description": "🐧 Self-Evolving Harness OS for RSI",
       "url": "https://github.com/Prism-Shadow/penguin-harness",
-      "stars": 2328,
-      "forks": 252,
-      "openIssues": 90,
-      "watchers": 2328,
+      "stars": 3466,
+      "forks": 378,
+      "openIssues": 177,
+      "watchers": 3466,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1164,21 +1305,114 @@
         "self-evolving",
         "deepseek-harness"
       ],
-      "updatedAt": "2026-09-21T17:26:30Z",
-      "pushedAt": "2026-09-21T17:26:54Z",
+      "updatedAt": "2026-12-10T15:40:18Z",
+      "pushedAt": "2026-12-10T19:36:28Z",
       "archived": false,
       "homepage": "https://penguin.ooo/",
-      "lastFetchedAt": "2026-09-21T19:44:19.314Z"
+      "lastFetchedAt": "2026-12-10T19:36:49.282Z"
+    },
+    {
+      "name": "jcode",
+      "fullName": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "url": "https://github.com/1jehuang/jcode",
+      "stars": 22450,
+      "forks": 2659,
+      "openIssues": 1148,
+      "watchers": 22450,
+      "language": "Rust",
+      "license": "MIT",
+      "manualTags": [
+        "coding",
+        "rust",
+        "multi-agent"
+      ],
+      "githubTopics": [
+        "ai",
+        "claude",
+        "cli",
+        "coding-agent",
+        "llm",
+        "mcp",
+        "openai",
+        "rust",
+        "terminal",
+        "tui",
+        "ai-agent",
+        "ai-coding-agent"
+      ],
+      "topics": [
+        "coding",
+        "rust",
+        "multi-agent",
+        "ai",
+        "claude",
+        "cli",
+        "coding-agent",
+        "llm",
+        "mcp",
+        "openai",
+        "terminal",
+        "tui",
+        "ai-agent",
+        "ai-coding-agent"
+      ],
+      "updatedAt": "2026-12-10T18:54:44Z",
+      "pushedAt": "2026-12-10T12:01:48Z",
+      "archived": false,
+      "homepage": "https://jcode.sh",
+      "lastFetchedAt": "2026-12-10T19:36:50.256Z"
+    },
+    {
+      "name": "FreeHand",
+      "fullName": "microsoft/FreeHand",
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "url": "https://github.com/microsoft/FreeHand",
+      "stars": 9714,
+      "forks": 711,
+      "openIssues": 283,
+      "watchers": 9714,
+      "language": "Python",
+      "license": "MIT",
+      "manualTags": [
+        "coding",
+        "minimal"
+      ],
+      "githubTopics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "topics": [
+        "coding",
+        "minimal",
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "updatedAt": "2026-12-10T19:32:40Z",
+      "pushedAt": "2026-12-10T19:28:25Z",
+      "archived": false,
+      "homepage": "https://microsoft.github.io/FreeHand/",
+      "lastFetchedAt": "2026-12-10T19:36:51.412Z"
     },
     {
       "name": "loopx",
       "fullName": "loopx-project/loopx",
-      "description": "Long-horizon agent control plane for durable, governed work across Codex, Claude Code, and other harnesses.",
+      "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
       "url": "https://github.com/loopx-project/loopx",
-      "stars": 5916,
-      "forks": 562,
-      "openIssues": 99,
-      "watchers": 5916,
+      "stars": 6839,
+      "forks": 650,
+      "openIssues": 274,
+      "watchers": 6839,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1190,14 +1424,17 @@
         "agent-control-plane",
         "ai-agents",
         "codex",
-        "loopx",
-        "loop-engineering",
-        "agent-ops",
-        "workflow-automation",
         "agent-harness",
-        "long-horizon",
-        "dsh-plugin",
-        "long-horizon-agents"
+        "long-horizon-agents",
+        "claude-code",
+        "local-first",
+        "multi-agent",
+        "agentic-software",
+        "rsi",
+        "auto-research",
+        "always-on-agents",
+        "autonomous-agents",
+        "context-engineering"
       ],
       "topics": [
         "control-plane",
@@ -1206,30 +1443,34 @@
         "agent-control-plane",
         "ai-agents",
         "codex",
-        "loopx",
-        "loop-engineering",
-        "agent-ops",
-        "workflow-automation",
         "agent-harness",
-        "dsh-plugin",
-        "long-horizon-agents"
+        "long-horizon-agents",
+        "claude-code",
+        "local-first",
+        "multi-agent",
+        "agentic-software",
+        "rsi",
+        "auto-research",
+        "always-on-agents",
+        "autonomous-agents",
+        "context-engineering"
       ],
-      "updatedAt": "2026-09-21T18:48:20Z",
-      "pushedAt": "2026-09-21T19:06:22Z",
+      "updatedAt": "2026-12-10T16:11:50Z",
+      "pushedAt": "2026-12-10T19:36:48Z",
       "archived": false,
       "homepage": "https://loopx-project.github.io/loopx/",
-      "lastFetchedAt": "2026-09-21T19:44:20.264Z"
+      "lastFetchedAt": "2026-12-10T19:36:52.580Z"
     },
     {
       "name": "failproofai",
       "fullName": "FailproofAI/failproofai",
       "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.  ",
       "url": "https://github.com/FailproofAI/failproofai",
-      "stars": 5061,
-      "forks": 498,
-      "openIssues": 38,
-      "watchers": 5061,
-      "language": "MDX",
+      "stars": 10546,
+      "forks": 595,
+      "openIssues": 42,
+      "watchers": 10546,
+      "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
         "control-plane",
@@ -1281,22 +1522,22 @@
         "llm-observability",
         "openclaw"
       ],
-      "updatedAt": "2026-09-21T19:43:13Z",
-      "pushedAt": "2026-09-21T19:07:11Z",
+      "updatedAt": "2026-12-10T18:44:53Z",
+      "pushedAt": "2026-12-10T10:22:13Z",
       "archived": false,
       "homepage": "https://befailproof.ai",
-      "lastFetchedAt": "2026-09-21T19:44:21.213Z"
+      "lastFetchedAt": "2026-12-10T19:36:53.609Z"
     },
     {
       "name": "agent-orchestrator",
-      "fullName": "Untrivial-ai/agent-orchestrator",
-      "description": "Run and supervise teams of coding agents from planning to merge. Any harness (Claude code, codex, +25 more). Desktop, web, mobile, and cloud agents.",
-      "url": "https://github.com/Untrivial-ai/agent-orchestrator",
-      "stars": 12239,
-      "forks": 1701,
-      "openIssues": 775,
-      "watchers": 12239,
-      "language": "Go",
+      "fullName": "OrchestratorInc/agent-orchestrator",
+      "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
+      "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "stars": 15736,
+      "forks": 2151,
+      "openIssues": 1748,
+      "watchers": 15736,
+      "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
         "control-plane",
@@ -1316,7 +1557,14 @@
         "parallel-agents",
         "parallel-coding",
         "agent-ide",
-        "agent-orchestration"
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "mobile"
       ],
       "topics": [
         "control-plane",
@@ -1333,24 +1581,31 @@
         "parallel-agents",
         "parallel-coding",
         "agent-ide",
-        "agent-orchestration"
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "mobile"
       ],
-      "updatedAt": "2026-09-21T19:39:21Z",
-      "pushedAt": "2026-09-21T19:42:44Z",
+      "updatedAt": "2026-12-10T18:30:30Z",
+      "pushedAt": "2026-12-10T19:26:57Z",
       "archived": false,
-      "homepage": "orchestrator.inc",
-      "lastFetchedAt": "2026-09-21T19:44:22.185Z"
+      "homepage": "https://orchestrator.inc",
+      "lastFetchedAt": "2026-12-10T19:36:55.223Z"
     },
     {
       "name": "munder-difflin",
-      "fullName": "chaitanyagiri/munder-difflin",
-      "description": "A local multi-agent harness that works with your existing Claude Code, Codex subscriptions, allows you to run an office of agents",
-      "url": "https://github.com/chaitanyagiri/munder-difflin",
-      "stars": 7783,
-      "forks": 1024,
-      "openIssues": 214,
-      "watchers": 7783,
-      "language": "TypeScript",
+      "fullName": "HarnessMD/munder-difflin",
+      "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
+      "url": "https://github.com/HarnessMD/munder-difflin",
+      "stars": 10549,
+      "forks": 1504,
+      "openIssues": 266,
+      "watchers": 10549,
+      "language": "JavaScript",
       "license": "MIT",
       "manualTags": [
         "control-plane",
@@ -1358,62 +1613,66 @@
         "local"
       ],
       "githubTopics": [
-        "agents",
         "claude-code",
-        "free",
-        "harness",
-        "harness-engineering",
-        "memory",
         "agent-orchestration",
         "ai-agents",
         "autonomous-agents",
         "codex",
         "desktop-app",
-        "electron",
         "gemini-cli",
         "local-first",
         "multi-agent",
         "opencode",
-        "orchestration",
-        "typescript"
+        "agent-harness",
+        "agent-team",
+        "agentic-ai",
+        "ai-agent",
+        "ai-assistant",
+        "ai-tools",
+        "claude-cowork",
+        "grok",
+        "grok-bot-alternative",
+        "self-hosted"
       ],
       "topics": [
         "control-plane",
         "multi-agent",
         "local",
-        "agents",
         "claude-code",
-        "free",
-        "harness",
-        "harness-engineering",
-        "memory",
         "agent-orchestration",
         "ai-agents",
         "autonomous-agents",
         "codex",
         "desktop-app",
-        "electron",
         "gemini-cli",
         "local-first",
         "opencode",
-        "orchestration",
-        "typescript"
+        "agent-harness",
+        "agent-team",
+        "agentic-ai",
+        "ai-agent",
+        "ai-assistant",
+        "ai-tools",
+        "claude-cowork",
+        "grok",
+        "grok-bot-alternative",
+        "self-hosted"
       ],
-      "updatedAt": "2026-09-21T18:48:31Z",
-      "pushedAt": "2026-09-17T19:12:15Z",
+      "updatedAt": "2026-12-10T18:30:00Z",
+      "pushedAt": "2026-12-10T04:48:56Z",
       "archived": false,
       "homepage": "https://munderdiffl.in",
-      "lastFetchedAt": "2026-09-21T19:44:23.126Z"
+      "lastFetchedAt": "2026-12-10T19:36:57.069Z"
     },
     {
       "name": "onecli",
       "fullName": "onecli/onecli",
-      "description": "Open-source sandboxed agent harness for teams. Giving every employee a secured personal agent.",
+      "description": "OneCLI is an open-source vault for the keys your AI agents use.",
       "url": "https://github.com/onecli/onecli",
-      "stars": 3497,
-      "forks": 233,
-      "openIssues": 160,
-      "watchers": 3497,
+      "stars": 3685,
+      "forks": 283,
+      "openIssues": 203,
+      "watchers": 3685,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1448,21 +1707,21 @@
         "vault",
         "mcp"
       ],
-      "updatedAt": "2026-09-21T10:31:59Z",
-      "pushedAt": "2026-09-14T01:15:27Z",
+      "updatedAt": "2026-12-10T19:06:20Z",
+      "pushedAt": "2026-12-10T14:44:46Z",
       "archived": false,
       "homepage": "https://onecli.sh",
-      "lastFetchedAt": "2026-09-21T19:44:24.169Z"
+      "lastFetchedAt": "2026-12-10T19:36:58.297Z"
     },
     {
       "name": "agent-vault",
       "fullName": "Infisical/agent-vault",
       "description": "A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.",
       "url": "https://github.com/Infisical/agent-vault",
-      "stars": 2249,
-      "forks": 151,
-      "openIssues": 74,
-      "watchers": 2249,
+      "stars": 2624,
+      "forks": 202,
+      "openIssues": 106,
+      "watchers": 2624,
       "language": "Go",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1483,21 +1742,149 @@
         "ai-agents",
         "secrets-management"
       ],
-      "updatedAt": "2026-09-21T19:39:18Z",
-      "pushedAt": "2026-09-21T19:39:15Z",
+      "updatedAt": "2026-12-10T09:06:23Z",
+      "pushedAt": "2026-12-08T04:44:38Z",
       "archived": false,
       "homepage": "https://docs.agent-vault.dev",
-      "lastFetchedAt": "2026-09-21T19:44:25.132Z"
+      "lastFetchedAt": "2026-12-10T19:36:59.403Z"
+    },
+    {
+      "name": "omnigent",
+      "fullName": "omnigent-ai/omnigent",
+      "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "stars": 11744,
+      "forks": 1997,
+      "openIssues": 2875,
+      "watchers": 11744,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "manualTags": [
+        "control-plane",
+        "meta-harness",
+        "policies"
+      ],
+      "githubTopics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "developer-tools",
+        "llm",
+        "ml",
+        "python",
+        "agent-framework",
+        "agent-governance",
+        "agent-orchestration",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "multi-agent",
+        "sandbox"
+      ],
+      "topics": [
+        "control-plane",
+        "meta-harness",
+        "policies",
+        "agents",
+        "ai",
+        "ai-agents",
+        "developer-tools",
+        "llm",
+        "ml",
+        "python",
+        "agent-framework",
+        "agent-governance",
+        "agent-orchestration",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "multi-agent",
+        "sandbox"
+      ],
+      "updatedAt": "2026-12-10T18:06:12Z",
+      "pushedAt": "2026-12-10T19:35:39Z",
+      "archived": false,
+      "homepage": "https://omnigent.ai",
+      "lastFetchedAt": "2026-12-10T19:37:00.465Z"
+    },
+    {
+      "name": "harnessrouter",
+      "fullName": "HarnessRouter/harnessrouter",
+      "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
+      "url": "https://github.com/HarnessRouter/harnessrouter",
+      "stars": 4668,
+      "forks": 520,
+      "openIssues": 30,
+      "watchers": 4668,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "manualTags": [
+        "control-plane",
+        "unified-api",
+        "self-hosted"
+      ],
+      "githubTopics": [
+        "agent-harness",
+        "ai-infrastructure",
+        "open-protocol",
+        "open-source",
+        "unified-api",
+        "agent-api",
+        "open-standard",
+        "unified-interface",
+        "conformance-testing",
+        "self-hosted",
+        "uhp",
+        "unified-harness-protocol",
+        "agent-framework",
+        "ai-agents",
+        "coding-agent",
+        "harness-engineering",
+        "llm",
+        "deepseek-harness",
+        "hermes",
+        "pi-coding-agent"
+      ],
+      "topics": [
+        "control-plane",
+        "unified-api",
+        "self-hosted",
+        "agent-harness",
+        "ai-infrastructure",
+        "open-protocol",
+        "open-source",
+        "agent-api",
+        "open-standard",
+        "unified-interface",
+        "conformance-testing",
+        "uhp",
+        "unified-harness-protocol",
+        "agent-framework",
+        "ai-agents",
+        "coding-agent",
+        "harness-engineering",
+        "llm",
+        "deepseek-harness",
+        "hermes",
+        "pi-coding-agent"
+      ],
+      "updatedAt": "2026-12-10T17:01:16Z",
+      "pushedAt": "2026-12-10T07:32:08Z",
+      "archived": false,
+      "homepage": "https://harnessrouter.ai/",
+      "lastFetchedAt": "2026-12-10T19:37:01.572Z"
     },
     {
       "name": "qm",
       "fullName": "yc-software/qm",
-      "description": "Multiplayer agent harness for work.",
+      "description": "Multiplayer agent harness for teams",
       "url": "https://github.com/yc-software/qm",
-      "stars": 15190,
-      "forks": 1857,
-      "openIssues": 560,
-      "watchers": 15190,
+      "stars": 16588,
+      "forks": 2052,
+      "openIssues": 1223,
+      "watchers": 16588,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1520,21 +1907,21 @@
         "harness",
         "qm"
       ],
-      "updatedAt": "2026-09-21T18:50:45Z",
-      "pushedAt": "2026-09-21T18:10:04Z",
+      "updatedAt": "2026-12-10T19:30:40Z",
+      "pushedAt": "2026-12-10T19:33:12Z",
       "archived": false,
-      "homepage": "https://x.com/qm__dev",
-      "lastFetchedAt": "2026-09-21T19:44:26.197Z"
+      "homepage": "https://labs.ycombinator.com/qm",
+      "lastFetchedAt": "2026-12-10T19:37:02.645Z"
     },
     {
       "name": "visa-vulnerability-agentic-harness",
       "fullName": "visa/visa-vulnerability-agentic-harness",
       "description": "Visa Vulnerability Agentic Harness",
       "url": "https://github.com/visa/visa-vulnerability-agentic-harness",
-      "stars": 2792,
-      "forks": 403,
-      "openIssues": 5,
-      "watchers": 2792,
+      "stars": 3172,
+      "forks": 554,
+      "openIssues": 2,
+      "watchers": 3172,
       "language": "Python",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1546,21 +1933,21 @@
         "security",
         "vulnerability-research"
       ],
-      "updatedAt": "2026-09-20T09:06:58Z",
-      "pushedAt": "2026-09-11T21:22:58Z",
+      "updatedAt": "2026-12-10T11:56:56Z",
+      "pushedAt": "2026-11-21T05:53:33Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-09-21T19:44:27.142Z"
+      "lastFetchedAt": "2026-12-10T19:37:03.927Z"
     },
     {
       "name": "meta-harness",
       "fullName": "stanford-iris-lab/meta-harness",
-      "description": "Reference code for the Meta-Harness paper.",
+      "description": "Official code for Meta-Harness (2603.28052)",
       "url": "https://github.com/stanford-iris-lab/meta-harness",
-      "stars": 1598,
-      "forks": 157,
-      "openIssues": 7,
-      "watchers": 1598,
+      "stars": 1864,
+      "forks": 185,
+      "openIssues": 13,
+      "watchers": 1864,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1577,21 +1964,21 @@
         "harness-engineering",
         "llm-agents"
       ],
-      "updatedAt": "2026-09-21T14:14:55Z",
-      "pushedAt": "2026-09-11T16:17:54Z",
+      "updatedAt": "2026-12-10T14:30:18Z",
+      "pushedAt": "2026-12-06T09:25:25Z",
       "archived": false,
       "homepage": "https://yoonholee.com/meta-harness/",
-      "lastFetchedAt": "2026-09-21T19:44:28.083Z"
+      "lastFetchedAt": "2026-12-10T19:37:05.021Z"
     },
     {
       "name": "SoL-Pi",
       "fullName": "NVlabs/SoL-Pi",
       "description": "SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses",
       "url": "https://github.com/NVlabs/SoL-Pi",
-      "stars": 2804,
-      "forks": 219,
-      "openIssues": 61,
-      "watchers": 2804,
+      "stars": 3728,
+      "forks": 306,
+      "openIssues": 97,
+      "watchers": 3728,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1603,21 +1990,21 @@
         "research",
         "auto-research"
       ],
-      "updatedAt": "2026-09-21T19:15:23Z",
-      "pushedAt": "2026-09-21T19:25:06Z",
+      "updatedAt": "2026-12-10T12:43:34Z",
+      "pushedAt": "2026-12-10T19:23:08Z",
       "archived": false,
       "homepage": "https://nvlabs.github.io/SoL-Pi/",
-      "lastFetchedAt": "2026-09-21T19:44:29.063Z"
+      "lastFetchedAt": "2026-12-10T19:37:06.277Z"
     },
     {
       "name": "learn-claude-code",
       "fullName": "shareAI-lab/learn-claude-code",
       "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": 77363,
-      "forks": 12446,
-      "openIssues": 53,
-      "watchers": 77363,
+      "stars": 81551,
+      "forks": 12981,
+      "openIssues": 117,
+      "watchers": 81551,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1649,21 +2036,21 @@
         "python",
         "tutorial"
       ],
-      "updatedAt": "2026-09-21T19:28:18Z",
-      "pushedAt": "2026-08-26T16:38:22Z",
+      "updatedAt": "2026-12-10T18:18:36Z",
+      "pushedAt": "2026-11-15T13:41:46Z",
       "archived": false,
       "homepage": "https://learn.shareai.run",
-      "lastFetchedAt": "2026-09-21T19:44:30.001Z"
+      "lastFetchedAt": "2026-12-10T19:37:07.434Z"
     },
     {
       "name": "awesome-harness-engineering",
       "fullName": "ai-boost/awesome-harness-engineering",
       "description": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.",
       "url": "https://github.com/ai-boost/awesome-harness-engineering",
-      "stars": 4442,
-      "forks": 563,
-      "openIssues": 209,
-      "watchers": 4442,
+      "stars": 5341,
+      "forks": 981,
+      "openIssues": 269,
+      "watchers": 5341,
       "language": "Python",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1693,178 +2080,25 @@
         "mcp",
         "ai-agent-harness"
       ],
-      "updatedAt": "2026-09-21T19:17:57Z",
-      "pushedAt": "2026-09-21T08:27:36Z",
+      "updatedAt": "2026-12-10T19:20:19Z",
+      "pushedAt": "2026-12-10T09:17:11Z",
       "archived": false,
-      "homepage": "https://github.com/ai-boost/awesome-harness-engineering",
-      "lastFetchedAt": "2026-09-21T19:44:30.877Z"
+      "homepage": "https://agentcraft.dev/",
+      "lastFetchedAt": "2026-12-10T19:37:08.519Z"
     }
   ],
-  "fetchErrors": [
+  "slugRedirects": [
     {
-      "slug": "deepseek-ai/deepseek-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
+      "old": "maxritter/pilot-shell",
+      "new": "maxritter/qualitylayer"
     },
     {
-      "slug": "bytedance/deer-flow",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
+      "old": "Untrivial-ai/agent-orchestrator",
+      "new": "OrchestratorInc/agent-orchestrator"
     },
     {
-      "slug": "aden-hive/hive",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "ruvnet/ruflo",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "micro/go-micro",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "exoharness/exo",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "thClaws/thClaws",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "HKUDS/OpenHarness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "tinyhumansai/openhuman",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "zhayujie/CowAgent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "xai-org/grok-build",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "zai-org/ZCode",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "HKUDS/DeepCode",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "mindfold-ai/Trellis",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "code-yeongyu/lazycodex",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "Waishnav/devspace",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "maxritter/pilot-shell",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "first-fluke/oh-my-agent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "teaql/teaql-agent-kit",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "QoderAI/better-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "Prism-Shadow/penguin-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "loopx-project/loopx",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "FailproofAI/failproofai",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "Untrivial-ai/agent-orchestrator",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "chaitanyagiri/munder-difflin",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "onecli/onecli",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "Infisical/agent-vault",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "yc-software/qm",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "visa/visa-vulnerability-agentic-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "stanford-iris-lab/meta-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "NVlabs/SoL-Pi",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "shareAI-lab/learn-claude-code",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "ai-boost/awesome-harness-engineering",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-10T16:04:59.490Z)",
-      "status": "skipped-rate-limit"
+      "old": "chaitanyagiri/munder-difflin",
+      "new": "HarnessMD/munder-difflin"
     }
   ]
 }
