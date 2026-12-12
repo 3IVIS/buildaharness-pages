@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T17:15:09.330Z",
+  "fetchedAt": "2026-12-12T16:09:55.681Z",
   "count": 63,
   "frameworks": [
     {
@@ -7,10 +7,10 @@
       "fullName": "langchain-ai/langchain",
       "description": "The agent engineering platform.",
       "url": "https://github.com/langchain-ai/langchain",
-      "stars": 150657,
-      "forks": 25269,
-      "openIssues": 825,
-      "watchers": 150657,
+      "stars": 150701,
+      "forks": 25283,
+      "openIssues": 844,
+      "watchers": 150701,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -63,11 +63,11 @@
         "langgraph",
         "typescript"
       ],
-      "updatedAt": "2026-12-11T16:28:56Z",
-      "pushedAt": "2026-12-11T15:17:19Z",
+      "updatedAt": "2026-12-12T16:03:46Z",
+      "pushedAt": "2026-12-12T09:23:13Z",
       "archived": false,
       "homepage": "https://docs.langchain.com/langchain/",
-      "lastFetchedAt": "2026-12-11T17:14:18.246Z"
+      "lastFetchedAt": "2026-12-12T16:09:06.447Z"
     },
     {
       "name": "langchainjs",
@@ -75,8 +75,8 @@
       "description": "The agent engineering platform",
       "url": "https://github.com/langchain-ai/langchainjs",
       "stars": 18395,
-      "forks": 3524,
-      "openIssues": 921,
+      "forks": 3526,
+      "openIssues": 877,
       "watchers": 18395,
       "language": "TypeScript",
       "license": "MIT",
@@ -90,20 +90,20 @@
         "typescript"
       ],
       "updatedAt": "2026-12-11T17:11:32Z",
-      "pushedAt": "2026-12-11T13:06:57Z",
+      "pushedAt": "2026-12-11T20:03:46Z",
       "archived": false,
       "homepage": "https://docs.langchain.com/langchain/",
-      "lastFetchedAt": "2026-12-11T17:14:19.137Z"
+      "lastFetchedAt": "2026-12-12T16:09:07.226Z"
     },
     {
       "name": "langgraph",
       "fullName": "langchain-ai/langgraph",
       "description": "Build resilient agents.",
       "url": "https://github.com/langchain-ai/langgraph",
-      "stars": 46187,
-      "forks": 8023,
-      "openIssues": 546,
-      "watchers": 46187,
+      "stars": 46228,
+      "forks": 8031,
+      "openIssues": 518,
+      "watchers": 46228,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -156,21 +156,21 @@
         "python",
         "rag"
       ],
-      "updatedAt": "2026-12-11T17:13:05Z",
-      "pushedAt": "2026-12-11T00:40:30Z",
+      "updatedAt": "2026-12-12T16:03:59Z",
+      "pushedAt": "2026-12-12T02:02:04Z",
       "archived": false,
       "homepage": "https://docs.langchain.com/oss/python/langgraph/",
-      "lastFetchedAt": "2026-12-11T17:14:19.931Z"
+      "lastFetchedAt": "2026-12-12T16:09:08.039Z"
     },
     {
       "name": "deepagents",
       "fullName": "langchain-ai/deepagents",
       "description": "The batteries-included agent harness.",
       "url": "https://github.com/langchain-ai/deepagents",
-      "stars": 31957,
-      "forks": 4539,
-      "openIssues": 247,
-      "watchers": 31957,
+      "stars": 31967,
+      "forks": 4543,
+      "openIssues": 248,
+      "watchers": 31967,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -200,21 +200,21 @@
         "typescript",
         "harness-engineering"
       ],
-      "updatedAt": "2026-12-11T17:11:15Z",
-      "pushedAt": "2026-12-11T16:42:03Z",
+      "updatedAt": "2026-12-12T14:54:25Z",
+      "pushedAt": "2026-12-12T13:19:23Z",
       "archived": false,
       "homepage": "https://docs.langchain.com/deepagents",
-      "lastFetchedAt": "2026-12-11T17:14:20.778Z"
+      "lastFetchedAt": "2026-12-12T16:09:08.804Z"
     },
     {
       "name": "pydantic-ai",
       "fullName": "pydantic/pydantic-ai",
       "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
       "url": "https://github.com/pydantic/pydantic-ai",
-      "stars": 21651,
-      "forks": 3446,
-      "openIssues": 2760,
-      "watchers": 21651,
+      "stars": 21661,
+      "forks": 3451,
+      "openIssues": 2900,
+      "watchers": 21661,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -241,21 +241,21 @@
         "harness",
         "harness-engineering"
       ],
-      "updatedAt": "2026-12-11T17:06:20Z",
-      "pushedAt": "2026-12-11T17:12:44Z",
+      "updatedAt": "2026-12-12T15:36:29Z",
+      "pushedAt": "2026-12-12T15:51:54Z",
       "archived": false,
       "homepage": "https://pydantic.dev/pydantic-ai",
-      "lastFetchedAt": "2026-12-11T17:14:21.686Z"
+      "lastFetchedAt": "2026-12-12T16:09:09.621Z"
     },
     {
       "name": "dspy",
       "fullName": "stanfordnlp/dspy",
       "description": "DSPy: The framework for programming—not prompting—language models",
       "url": "https://github.com/stanfordnlp/dspy",
-      "stars": 39490,
+      "stars": 39497,
       "forks": 3613,
-      "openIssues": 923,
-      "watchers": 39490,
+      "openIssues": 931,
+      "watchers": 39497,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -267,11 +267,11 @@
         "research",
         "optimisation"
       ],
-      "updatedAt": "2026-12-11T16:19:35Z",
-      "pushedAt": "2026-12-11T14:20:04Z",
+      "updatedAt": "2026-12-12T13:58:34Z",
+      "pushedAt": "2026-12-12T14:07:38Z",
       "archived": false,
       "homepage": "https://dspy.ai",
-      "lastFetchedAt": "2026-12-11T17:14:22.528Z"
+      "lastFetchedAt": "2026-12-12T16:09:10.389Z"
     },
     {
       "name": "pipelex",
@@ -280,7 +280,7 @@
       "url": "https://github.com/Pipelex/pipelex",
       "stars": 951,
       "forks": 79,
-      "openIssues": 17,
+      "openIssues": 18,
       "watchers": 951,
       "language": "Python",
       "license": "NOASSERTION",
@@ -325,20 +325,20 @@
         "self-hosted"
       ],
       "updatedAt": "2026-12-01T14:54:08Z",
-      "pushedAt": "2026-12-11T16:14:56Z",
+      "pushedAt": "2026-12-12T16:07:33Z",
       "archived": false,
       "homepage": "https://pipelex.com",
-      "lastFetchedAt": "2026-12-11T17:14:23.343Z"
+      "lastFetchedAt": "2026-12-12T16:09:11.204Z"
     },
     {
       "name": "eino",
       "fullName": "cloudwego/eino",
       "description": "The ultimate LLM/AI application development framework in Go.",
       "url": "https://github.com/cloudwego/eino",
-      "stars": 13839,
-      "forks": 1193,
+      "stars": 13845,
+      "forks": 1194,
       "openIssues": 360,
-      "watchers": 13839,
+      "watchers": 13845,
       "language": "Go",
       "license": "Apache-2.0",
       "manualTags": [
@@ -365,21 +365,21 @@
         "ai-framework",
         "langchain"
       ],
-      "updatedAt": "2026-12-11T14:34:51Z",
+      "updatedAt": "2026-12-12T15:19:43Z",
       "pushedAt": "2026-12-08T11:22:35Z",
       "archived": false,
       "homepage": "https://www.cloudwego.io/docs/eino/",
-      "lastFetchedAt": "2026-12-11T17:14:24.330Z"
+      "lastFetchedAt": "2026-12-12T16:09:12.054Z"
     },
     {
       "name": "genkit",
       "fullName": "genkit-ai/genkit",
       "description": "Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google",
       "url": "https://github.com/genkit-ai/genkit",
-      "stars": 6719,
-      "forks": 912,
-      "openIssues": 576,
-      "watchers": 6719,
+      "stars": 6720,
+      "forks": 913,
+      "openIssues": 582,
+      "watchers": 6720,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -410,21 +410,21 @@
         "multimodal",
         "rag"
       ],
-      "updatedAt": "2026-12-11T16:49:40Z",
-      "pushedAt": "2026-12-11T17:11:20Z",
+      "updatedAt": "2026-12-11T23:04:03Z",
+      "pushedAt": "2026-12-12T04:40:06Z",
       "archived": false,
       "homepage": "https://genkit.dev",
-      "lastFetchedAt": "2026-12-11T17:14:25.125Z"
+      "lastFetchedAt": "2026-12-12T16:09:12.777Z"
     },
     {
       "name": "openai-agents-python",
       "fullName": "openai/openai-agents-python",
       "description": "A lightweight, powerful framework for multi-agent workflows",
       "url": "https://github.com/openai/openai-agents-python",
-      "stars": 31156,
-      "forks": 5213,
-      "openIssues": 24,
-      "watchers": 31156,
+      "stars": 31167,
+      "forks": 5218,
+      "openIssues": 22,
+      "watchers": 31167,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -452,21 +452,21 @@
         "python",
         "harness"
       ],
-      "updatedAt": "2026-12-11T13:53:25Z",
-      "pushedAt": "2026-12-11T16:59:59Z",
+      "updatedAt": "2026-12-12T13:58:11Z",
+      "pushedAt": "2026-12-12T03:34:12Z",
       "archived": false,
       "homepage": "https://openai.github.io/openai-agents-python/",
-      "lastFetchedAt": "2026-12-11T17:14:26.016Z"
+      "lastFetchedAt": "2026-12-12T16:09:13.564Z"
     },
     {
       "name": "openai-agents-js",
       "fullName": "openai/openai-agents-js",
       "description": "A lightweight, powerful framework for multi-agent workflows and voice agents",
       "url": "https://github.com/openai/openai-agents-js",
-      "stars": 4084,
+      "stars": 4087,
       "forks": 1046,
-      "openIssues": 5,
-      "watchers": 4084,
+      "openIssues": 2,
+      "watchers": 4087,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -489,11 +489,11 @@
         "openai-api",
         "realtime-api"
       ],
-      "updatedAt": "2026-12-11T15:38:58Z",
-      "pushedAt": "2026-12-11T10:08:26Z",
+      "updatedAt": "2026-12-12T14:19:16Z",
+      "pushedAt": "2026-12-12T02:00:00Z",
       "archived": false,
       "homepage": "https://openai.github.io/openai-agents-js/",
-      "lastFetchedAt": "2026-12-11T17:14:26.831Z"
+      "lastFetchedAt": "2026-12-12T16:09:14.343Z"
     },
     {
       "name": "claude-agent-sdk-python",
@@ -501,8 +501,8 @@
       "description": "",
       "url": "https://github.com/anthropics/claude-agent-sdk-python",
       "stars": 8777,
-      "forks": 1517,
-      "openIssues": 723,
+      "forks": 1519,
+      "openIssues": 726,
       "watchers": 8777,
       "language": "Python",
       "license": "MIT",
@@ -515,21 +515,21 @@
         "anthropic",
         "harness"
       ],
-      "updatedAt": "2026-12-11T17:00:08Z",
-      "pushedAt": "2026-12-11T09:14:42Z",
+      "updatedAt": "2026-12-12T06:11:52Z",
+      "pushedAt": "2026-12-11T22:20:31Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-11T17:14:27.619Z"
+      "lastFetchedAt": "2026-12-12T16:09:15.099Z"
     },
     {
       "name": "claude-agent-sdk-typescript",
       "fullName": "anthropics/claude-agent-sdk-typescript",
       "description": "",
       "url": "https://github.com/anthropics/claude-agent-sdk-typescript",
-      "stars": 1935,
+      "stars": 1936,
       "forks": 264,
       "openIssues": 263,
-      "watchers": 1935,
+      "watchers": 1936,
       "language": "Shell",
       "license": "None",
       "manualTags": [
@@ -543,21 +543,21 @@
         "harness",
         "typescript"
       ],
-      "updatedAt": "2026-12-11T17:00:16Z",
-      "pushedAt": "2026-12-10T22:04:25Z",
+      "updatedAt": "2026-12-12T06:48:42Z",
+      "pushedAt": "2026-12-11T19:54:27Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-11T17:14:28.427Z"
+      "lastFetchedAt": "2026-12-12T16:09:15.919Z"
     },
     {
       "name": "adk-python",
       "fullName": "google/adk-python",
       "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
       "url": "https://github.com/google/adk-python",
-      "stars": 22626,
-      "forks": 4552,
-      "openIssues": 744,
-      "watchers": 22626,
+      "stars": 22627,
+      "forks": 4557,
+      "openIssues": 704,
+      "watchers": 22627,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -603,21 +603,21 @@
         "agentic-ai",
         "llm"
       ],
-      "updatedAt": "2026-12-11T14:59:25Z",
-      "pushedAt": "2026-12-11T16:11:28Z",
+      "updatedAt": "2026-12-12T15:14:51Z",
+      "pushedAt": "2026-12-12T15:31:12Z",
       "archived": false,
       "homepage": "https://google.github.io/adk-docs/",
-      "lastFetchedAt": "2026-12-11T17:14:29.327Z"
+      "lastFetchedAt": "2026-12-12T16:09:16.691Z"
     },
     {
       "name": "adk-js",
       "fullName": "google/adk-js",
       "description": "An open-source, code-first Typescript toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
       "url": "https://github.com/google/adk-js",
-      "stars": 1524,
-      "forks": 282,
-      "openIssues": 199,
-      "watchers": 1524,
+      "stars": 1529,
+      "forks": 283,
+      "openIssues": 200,
+      "watchers": 1529,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -662,21 +662,21 @@
         "multi-agents",
         "multi-agents-collaboration"
       ],
-      "updatedAt": "2026-12-11T02:00:25Z",
-      "pushedAt": "2026-12-11T16:45:25Z",
+      "updatedAt": "2026-12-12T13:53:56Z",
+      "pushedAt": "2026-12-12T10:34:58Z",
       "archived": false,
       "homepage": "https://adk.dev",
-      "lastFetchedAt": "2026-12-11T17:14:30.184Z"
+      "lastFetchedAt": "2026-12-12T16:09:17.493Z"
     },
     {
       "name": "harness-sdk",
       "fullName": "strands-agents/harness-sdk",
       "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
       "url": "https://github.com/strands-agents/harness-sdk",
-      "stars": 9456,
-      "forks": 1645,
-      "openIssues": 1085,
-      "watchers": 9456,
+      "stars": 9464,
+      "forks": 1644,
+      "openIssues": 1052,
+      "watchers": 9464,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -730,21 +730,21 @@
         "sdk",
         "typescript"
       ],
-      "updatedAt": "2026-12-11T16:48:37Z",
-      "pushedAt": "2026-12-11T17:13:21Z",
+      "updatedAt": "2026-12-12T15:47:28Z",
+      "pushedAt": "2026-12-11T23:00:33Z",
       "archived": false,
       "homepage": "http://strandsagents.com/",
-      "lastFetchedAt": "2026-12-11T17:14:31.038Z"
+      "lastFetchedAt": "2026-12-12T16:09:18.375Z"
     },
     {
       "name": "agent-framework",
       "fullName": "microsoft/agent-framework",
       "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
       "url": "https://github.com/microsoft/agent-framework",
-      "stars": 290,
-      "forks": 2686,
-      "openIssues": 858,
-      "watchers": 290,
+      "stars": 306,
+      "forks": 2688,
+      "openIssues": 848,
+      "watchers": 306,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -776,21 +776,21 @@
         "dotnet",
         "python"
       ],
-      "updatedAt": "2026-12-11T14:43:14Z",
-      "pushedAt": "2026-12-11T17:06:22Z",
+      "updatedAt": "2026-12-12T13:32:07Z",
+      "pushedAt": "2026-12-12T08:52:19Z",
       "archived": false,
       "homepage": "https://aka.ms/agent-framework",
-      "lastFetchedAt": "2026-12-11T17:14:31.860Z"
+      "lastFetchedAt": "2026-12-12T16:09:19.162Z"
     },
     {
       "name": "semantic-kernel",
       "fullName": "microsoft/semantic-kernel",
       "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
       "url": "https://github.com/microsoft/semantic-kernel",
-      "stars": 28869,
-      "forks": 4916,
-      "openIssues": 452,
-      "watchers": 28869,
+      "stars": 28875,
+      "forks": 4920,
+      "openIssues": 462,
+      "watchers": 28875,
       "language": "C#",
       "license": "MIT",
       "manualTags": [
@@ -817,11 +817,11 @@
         "openai",
         "sdk"
       ],
-      "updatedAt": "2026-12-11T16:56:10Z",
-      "pushedAt": "2026-12-11T11:43:26Z",
+      "updatedAt": "2026-12-12T13:27:10Z",
+      "pushedAt": "2026-12-11T22:48:49Z",
       "archived": false,
       "homepage": "https://aka.ms/semantic-kernel",
-      "lastFetchedAt": "2026-12-11T17:14:32.683Z"
+      "lastFetchedAt": "2026-12-12T16:09:19.895Z"
     },
     {
       "name": "beeai-framework",
@@ -830,7 +830,7 @@
       "url": "https://github.com/i-am-bee/beeai-framework",
       "stars": 3464,
       "forks": 574,
-      "openIssues": 10,
+      "openIssues": 12,
       "watchers": 3464,
       "language": "Python",
       "license": "Apache-2.0",
@@ -866,17 +866,17 @@
       "pushedAt": "2026-12-11T07:36:40Z",
       "archived": false,
       "homepage": "http://framework.beeai.dev",
-      "lastFetchedAt": "2026-12-11T17:14:33.551Z"
+      "lastFetchedAt": "2026-12-12T16:09:20.674Z"
     },
     {
       "name": "autogen",
       "fullName": "microsoft/autogen",
       "description": "A programming framework for agentic AI",
       "url": "https://github.com/microsoft/autogen",
-      "stars": 61983,
-      "forks": 9461,
-      "openIssues": 1174,
-      "watchers": 61983,
+      "stars": 61988,
+      "forks": 9465,
+      "openIssues": 1172,
+      "watchers": 61988,
       "language": "Python",
       "license": "CC-BY-4.0",
       "manualTags": [
@@ -911,21 +911,21 @@
         "framework",
         "autogen-ecosystem"
       ],
-      "updatedAt": "2026-12-11T17:05:58Z",
+      "updatedAt": "2026-12-12T15:49:26Z",
       "pushedAt": "2026-11-12T10:19:36Z",
       "archived": true,
       "homepage": "https://microsoft.github.io/autogen/",
-      "lastFetchedAt": "2026-12-11T17:14:34.420Z"
+      "lastFetchedAt": "2026-12-12T16:09:21.445Z"
     },
     {
       "name": "ag2",
       "fullName": "ag2ai/ag2",
       "description": "AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x",
       "url": "https://github.com/ag2ai/ag2",
-      "stars": 5120,
-      "forks": 825,
-      "openIssues": 137,
-      "watchers": 5120,
+      "stars": 5121,
+      "forks": 826,
+      "openIssues": 132,
+      "watchers": 5121,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -969,21 +969,21 @@
         "open-source",
         "ag2"
       ],
-      "updatedAt": "2026-12-11T13:01:01Z",
-      "pushedAt": "2026-12-10T19:55:42Z",
+      "updatedAt": "2026-12-12T00:43:57Z",
+      "pushedAt": "2026-12-12T14:56:24Z",
       "archived": false,
       "homepage": "https://ag2.ai",
-      "lastFetchedAt": "2026-12-11T17:14:35.250Z"
+      "lastFetchedAt": "2026-12-12T16:09:22.233Z"
     },
     {
       "name": "crewAI",
       "fullName": "crewAIInc/crewAI",
       "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
       "url": "https://github.com/crewAIInc/crewAI",
-      "stars": 61744,
-      "forks": 9482,
-      "openIssues": 1447,
-      "watchers": 61744,
+      "stars": 61781,
+      "forks": 9492,
+      "openIssues": 1454,
+      "watchers": 61781,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1008,21 +1008,21 @@
         "llms",
         "aiagentframework"
       ],
-      "updatedAt": "2026-12-11T17:13:25Z",
-      "pushedAt": "2026-12-11T17:00:36Z",
+      "updatedAt": "2026-12-12T16:05:08Z",
+      "pushedAt": "2026-12-12T07:39:15Z",
       "archived": false,
       "homepage": "https://crewai.com",
-      "lastFetchedAt": "2026-12-11T17:14:36.135Z"
+      "lastFetchedAt": "2026-12-12T16:09:23.008Z"
     },
     {
       "name": "agentscope",
       "fullName": "agentscope-ai/agentscope",
       "description": "Build and run agents you can see, understand and trust.",
       "url": "https://github.com/agentscope-ai/agentscope",
-      "stars": 37446,
-      "forks": 4035,
-      "openIssues": 907,
-      "watchers": 37446,
+      "stars": 37485,
+      "forks": 4038,
+      "openIssues": 913,
+      "watchers": 37485,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1058,21 +1058,21 @@
         "voice-agent",
         "voice-assistant"
       ],
-      "updatedAt": "2026-12-11T17:06:31Z",
+      "updatedAt": "2026-12-12T16:05:30Z",
       "pushedAt": "2026-12-10T10:36:29Z",
       "archived": false,
       "homepage": "https://docs.agentscope.io/",
-      "lastFetchedAt": "2026-12-11T17:14:37.009Z"
+      "lastFetchedAt": "2026-12-12T16:09:23.784Z"
     },
     {
       "name": "swarm",
       "fullName": "openai/swarm",
       "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
       "url": "https://github.com/openai/swarm",
-      "stars": 22291,
-      "forks": 2370,
+      "stars": 22293,
+      "forks": 2369,
       "openIssues": 41,
-      "watchers": 22291,
+      "watchers": 22293,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1086,11 +1086,11 @@
         "openai",
         "experimental"
       ],
-      "updatedAt": "2026-12-11T16:27:24Z",
+      "updatedAt": "2026-12-12T13:32:07Z",
       "pushedAt": "2026-04-15T17:10:28Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-11T17:14:37.772Z"
+      "lastFetchedAt": "2026-12-12T16:09:24.609Z"
     },
     {
       "name": "agency-swarm",
@@ -1116,17 +1116,17 @@
       "pushedAt": "2026-12-10T04:26:42Z",
       "archived": false,
       "homepage": "https://agency-swarm.ai/",
-      "lastFetchedAt": "2026-12-11T17:14:38.508Z"
+      "lastFetchedAt": "2026-12-12T16:09:25.336Z"
     },
     {
       "name": "camel",
       "fullName": "camel-ai/camel",
       "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
       "url": "https://github.com/camel-ai/camel",
-      "stars": 18109,
-      "forks": 2174,
+      "stars": 18110,
+      "forks": 2176,
       "openIssues": 725,
-      "watchers": 18109,
+      "watchers": 18110,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1159,21 +1159,21 @@
         "cooperative-ai",
         "agent"
       ],
-      "updatedAt": "2026-12-11T12:26:53Z",
+      "updatedAt": "2026-12-12T11:24:24Z",
       "pushedAt": "2026-12-10T08:30:14Z",
       "archived": false,
       "homepage": "https://docs.camel-ai.org/",
-      "lastFetchedAt": "2026-12-11T17:14:39.295Z"
+      "lastFetchedAt": "2026-12-12T16:09:26.175Z"
     },
     {
       "name": "MetaGPT",
       "fullName": "FoundationAgents/MetaGPT",
       "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
       "url": "https://github.com/FoundationAgents/MetaGPT",
-      "stars": 71623,
-      "forks": 9142,
-      "openIssues": 181,
-      "watchers": 71623,
+      "stars": 71630,
+      "forks": 9141,
+      "openIssues": 182,
+      "watchers": 71630,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1197,21 +1197,21 @@
         "llm",
         "metagpt"
       ],
-      "updatedAt": "2026-12-11T17:06:15Z",
+      "updatedAt": "2026-12-12T15:39:14Z",
       "pushedAt": "2026-01-21T10:12:33Z",
       "archived": false,
       "homepage": "https://atoms.dev/",
-      "lastFetchedAt": "2026-12-11T17:14:40.166Z"
+      "lastFetchedAt": "2026-12-12T16:09:27.013Z"
     },
     {
       "name": "agentUniverse",
       "fullName": "agentuniverse-ai/agentUniverse",
       "description": "agentUniverse is a LLM multi-agent framework that allows developers to easily build multi-agent applications. ",
       "url": "https://github.com/agentuniverse-ai/agentUniverse",
-      "stars": 2439,
+      "stars": 2440,
       "forks": 501,
       "openIssues": 2409,
-      "watchers": 2439,
+      "watchers": 2440,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1241,11 +1241,11 @@
         "ai-agents",
         "autonomous"
       ],
-      "updatedAt": "2026-12-11T16:22:59Z",
+      "updatedAt": "2026-12-11T21:53:58Z",
       "pushedAt": "2026-10-25T01:33:11Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-11T17:14:40.908Z"
+      "lastFetchedAt": "2026-12-12T16:09:27.769Z"
     },
     {
       "name": "langroid",
@@ -1308,7 +1308,7 @@
       "pushedAt": "2026-12-07T14:37:12Z",
       "archived": false,
       "homepage": "https://langroid.github.io/langroid/",
-      "lastFetchedAt": "2026-12-11T17:14:41.680Z"
+      "lastFetchedAt": "2026-12-12T16:09:28.562Z"
     },
     {
       "name": "LazyLLM",
@@ -1316,8 +1316,8 @@
       "description": "Easiest and laziest way for  building multi-agent LLMs applications.",
       "url": "https://github.com/LazyAGI/LazyLLM",
       "stars": 3897,
-      "forks": 441,
-      "openIssues": 81,
+      "forks": 442,
+      "openIssues": 83,
       "watchers": 3897,
       "language": "Python",
       "license": "Apache-2.0",
@@ -1363,17 +1363,17 @@
       "pushedAt": "2026-11-20T02:55:22Z",
       "archived": false,
       "homepage": "https://docs.lazyllm.ai/",
-      "lastFetchedAt": "2026-12-11T17:14:42.500Z"
+      "lastFetchedAt": "2026-12-12T16:09:29.431Z"
     },
     {
       "name": "Shannon",
       "fullName": "Kocoro-lab/Shannon",
       "description": "A production-oriented multi-agent orchestration framework.",
       "url": "https://github.com/Kocoro-lab/Shannon",
-      "stars": 2350,
+      "stars": 2351,
       "forks": 370,
       "openIssues": 10,
-      "watchers": 2350,
+      "watchers": 2351,
       "language": "Go",
       "license": "MIT",
       "manualTags": [
@@ -1392,11 +1392,11 @@
         "ai",
         "multi-agent-systems"
       ],
-      "updatedAt": "2026-12-11T06:30:15Z",
+      "updatedAt": "2026-12-12T15:57:56Z",
       "pushedAt": "2026-09-05T14:48:06Z",
       "archived": false,
       "homepage": "https://shannon.run",
-      "lastFetchedAt": "2026-12-11T17:14:43.246Z"
+      "lastFetchedAt": "2026-12-12T16:09:30.274Z"
     },
     {
       "name": "patchwork",
@@ -1437,7 +1437,7 @@
       "pushedAt": "2026-08-24T07:08:39Z",
       "archived": false,
       "homepage": "https://patched.codes",
-      "lastFetchedAt": "2026-12-11T17:14:44.045Z"
+      "lastFetchedAt": "2026-12-12T16:09:31.025Z"
     },
     {
       "name": "hive",
@@ -1489,21 +1489,21 @@
         "self-improving",
         "harness-engineering"
       ],
-      "updatedAt": "2026-12-11T12:48:35Z",
-      "pushedAt": "2026-12-10T00:33:54Z",
+      "updatedAt": "2026-12-11T20:37:45Z",
+      "pushedAt": "2026-12-11T20:06:10Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-11T17:14:44.870Z"
+      "lastFetchedAt": "2026-12-12T16:09:31.799Z"
     },
     {
       "name": "fast-agent",
       "fullName": "evalstate/fast-agent",
       "description": "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support",
       "url": "https://github.com/evalstate/fast-agent",
-      "stars": 3991,
+      "stars": 3992,
       "forks": 483,
       "openIssues": 51,
-      "watchers": 3991,
+      "watchers": 3992,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1541,21 +1541,21 @@
         "acp",
         "a2a"
       ],
-      "updatedAt": "2026-12-11T09:29:40Z",
-      "pushedAt": "2026-12-11T14:36:34Z",
+      "updatedAt": "2026-12-11T23:37:59Z",
+      "pushedAt": "2026-12-12T15:48:01Z",
       "archived": false,
       "homepage": "https://fast-agent.ai",
-      "lastFetchedAt": "2026-12-11T17:14:45.634Z"
+      "lastFetchedAt": "2026-12-12T16:09:32.712Z"
     },
     {
       "name": "swarms",
       "fullName": "kyegomez/swarms",
       "description": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
       "url": "https://github.com/kyegomez/swarms",
-      "stars": 7441,
-      "forks": 1091,
-      "openIssues": 642,
-      "watchers": 7441,
+      "stars": 7443,
+      "forks": 1092,
+      "openIssues": 650,
+      "watchers": 7443,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1606,21 +1606,21 @@
         "agentic-ai",
         "claude-code"
       ],
-      "updatedAt": "2026-12-11T17:14:29Z",
-      "pushedAt": "2026-12-11T07:04:50Z",
+      "updatedAt": "2026-12-12T08:31:39Z",
+      "pushedAt": "2026-12-12T06:25:01Z",
       "archived": false,
       "homepage": "https://docs.swarms.world",
-      "lastFetchedAt": "2026-12-11T17:14:46.463Z"
+      "lastFetchedAt": "2026-12-12T16:09:33.537Z"
     },
     {
       "name": "ruflo",
       "fullName": "ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "url": "https://github.com/ruvnet/ruflo",
-      "stars": 84108,
+      "stars": 84154,
       "forks": 9908,
-      "openIssues": 611,
-      "watchers": 84108,
+      "openIssues": 612,
+      "watchers": 84154,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1675,21 +1675,21 @@
         "typescript",
         "vector-search"
       ],
-      "updatedAt": "2026-12-11T16:54:37Z",
-      "pushedAt": "2026-12-11T16:58:45Z",
+      "updatedAt": "2026-12-12T15:45:26Z",
+      "pushedAt": "2026-12-12T07:49:15Z",
       "archived": false,
       "homepage": "https://cognitum.one/ruPro",
-      "lastFetchedAt": "2026-12-11T17:14:47.221Z"
+      "lastFetchedAt": "2026-12-12T16:09:34.320Z"
     },
     {
       "name": "mastra",
       "fullName": "mastra-ai/mastra",
       "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
       "url": "https://github.com/mastra-ai/mastra",
-      "stars": 30149,
-      "forks": 3208,
-      "openIssues": 838,
-      "watchers": 30149,
+      "stars": 30159,
+      "forks": 3212,
+      "openIssues": 852,
+      "watchers": 30159,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1728,21 +1728,21 @@
         "mcp",
         "tts"
       ],
-      "updatedAt": "2026-12-11T17:14:06Z",
-      "pushedAt": "2026-12-11T17:04:06Z",
+      "updatedAt": "2026-12-12T16:08:01Z",
+      "pushedAt": "2026-12-12T16:06:53Z",
       "archived": false,
       "homepage": "https://mastra.ai",
-      "lastFetchedAt": "2026-12-11T17:14:48.024Z"
+      "lastFetchedAt": "2026-12-12T16:09:35.107Z"
     },
     {
       "name": "ai",
       "fullName": "vercel/ai",
       "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
       "url": "https://github.com/vercel/ai",
-      "stars": 28505,
-      "forks": 5902,
-      "openIssues": 1942,
-      "watchers": 28505,
+      "stars": 28521,
+      "forks": 5906,
+      "openIssues": 1927,
+      "watchers": 28521,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1786,21 +1786,21 @@
         "anthropic",
         "gemini"
       ],
-      "updatedAt": "2026-12-11T16:44:53Z",
-      "pushedAt": "2026-12-11T17:06:22Z",
+      "updatedAt": "2026-12-12T13:40:17Z",
+      "pushedAt": "2026-12-12T04:40:55Z",
       "archived": false,
       "homepage": "https://ai-sdk.dev",
-      "lastFetchedAt": "2026-12-11T17:14:48.843Z"
+      "lastFetchedAt": "2026-12-12T16:09:35.897Z"
     },
     {
       "name": "voltagent",
       "fullName": "VoltAgent/voltagent",
       "description": "AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework",
       "url": "https://github.com/VoltAgent/voltagent",
-      "stars": 11123,
-      "forks": 1239,
-      "openIssues": 219,
-      "watchers": 11123,
+      "stars": 11132,
+      "forks": 1241,
+      "openIssues": 220,
+      "watchers": 11132,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1851,21 +1851,21 @@
         "open-source",
         "openai"
       ],
-      "updatedAt": "2026-12-11T15:59:16Z",
+      "updatedAt": "2026-12-12T15:41:25Z",
       "pushedAt": "2026-12-07T18:32:17Z",
       "archived": false,
       "homepage": "https://voltagent.dev",
-      "lastFetchedAt": "2026-12-11T17:14:49.614Z"
+      "lastFetchedAt": "2026-12-12T16:09:36.654Z"
     },
     {
       "name": "CopilotKit",
       "fullName": "CopilotKit/CopilotKit",
       "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
       "url": "https://github.com/CopilotKit/CopilotKit",
-      "stars": 39241,
-      "forks": 4894,
-      "openIssues": 418,
-      "watchers": 39241,
+      "stars": 39256,
+      "forks": 4899,
+      "openIssues": 410,
+      "watchers": 39256,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1919,21 +1919,21 @@
         "assistant-chat-bots",
         "js"
       ],
-      "updatedAt": "2026-12-11T16:29:19Z",
-      "pushedAt": "2026-12-11T16:27:17Z",
+      "updatedAt": "2026-12-12T12:26:08Z",
+      "pushedAt": "2026-12-12T14:35:21Z",
       "archived": false,
       "homepage": "https://docs.copilotkit.ai",
-      "lastFetchedAt": "2026-12-11T17:14:50.422Z"
+      "lastFetchedAt": "2026-12-12T16:09:37.445Z"
     },
     {
       "name": "agents",
       "fullName": "livekit/agents",
       "description": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
       "url": "https://github.com/livekit/agents",
-      "stars": 15565,
-      "forks": 4286,
-      "openIssues": 1177,
-      "watchers": 15565,
+      "stars": 15572,
+      "forks": 4290,
+      "openIssues": 1188,
+      "watchers": 15572,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1959,21 +1959,21 @@
         "agents",
         "openai"
       ],
-      "updatedAt": "2026-12-11T16:02:15Z",
-      "pushedAt": "2026-12-11T16:28:07Z",
+      "updatedAt": "2026-12-12T15:55:28Z",
+      "pushedAt": "2026-12-12T07:52:02Z",
       "archived": false,
       "homepage": "https://docs.livekit.io/agents",
-      "lastFetchedAt": "2026-12-11T17:14:51.260Z"
+      "lastFetchedAt": "2026-12-12T16:09:38.178Z"
     },
     {
       "name": "pipecat",
       "fullName": "pipecat-ai/pipecat",
       "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
       "url": "https://github.com/pipecat-ai/pipecat",
-      "stars": 17733,
-      "forks": 3319,
-      "openIssues": 641,
-      "watchers": 17733,
+      "stars": 17753,
+      "forks": 3325,
+      "openIssues": 650,
+      "watchers": 17753,
       "language": "Python",
       "license": "BSD-2-Clause",
       "manualTags": [
@@ -1999,21 +1999,21 @@
         "chatbot-framework",
         "chatbots"
       ],
-      "updatedAt": "2026-12-11T15:55:40Z",
-      "pushedAt": "2026-12-11T16:43:05Z",
+      "updatedAt": "2026-12-12T15:55:23Z",
+      "pushedAt": "2026-12-12T13:33:12Z",
       "archived": false,
       "homepage": "https://pipecat.ai",
-      "lastFetchedAt": "2026-12-11T17:14:52.055Z"
+      "lastFetchedAt": "2026-12-12T16:09:38.932Z"
     },
     {
       "name": "llama_index",
       "fullName": "run-llama/llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
       "url": "https://github.com/run-llama/llama_index",
-      "stars": 53222,
-      "forks": 8781,
-      "openIssues": 1769,
-      "watchers": 53222,
+      "stars": 53237,
+      "forks": 8792,
+      "openIssues": 1790,
+      "watchers": 53237,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -2048,21 +2048,21 @@
         "vector-database",
         "multi-agents"
       ],
-      "updatedAt": "2026-12-11T16:49:18Z",
-      "pushedAt": "2026-12-08T21:27:34Z",
+      "updatedAt": "2026-12-12T16:05:15Z",
+      "pushedAt": "2026-12-12T12:27:39Z",
       "archived": false,
       "homepage": "https://developers.llamaindex.ai",
-      "lastFetchedAt": "2026-12-11T17:14:52.863Z"
+      "lastFetchedAt": "2026-12-12T16:09:39.813Z"
     },
     {
       "name": "haystack",
       "fullName": "deepset-ai/haystack",
       "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
       "url": "https://github.com/deepset-ai/haystack",
-      "stars": 27210,
-      "forks": 3573,
-      "openIssues": 159,
-      "watchers": 27210,
+      "stars": 27213,
+      "forks": 3576,
+      "openIssues": 165,
+      "watchers": 27213,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2117,21 +2117,21 @@
         "mcp",
         "multi-agent"
       ],
-      "updatedAt": "2026-12-11T14:33:52Z",
-      "pushedAt": "2026-12-11T15:56:25Z",
+      "updatedAt": "2026-12-12T11:29:34Z",
+      "pushedAt": "2026-12-11T18:01:15Z",
       "archived": false,
       "homepage": "https://haystack.deepset.ai",
-      "lastFetchedAt": "2026-12-11T17:14:53.655Z"
+      "lastFetchedAt": "2026-12-12T16:09:40.606Z"
     },
     {
       "name": "dify",
       "fullName": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "url": "https://github.com/langgenius/dify",
-      "stars": 162859,
-      "forks": 25758,
-      "openIssues": 1470,
-      "watchers": 162859,
+      "stars": 162900,
+      "forks": 25770,
+      "openIssues": 1493,
+      "watchers": 162900,
       "language": "Python",
       "license": "NOASSERTION",
       "manualTags": [
@@ -2183,21 +2183,21 @@
         "skills",
         "deepseek"
       ],
-      "updatedAt": "2026-12-11T17:14:45Z",
-      "pushedAt": "2026-12-11T14:43:02Z",
+      "updatedAt": "2026-12-12T16:08:06Z",
+      "pushedAt": "2026-12-12T15:22:28Z",
       "archived": false,
       "homepage": "https://dify.ai",
-      "lastFetchedAt": "2026-12-11T17:14:54.401Z"
+      "lastFetchedAt": "2026-12-12T16:09:41.345Z"
     },
     {
       "name": "langflow",
       "fullName": "langflow-ai/langflow",
       "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
       "url": "https://github.com/langflow-ai/langflow",
-      "stars": 157241,
-      "forks": 10517,
-      "openIssues": 1486,
-      "watchers": 157241,
+      "stars": 157240,
+      "forks": 10504,
+      "openIssues": 1487,
+      "watchers": 157240,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -2224,21 +2224,21 @@
         "agents",
         "multiagent"
       ],
-      "updatedAt": "2026-12-11T16:29:10Z",
-      "pushedAt": "2026-12-11T15:59:12Z",
+      "updatedAt": "2026-12-12T15:23:04Z",
+      "pushedAt": "2026-12-12T00:28:21Z",
       "archived": false,
       "homepage": "http://www.langflow.org",
-      "lastFetchedAt": "2026-12-11T17:14:55.140Z"
+      "lastFetchedAt": "2026-12-12T16:09:42.088Z"
     },
     {
       "name": "n8n",
       "fullName": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 213856,
-      "forks": 61815,
-      "openIssues": 1140,
-      "watchers": 213856,
+      "stars": 213934,
+      "forks": 61826,
+      "openIssues": 1191,
+      "watchers": 213934,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
@@ -2292,21 +2292,21 @@
         "mcp-client",
         "mcp-server"
       ],
-      "updatedAt": "2026-12-11T17:01:34Z",
-      "pushedAt": "2026-12-11T17:14:54Z",
+      "updatedAt": "2026-12-12T16:03:19Z",
+      "pushedAt": "2026-12-12T15:42:33Z",
       "archived": false,
       "homepage": "https://n8n.io",
-      "lastFetchedAt": "2026-12-11T17:14:55.896Z"
+      "lastFetchedAt": "2026-12-12T16:09:42.847Z"
     },
     {
       "name": "sim",
       "fullName": "simstudioai/sim",
       "description": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
       "url": "https://github.com/simstudioai/sim",
-      "stars": 30303,
-      "forks": 3956,
+      "stars": 30313,
+      "forks": 3958,
       "openIssues": 389,
-      "watchers": 30303,
+      "watchers": 30313,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2356,21 +2356,21 @@
         "automation",
         "chatbot"
       ],
-      "updatedAt": "2026-12-11T16:25:39Z",
-      "pushedAt": "2026-12-11T17:14:38Z",
+      "updatedAt": "2026-12-12T13:11:19Z",
+      "pushedAt": "2026-12-12T03:08:32Z",
       "archived": false,
       "homepage": "https://www.sim.ai",
-      "lastFetchedAt": "2026-12-11T17:14:56.696Z"
+      "lastFetchedAt": "2026-12-12T16:09:43.635Z"
     },
     {
       "name": "bisheng",
       "fullName": "dataelement/bisheng",
       "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
       "url": "https://github.com/dataelement/bisheng",
-      "stars": 12582,
-      "forks": 2094,
+      "stars": 12588,
+      "forks": 2093,
       "openIssues": 71,
-      "watchers": 12582,
+      "watchers": 12588,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2424,21 +2424,21 @@
         "dsh",
         "dsh-plugin"
       ],
-      "updatedAt": "2026-12-11T12:28:48Z",
-      "pushedAt": "2026-12-11T16:48:29Z",
+      "updatedAt": "2026-12-12T07:02:50Z",
+      "pushedAt": "2026-12-12T15:00:28Z",
       "archived": false,
       "homepage": "http://www.bisheng.ai",
-      "lastFetchedAt": "2026-12-11T17:14:57.488Z"
+      "lastFetchedAt": "2026-12-12T16:09:44.388Z"
     },
     {
       "name": "AutoGPT",
       "fullName": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188447,
-      "forks": 45799,
-      "openIssues": 876,
-      "watchers": 188447,
+      "stars": 188473,
+      "forks": 45792,
+      "openIssues": 856,
+      "watchers": 188473,
       "language": "Python",
       "license": "NOASSERTION",
       "manualTags": [
@@ -2493,21 +2493,21 @@
         "mcp-client",
         "n8n-alternative"
       ],
-      "updatedAt": "2026-12-11T17:09:39Z",
-      "pushedAt": "2026-12-11T17:10:05Z",
+      "updatedAt": "2026-12-12T15:09:45Z",
+      "pushedAt": "2026-12-12T12:34:48Z",
       "archived": false,
       "homepage": "https://agpt.co",
-      "lastFetchedAt": "2026-12-11T17:14:58.275Z"
+      "lastFetchedAt": "2026-12-12T16:09:45.140Z"
     },
     {
       "name": "babyagi",
       "fullName": "yoheinakajima/babyagi",
       "description": "",
       "url": "https://github.com/yoheinakajima/babyagi",
-      "stars": 22364,
+      "stars": 22365,
       "forks": 2835,
       "openIssues": 29,
-      "watchers": 22364,
+      "watchers": 22365,
       "language": "Python",
       "license": "None",
       "manualTags": [
@@ -2521,21 +2521,21 @@
         "pioneer",
         "task-management"
       ],
-      "updatedAt": "2026-12-11T10:25:07Z",
+      "updatedAt": "2026-12-12T11:35:12Z",
       "pushedAt": "2026-01-31T05:05:45Z",
       "archived": false,
       "homepage": "https://babyagi.org/",
-      "lastFetchedAt": "2026-12-11T17:14:59.067Z"
+      "lastFetchedAt": "2026-12-12T16:09:45.865Z"
     },
     {
       "name": "deer-flow",
       "fullName": "bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "url": "https://github.com/bytedance/deer-flow",
-      "stars": 86377,
-      "forks": 12230,
-      "openIssues": 1025,
-      "watchers": 86377,
+      "stars": 86391,
+      "forks": 12233,
+      "openIssues": 1029,
+      "watchers": 86391,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -2587,21 +2587,21 @@
         "typescript",
         "superagent"
       ],
-      "updatedAt": "2026-12-11T16:19:59Z",
-      "pushedAt": "2026-12-11T14:21:09Z",
+      "updatedAt": "2026-12-12T16:07:50Z",
+      "pushedAt": "2026-12-12T15:10:30Z",
       "archived": false,
       "homepage": "https://deerflow.tech",
-      "lastFetchedAt": "2026-12-11T17:14:59.821Z"
+      "lastFetchedAt": "2026-12-12T16:09:46.710Z"
     },
     {
       "name": "eliza",
       "fullName": "elizaOS/eliza",
       "description": "Open source agentic operating system",
       "url": "https://github.com/elizaOS/eliza",
-      "stars": 19978,
-      "forks": 5915,
-      "openIssues": 147,
-      "watchers": 19978,
+      "stars": 19980,
+      "forks": 5918,
+      "openIssues": 521,
+      "watchers": 19980,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -2645,21 +2645,21 @@
         "swarm",
         "telegram"
       ],
-      "updatedAt": "2026-12-11T15:58:21Z",
-      "pushedAt": "2026-12-11T16:19:37Z",
+      "updatedAt": "2026-12-12T15:52:43Z",
+      "pushedAt": "2026-12-12T15:34:41Z",
       "archived": false,
       "homepage": "https://elizaresearch.ai/",
-      "lastFetchedAt": "2026-12-11T17:15:00.564Z"
+      "lastFetchedAt": "2026-12-12T16:09:47.502Z"
     },
     {
       "name": "nanobot",
       "fullName": "HKUDS/nanobot",
       "description": "Your lightweight open-source personal agent.",
       "url": "https://github.com/HKUDS/nanobot",
-      "stars": 50696,
-      "forks": 8823,
-      "openIssues": 624,
-      "watchers": 50696,
+      "stars": 50714,
+      "forks": 8821,
+      "openIssues": 621,
+      "watchers": 50714,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -2714,21 +2714,21 @@
         "webui",
         "workflow-automation"
       ],
-      "updatedAt": "2026-12-11T15:31:47Z",
-      "pushedAt": "2026-12-11T17:13:33Z",
+      "updatedAt": "2026-12-12T16:02:38Z",
+      "pushedAt": "2026-12-12T16:09:25Z",
       "archived": false,
       "homepage": "https://nanobot.wiki",
-      "lastFetchedAt": "2026-12-11T17:15:01.328Z"
+      "lastFetchedAt": "2026-12-12T16:09:48.286Z"
     },
     {
       "name": "letta",
       "fullName": "letta-ai/letta",
       "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
       "url": "https://github.com/letta-ai/letta",
-      "stars": 25717,
-      "forks": 2704,
+      "stars": 25726,
+      "forks": 2702,
       "openIssues": 0,
-      "watchers": 25717,
+      "watchers": 25726,
       "language": "Unknown",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2751,11 +2751,11 @@
         "ai",
         "ai-agents"
       ],
-      "updatedAt": "2026-12-11T15:58:06Z",
+      "updatedAt": "2026-12-12T16:06:41Z",
       "pushedAt": "2026-10-18T22:28:04Z",
       "archived": false,
       "homepage": "https://docs.letta.com/",
-      "lastFetchedAt": "2026-12-11T17:15:02.191Z"
+      "lastFetchedAt": "2026-12-12T16:09:49.294Z"
     },
     {
       "name": "julep",
@@ -2763,7 +2763,7 @@
       "description": "Julep — durable, composable AI agents. Flows that crash and resume, retry safely, and explain every step.",
       "url": "https://github.com/julep-ai/julep",
       "stars": 6578,
-      "forks": 965,
+      "forks": 964,
       "openIssues": 10,
       "watchers": 6578,
       "language": "Python",
@@ -2812,17 +2812,17 @@
       "pushedAt": "2026-08-06T05:17:30Z",
       "archived": false,
       "homepage": "https://docs.julep.ai",
-      "lastFetchedAt": "2026-12-11T17:15:03.029Z"
+      "lastFetchedAt": "2026-12-12T16:09:50.132Z"
     },
     {
       "name": "agno",
       "fullName": "agno-agi/agno",
       "description": "The self-managing agent platform",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43466,
-      "forks": 6444,
-      "openIssues": 2093,
-      "watchers": 43466,
+      "stars": 43474,
+      "forks": 6443,
+      "openIssues": 2090,
+      "watchers": 43474,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2851,21 +2851,21 @@
         "ai",
         "ai-agents"
       ],
-      "updatedAt": "2026-12-11T15:58:09Z",
-      "pushedAt": "2026-12-11T15:47:33Z",
+      "updatedAt": "2026-12-12T15:17:50Z",
+      "pushedAt": "2026-12-12T15:43:02Z",
       "archived": false,
       "homepage": "https://docs.agno.com",
-      "lastFetchedAt": "2026-12-11T17:15:03.898Z"
+      "lastFetchedAt": "2026-12-12T16:09:50.950Z"
     },
     {
       "name": "composio",
       "fullName": "ComposioHQ/composio",
       "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
       "url": "https://github.com/ComposioHQ/composio",
-      "stars": 31552,
-      "forks": 5032,
-      "openIssues": 155,
-      "watchers": 31552,
+      "stars": 31564,
+      "forks": 5034,
+      "openIssues": 150,
+      "watchers": 31564,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -2914,21 +2914,21 @@
         "sse",
         "agentic-ai"
       ],
-      "updatedAt": "2026-12-11T16:59:41Z",
-      "pushedAt": "2026-12-11T16:49:14Z",
+      "updatedAt": "2026-12-12T15:59:04Z",
+      "pushedAt": "2026-12-12T00:06:50Z",
       "archived": false,
       "homepage": "https://docs.composio.dev",
-      "lastFetchedAt": "2026-12-11T17:15:04.735Z"
+      "lastFetchedAt": "2026-12-12T16:09:51.660Z"
     },
     {
       "name": "smolagents",
       "fullName": "huggingface/smolagents",
       "description": "🤗 smolagents: a barebones library for agents that think in code.",
       "url": "https://github.com/huggingface/smolagents",
-      "stars": 30773,
-      "forks": 3331,
-      "openIssues": 670,
-      "watchers": 30773,
+      "stars": 30789,
+      "forks": 3335,
+      "openIssues": 672,
+      "watchers": 30789,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2942,21 +2942,21 @@
         "huggingface",
         "minimal"
       ],
-      "updatedAt": "2026-12-11T16:55:36Z",
+      "updatedAt": "2026-12-12T14:57:06Z",
       "pushedAt": "2026-12-11T17:08:56Z",
       "archived": false,
       "homepage": "https://huggingface.co/docs/smolagents",
-      "lastFetchedAt": "2026-12-11T17:15:05.544Z"
+      "lastFetchedAt": "2026-12-12T16:09:52.381Z"
     },
     {
       "name": "atomic-agents",
       "fullName": "Eigenwise/atomic-agents",
       "description": "Building AI agents, atomically",
       "url": "https://github.com/Eigenwise/atomic-agents",
-      "stars": 6360,
-      "forks": 573,
-      "openIssues": 31,
-      "watchers": 6360,
+      "stars": 6362,
+      "forks": 572,
+      "openIssues": 30,
+      "watchers": 6362,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -2985,11 +2985,11 @@
         "openai",
         "openai-api"
       ],
-      "updatedAt": "2026-12-11T09:55:36Z",
+      "updatedAt": "2026-12-12T13:31:06Z",
       "pushedAt": "2026-11-22T09:45:24Z",
       "archived": false,
       "homepage": "https://eigenwise.github.io/atomic-agents/",
-      "lastFetchedAt": "2026-12-11T17:15:06.586Z"
+      "lastFetchedAt": "2026-12-12T16:09:53.201Z"
     },
     {
       "name": "griptape",
@@ -2997,8 +2997,8 @@
       "description": "Modular Python framework for AI agents and workflows with chain-of-thought reasoning, tools, and memory. ",
       "url": "https://github.com/griptape-ai/griptape",
       "stars": 2596,
-      "forks": 279,
-      "openIssues": 160,
+      "forks": 280,
+      "openIssues": 161,
       "watchers": 2596,
       "language": "Python",
       "license": "Apache-2.0",
@@ -3032,17 +3032,17 @@
       "pushedAt": "2026-12-10T17:34:48Z",
       "archived": false,
       "homepage": "https://www.griptape.ai",
-      "lastFetchedAt": "2026-12-11T17:15:07.419Z"
+      "lastFetchedAt": "2026-12-12T16:09:53.944Z"
     },
     {
       "name": "Upsonic",
       "fullName": "Upsonic/Upsonic",
       "description": "Build autonomous AI agents in Python.",
       "url": "https://github.com/Upsonic/Upsonic",
-      "stars": 7974,
+      "stars": 7976,
       "forks": 747,
       "openIssues": 40,
-      "watchers": 7974,
+      "watchers": 7976,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -3085,11 +3085,11 @@
         "autonomous-agents",
         "openclaw"
       ],
-      "updatedAt": "2026-12-11T07:28:10Z",
+      "updatedAt": "2026-12-12T12:17:53Z",
       "pushedAt": "2026-06-18T14:55:50Z",
       "archived": false,
       "homepage": "https://docs.upsonic.ai",
-      "lastFetchedAt": "2026-12-11T17:15:08.271Z"
+      "lastFetchedAt": "2026-12-12T16:09:54.719Z"
     },
     {
       "name": "ogx",
@@ -3097,8 +3097,8 @@
       "description": "Open GenAI Stack",
       "url": "https://github.com/ogx-ai/ogx",
       "stars": 8477,
-      "forks": 1424,
-      "openIssues": 139,
+      "forks": 1425,
+      "openIssues": 141,
       "watchers": 8477,
       "language": "Python",
       "license": "MIT",
@@ -3113,11 +3113,11 @@
         "inference",
         "safety"
       ],
-      "updatedAt": "2026-12-11T08:41:41Z",
-      "pushedAt": "2026-12-10T19:53:16Z",
+      "updatedAt": "2026-12-11T17:30:57Z",
+      "pushedAt": "2026-12-12T02:23:49Z",
       "archived": false,
       "homepage": "https://ogx-ai.github.io/",
-      "lastFetchedAt": "2026-12-11T17:15:09.079Z"
+      "lastFetchedAt": "2026-12-12T16:09:55.430Z"
     }
   ]
 }
