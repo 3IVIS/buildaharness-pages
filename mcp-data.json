@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T15:09:23.876Z",
+  "fetchedAt": "2026-12-14T16:32:55.140Z",
   "count": 51,
   "items": [
     {
@@ -7,10 +7,10 @@
       "fullName": "modelcontextprotocol/modelcontextprotocol",
       "description": "Specification and documentation for the Model Context Protocol",
       "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
-      "stars": 9902,
-      "forks": 1966,
-      "openIssues": 119,
-      "watchers": 9902,
+      "stars": 9914,
+      "forks": 1964,
+      "openIssues": 117,
+      "watchers": 9914,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
@@ -31,21 +31,21 @@
         "mcp",
         "docs"
       ],
-      "updatedAt": "2026-12-13T09:57:32Z",
-      "pushedAt": "2026-12-11T04:03:05Z",
+      "updatedAt": "2026-12-14T16:29:21Z",
+      "pushedAt": "2026-12-14T12:13:30Z",
       "archived": false,
       "homepage": "https://modelcontextprotocol.io",
-      "lastFetchedAt": "2026-12-13T15:08:43.337Z"
+      "lastFetchedAt": "2026-12-14T16:31:10.554Z"
     },
     {
       "name": "servers",
       "fullName": "modelcontextprotocol/servers",
       "description": "Model Context Protocol Reference Servers",
       "url": "https://github.com/modelcontextprotocol/servers",
-      "stars": 92824,
-      "forks": 12067,
-      "openIssues": 13,
-      "watchers": 92824,
+      "stars": 92865,
+      "forks": 12068,
+      "openIssues": 5,
+      "watchers": 92865,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
@@ -59,11 +59,11 @@
         "official",
         "popular"
       ],
-      "updatedAt": "2026-12-13T14:53:50Z",
+      "updatedAt": "2026-12-14T13:55:55Z",
       "pushedAt": "2026-12-13T09:08:17Z",
       "archived": false,
       "homepage": "https://modelcontextprotocol.io",
-      "lastFetchedAt": "2026-12-13T15:08:44.257Z"
+      "lastFetchedAt": "2026-12-14T16:31:13.434Z"
     },
     {
       "name": "inspector",
@@ -71,8 +71,8 @@
       "description": "Deterministic testing tools for MCP servers",
       "url": "https://github.com/modelcontextprotocol/inspector",
       "stars": 11480,
-      "forks": 1611,
-      "openIssues": 24,
+      "forks": 1610,
+      "openIssues": 21,
       "watchers": 11480,
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -98,21 +98,21 @@
         "tui",
         "web"
       ],
-      "updatedAt": "2026-12-13T13:25:15Z",
-      "pushedAt": "2026-12-13T12:50:30Z",
+      "updatedAt": "2026-12-14T13:02:22Z",
+      "pushedAt": "2026-12-14T06:26:08Z",
       "archived": false,
       "homepage": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
-      "lastFetchedAt": "2026-12-13T15:08:45.082Z"
+      "lastFetchedAt": "2026-12-14T16:31:16.307Z"
     },
     {
       "name": "registry",
       "fullName": "modelcontextprotocol/registry",
       "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
       "url": "https://github.com/modelcontextprotocol/registry",
-      "stars": 7561,
-      "forks": 1080,
-      "openIssues": 154,
-      "watchers": 7561,
+      "stars": 7569,
+      "forks": 1082,
+      "openIssues": 155,
+      "watchers": 7569,
       "language": "Go",
       "license": "NOASSERTION",
       "manualTags": [
@@ -129,21 +129,21 @@
         "mcp",
         "mcp-servers"
       ],
-      "updatedAt": "2026-12-13T14:36:31Z",
-      "pushedAt": "2026-12-13T14:26:31Z",
+      "updatedAt": "2026-12-14T14:57:26Z",
+      "pushedAt": "2026-12-14T11:06:19Z",
       "archived": false,
       "homepage": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
-      "lastFetchedAt": "2026-12-13T15:08:45.882Z"
+      "lastFetchedAt": "2026-12-14T16:31:19.064Z"
     },
     {
       "name": "python-sdk",
       "fullName": "modelcontextprotocol/python-sdk",
       "description": "The official Python SDK for Model Context Protocol servers and clients",
       "url": "https://github.com/modelcontextprotocol/python-sdk",
-      "stars": 25142,
-      "forks": 4242,
-      "openIssues": 207,
-      "watchers": 25142,
+      "stars": 25151,
+      "forks": 4244,
+      "openIssues": 213,
+      "watchers": 25151,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -165,21 +165,21 @@
         "mcp-server",
         "mcp-client"
       ],
-      "updatedAt": "2026-12-13T15:03:21Z",
-      "pushedAt": "2026-12-12T11:10:49Z",
+      "updatedAt": "2026-12-14T12:36:35Z",
+      "pushedAt": "2026-12-14T16:06:40Z",
       "archived": false,
       "homepage": "https://py.sdk.modelcontextprotocol.io/",
-      "lastFetchedAt": "2026-12-13T15:08:46.649Z"
+      "lastFetchedAt": "2026-12-14T16:31:21.915Z"
     },
     {
       "name": "typescript-sdk",
       "fullName": "modelcontextprotocol/typescript-sdk",
       "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
       "url": "https://github.com/modelcontextprotocol/typescript-sdk",
-      "stars": 13908,
-      "forks": 2508,
-      "openIssues": 769,
-      "watchers": 13908,
+      "stars": 13915,
+      "forks": 2511,
+      "openIssues": 773,
+      "watchers": 13915,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
@@ -201,21 +201,21 @@
         "mcp-server",
         "mcp-client"
       ],
-      "updatedAt": "2026-12-13T13:49:15Z",
-      "pushedAt": "2026-12-08T15:44:58Z",
+      "updatedAt": "2026-12-14T12:36:37Z",
+      "pushedAt": "2026-12-14T15:44:07Z",
       "archived": false,
       "homepage": "https://ts.sdk.modelcontextprotocol.io/v2",
-      "lastFetchedAt": "2026-12-13T15:08:47.446Z"
+      "lastFetchedAt": "2026-12-14T16:31:24.467Z"
     },
     {
       "name": "java-sdk",
       "fullName": "modelcontextprotocol/java-sdk",
       "description": "The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI",
       "url": "https://github.com/modelcontextprotocol/java-sdk",
-      "stars": 3778,
-      "forks": 1089,
-      "openIssues": 294,
-      "watchers": 3778,
+      "stars": 3779,
+      "forks": 1090,
+      "openIssues": 296,
+      "watchers": 3779,
       "language": "Java",
       "license": "MIT",
       "manualTags": [
@@ -237,11 +237,11 @@
         "mcp-server",
         "mcp-client"
       ],
-      "updatedAt": "2026-12-13T14:36:18Z",
-      "pushedAt": "2026-12-11T17:03:39Z",
+      "updatedAt": "2026-12-14T09:40:59Z",
+      "pushedAt": "2026-12-14T05:53:52Z",
       "archived": false,
       "homepage": "https://java.sdk.modelcontextprotocol.io/latest/",
-      "lastFetchedAt": "2026-12-13T15:08:48.232Z"
+      "lastFetchedAt": "2026-12-14T16:31:26.966Z"
     },
     {
       "name": "csharp-sdk",
@@ -278,20 +278,20 @@
         "modelcontextprotocol"
       ],
       "updatedAt": "2026-12-13T00:07:21Z",
-      "pushedAt": "2026-12-10T02:11:39Z",
+      "pushedAt": "2026-12-14T07:06:29Z",
       "archived": false,
       "homepage": "https://csharp.sdk.modelcontextprotocol.io/",
-      "lastFetchedAt": "2026-12-13T15:08:49.007Z"
+      "lastFetchedAt": "2026-12-14T16:31:29.445Z"
     },
     {
       "name": "rust-sdk",
       "fullName": "modelcontextprotocol/rust-sdk",
       "description": "The official Rust SDK for the Model Context Protocol",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4224,
-      "forks": 772,
-      "openIssues": 99,
-      "watchers": 4224,
+      "stars": 4227,
+      "forks": 775,
+      "openIssues": 87,
+      "watchers": 4227,
       "language": "Rust",
       "license": "NOASSERTION",
       "manualTags": [
@@ -313,11 +313,11 @@
         "mcp-server",
         "mcp-client"
       ],
-      "updatedAt": "2026-12-13T14:30:24Z",
-      "pushedAt": "2026-12-11T16:42:34Z",
+      "updatedAt": "2026-12-14T14:37:41Z",
+      "pushedAt": "2026-12-14T16:13:40Z",
       "archived": false,
       "homepage": "https://docs.rs/rmcp",
-      "lastFetchedAt": "2026-12-13T15:08:50.012Z"
+      "lastFetchedAt": "2026-12-14T16:31:31.938Z"
     },
     {
       "name": "php-sdk",
@@ -353,17 +353,17 @@
       "pushedAt": "2026-12-09T08:59:53Z",
       "archived": false,
       "homepage": "https://php.sdk.modelcontextprotocol.io",
-      "lastFetchedAt": "2026-12-13T15:08:50.857Z"
+      "lastFetchedAt": "2026-12-14T16:31:34.283Z"
     },
     {
       "name": "fastmcp",
       "fullName": "PrefectHQ/fastmcp",
       "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
       "url": "https://github.com/PrefectHQ/fastmcp",
-      "stars": 28972,
-      "forks": 2731,
-      "openIssues": 189,
-      "watchers": 28972,
+      "stars": 28984,
+      "forks": 2734,
+      "openIssues": 180,
+      "watchers": 28984,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -395,11 +395,11 @@
         "mcp-servers",
         "mcp-tools"
       ],
-      "updatedAt": "2026-12-13T12:49:54Z",
-      "pushedAt": "2026-12-13T14:42:40Z",
+      "updatedAt": "2026-12-14T16:00:55Z",
+      "pushedAt": "2026-12-14T16:21:08Z",
       "archived": false,
       "homepage": "https://gofastmcp.com",
-      "lastFetchedAt": "2026-12-13T15:08:51.625Z"
+      "lastFetchedAt": "2026-12-14T16:31:36.566Z"
     },
     {
       "name": "fastmcp",
@@ -407,8 +407,8 @@
       "description": "A TypeScript framework for building MCP servers.",
       "url": "https://github.com/punkpeye/fastmcp",
       "stars": 3293,
-      "forks": 363,
-      "openIssues": 0,
+      "forks": 364,
+      "openIssues": 8,
       "watchers": 3293,
       "language": "TypeScript",
       "license": "MIT",
@@ -427,20 +427,20 @@
         "sse"
       ],
       "updatedAt": "2026-12-11T17:29:46Z",
-      "pushedAt": "2026-12-13T12:24:03Z",
+      "pushedAt": "2026-12-14T13:15:12Z",
       "archived": false,
       "homepage": "https://glama.ai/mcp/servers",
-      "lastFetchedAt": "2026-12-13T15:08:52.437Z"
+      "lastFetchedAt": "2026-12-14T16:31:39.041Z"
     },
     {
       "name": "mcp-use",
       "fullName": "mcp-use/mcp-use",
       "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
       "url": "https://github.com/mcp-use/mcp-use",
-      "stars": 11072,
-      "forks": 1589,
-      "openIssues": 149,
-      "watchers": 11072,
+      "stars": 11074,
+      "forks": 1588,
+      "openIssues": 148,
+      "watchers": 11074,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -495,21 +495,21 @@
         "claude-connectors",
         "agent-plugins"
       ],
-      "updatedAt": "2026-12-13T14:42:41Z",
+      "updatedAt": "2026-12-14T10:31:36Z",
       "pushedAt": "2026-12-11T21:47:34Z",
       "archived": false,
       "homepage": "https://manufact.com",
-      "lastFetchedAt": "2026-12-13T15:08:53.225Z"
+      "lastFetchedAt": "2026-12-14T16:31:43.196Z"
     },
     {
       "name": "github-mcp-server",
       "fullName": "github/github-mcp-server",
       "description": "GitHub's official MCP Server",
       "url": "https://github.com/github/github-mcp-server",
-      "stars": 35251,
-      "forks": 5543,
-      "openIssues": 533,
-      "watchers": 35251,
+      "stars": 35269,
+      "forks": 5549,
+      "openIssues": 531,
+      "watchers": 35269,
       "language": "Go",
       "license": "MIT",
       "manualTags": [
@@ -530,21 +530,21 @@
         "mcp",
         "mcp-server"
       ],
-      "updatedAt": "2026-12-13T14:37:12Z",
-      "pushedAt": "2026-12-11T13:29:39Z",
+      "updatedAt": "2026-12-14T14:04:32Z",
+      "pushedAt": "2026-12-14T15:55:58Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:08:53.978Z"
+      "lastFetchedAt": "2026-12-14T16:31:44.983Z"
     },
     {
       "name": "playwright-mcp",
       "fullName": "microsoft/playwright-mcp",
       "description": "Playwright MCP server",
       "url": "https://github.com/microsoft/playwright-mcp",
-      "stars": 40980,
-      "forks": 3596,
-      "openIssues": 0,
-      "watchers": 40980,
+      "stars": 41019,
+      "forks": 3605,
+      "openIssues": 2,
+      "watchers": 41019,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -563,23 +563,23 @@
         "mcp",
         "playwright"
       ],
-      "updatedAt": "2026-12-13T14:25:05Z",
-      "pushedAt": "2026-12-11T23:07:44Z",
+      "updatedAt": "2026-12-14T15:12:08Z",
+      "pushedAt": "2026-12-14T10:34:50Z",
       "archived": false,
       "homepage": "https://www.npmjs.com/package/@playwright/mcp",
-      "lastFetchedAt": "2026-12-13T15:08:54.875Z"
+      "lastFetchedAt": "2026-12-14T16:31:46.772Z"
     },
     {
       "name": "chrome-devtools-mcp",
       "fullName": "ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 63546,
-      "forks": 5043,
+      "stars": 63621,
+      "forks": 5053,
       "openIssues": 0,
-      "watchers": 63546,
+      "watchers": 63621,
       "language": "TypeScript",
-      "license": "Apache-2.0",
+      "license": "BSD-3-Clause",
       "manualTags": [
         "official-vendor",
         "browser",
@@ -608,21 +608,21 @@
         "debugging",
         "mcp"
       ],
-      "updatedAt": "2026-12-13T15:04:04Z",
-      "pushedAt": "2026-12-11T17:44:21Z",
+      "updatedAt": "2026-12-14T16:31:02Z",
+      "pushedAt": "2026-12-14T10:00:19Z",
       "archived": false,
       "homepage": "https://developer.chrome.com/docs/devtools/agents",
-      "lastFetchedAt": "2026-12-13T15:08:55.644Z"
+      "lastFetchedAt": "2026-12-14T16:31:48.632Z"
     },
     {
       "name": "mcp",
       "fullName": "microsoft/mcp",
       "description": "Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration",
       "url": "https://github.com/microsoft/mcp",
-      "stars": 3936,
+      "stars": 3939,
       "forks": 708,
-      "openIssues": 391,
-      "watchers": 3936,
+      "openIssues": 390,
+      "watchers": 3939,
       "language": "C#",
       "license": "MIT",
       "manualTags": [
@@ -634,21 +634,21 @@
         "official-vendor",
         "catalog"
       ],
-      "updatedAt": "2026-12-12T17:21:52Z",
-      "pushedAt": "2026-12-12T00:44:24Z",
+      "updatedAt": "2026-12-14T14:48:38Z",
+      "pushedAt": "2026-12-14T14:37:17Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:08:56.436Z"
+      "lastFetchedAt": "2026-12-14T16:31:50.661Z"
     },
     {
       "name": "mcp",
       "fullName": "awslabs/mcp",
       "description": "Open source MCP Servers for AWS",
       "url": "https://github.com/awslabs/mcp",
-      "stars": 10021,
-      "forks": 1946,
-      "openIssues": 348,
-      "watchers": 10021,
+      "stars": 10027,
+      "forks": 1951,
+      "openIssues": 355,
+      "watchers": 10027,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -680,21 +680,21 @@
         "mcp-tools",
         "modelcontextprotocol"
       ],
-      "updatedAt": "2026-12-13T00:47:26Z",
+      "updatedAt": "2026-12-14T12:17:42Z",
       "pushedAt": "2026-12-12T20:00:25Z",
       "archived": false,
       "homepage": "https://awslabs.github.io/mcp/",
-      "lastFetchedAt": "2026-12-13T15:08:57.268Z"
+      "lastFetchedAt": "2026-12-14T16:31:52.552Z"
     },
     {
       "name": "mcp-server-cloudflare",
       "fullName": "cloudflare/mcp-server-cloudflare",
       "description": "Product specific Cloudflare MCP servers",
       "url": "https://github.com/cloudflare/mcp-server-cloudflare",
-      "stars": 4534,
-      "forks": 595,
-      "openIssues": 64,
-      "watchers": 4534,
+      "stars": 4533,
+      "forks": 596,
+      "openIssues": 63,
+      "watchers": 4533,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -706,11 +706,11 @@
         "official-vendor",
         "cloud"
       ],
-      "updatedAt": "2026-12-13T09:55:27Z",
+      "updatedAt": "2026-12-14T13:22:35Z",
       "pushedAt": "2026-10-22T15:21:16Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:08:58.010Z"
+      "lastFetchedAt": "2026-12-14T16:31:54.296Z"
     },
     {
       "name": "terraform-mcp-server",
@@ -734,21 +734,21 @@
         "cloud",
         "infrastructure"
       ],
-      "updatedAt": "2026-12-09T18:47:44Z",
-      "pushedAt": "2026-12-11T20:57:28Z",
+      "updatedAt": "2026-12-14T11:22:39Z",
+      "pushedAt": "2026-12-14T15:00:40Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:08:58.839Z"
+      "lastFetchedAt": "2026-12-14T16:31:55.989Z"
     },
     {
       "name": "mcp-grafana",
       "fullName": "grafana/mcp-grafana",
       "description": "MCP server for Grafana",
       "url": "https://github.com/grafana/mcp-grafana",
-      "stars": 3770,
-      "forks": 526,
+      "stars": 3775,
+      "forks": 528,
       "openIssues": 143,
-      "watchers": 3770,
+      "watchers": 3775,
       "language": "Go",
       "license": "Apache-2.0",
       "manualTags": [
@@ -760,21 +760,21 @@
         "official-vendor",
         "observability"
       ],
-      "updatedAt": "2026-12-13T07:49:31Z",
-      "pushedAt": "2026-12-11T23:03:14Z",
+      "updatedAt": "2026-12-14T16:13:34Z",
+      "pushedAt": "2026-12-14T16:21:23Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:08:59.614Z"
+      "lastFetchedAt": "2026-12-14T16:31:57.643Z"
     },
     {
       "name": "toolkit",
       "fullName": "getsentry/toolkit",
       "description": "Agentic tooling for Sentry",
       "url": "https://github.com/getsentry/toolkit",
-      "stars": 991,
-      "forks": 196,
-      "openIssues": 504,
-      "watchers": 991,
+      "stars": 992,
+      "forks": 197,
+      "openIssues": 508,
+      "watchers": 992,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
@@ -795,21 +795,21 @@
         "agentic-workflow",
         "cli"
       ],
-      "updatedAt": "2026-12-11T19:14:39Z",
-      "pushedAt": "2026-12-12T15:59:52Z",
+      "updatedAt": "2026-12-14T01:01:02Z",
+      "pushedAt": "2026-12-14T16:11:47Z",
       "archived": false,
       "homepage": "https://mcp.sentry.dev",
-      "lastFetchedAt": "2026-12-13T15:09:00.447Z"
+      "lastFetchedAt": "2026-12-14T16:31:59.694Z"
     },
     {
       "name": "MobileBuildMCP",
       "fullName": "getsentry/MobileBuildMCP",
       "description": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
       "url": "https://github.com/getsentry/MobileBuildMCP",
-      "stars": 6647,
-      "forks": 333,
-      "openIssues": 20,
-      "watchers": 6647,
+      "stars": 6648,
+      "forks": 334,
+      "openIssues": 19,
+      "watchers": 6648,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -838,21 +838,21 @@
         "xcodebuild",
         "tag-non-production"
       ],
-      "updatedAt": "2026-12-12T22:39:04Z",
+      "updatedAt": "2026-12-13T23:09:07Z",
       "pushedAt": "2026-12-12T03:39:18Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:09:01.254Z"
+      "lastFetchedAt": "2026-12-14T16:32:01.432Z"
     },
     {
       "name": "mcp",
       "fullName": "supabase/mcp",
       "description": "Connect Supabase to your AI assistants",
       "url": "https://github.com/supabase/mcp",
-      "stars": 3055,
-      "forks": 466,
-      "openIssues": 140,
-      "watchers": 3055,
+      "stars": 3056,
+      "forks": 468,
+      "openIssues": 142,
+      "watchers": 3056,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -864,21 +864,21 @@
         "official-vendor",
         "database"
       ],
-      "updatedAt": "2026-12-12T12:38:29Z",
-      "pushedAt": "2026-12-11T22:11:24Z",
+      "updatedAt": "2026-12-13T15:53:13Z",
+      "pushedAt": "2026-12-14T06:53:22Z",
       "archived": false,
       "homepage": "https://supabase.com/mcp",
-      "lastFetchedAt": "2026-12-13T15:09:02.044Z"
+      "lastFetchedAt": "2026-12-14T16:32:03.386Z"
     },
     {
       "name": "mcp-toolbox",
       "fullName": "googleapis/mcp-toolbox",
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "url": "https://github.com/googleapis/mcp-toolbox",
-      "stars": 17217,
-      "forks": 1854,
-      "openIssues": 481,
-      "watchers": 17217,
+      "stars": 17241,
+      "forks": 1858,
+      "openIssues": 496,
+      "watchers": 17241,
       "language": "Go",
       "license": "Apache-2.0",
       "manualTags": [
@@ -932,11 +932,11 @@
         "tidb",
         "cockroachdb"
       ],
-      "updatedAt": "2026-12-13T15:08:29Z",
-      "pushedAt": "2026-12-12T03:01:20Z",
+      "updatedAt": "2026-12-14T15:11:03Z",
+      "pushedAt": "2026-12-14T14:27:25Z",
       "archived": false,
       "homepage": "https://mcp-toolbox.dev/documentation/introduction/",
-      "lastFetchedAt": "2026-12-13T15:09:02.828Z"
+      "lastFetchedAt": "2026-12-14T16:32:05.555Z"
     },
     {
       "name": "mongodb-mcp-server",
@@ -944,8 +944,8 @@
       "description": "A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters.",
       "url": "https://github.com/mongodb-js/mongodb-mcp-server",
       "stars": 1171,
-      "forks": 302,
-      "openIssues": 32,
+      "forks": 304,
+      "openIssues": 31,
       "watchers": 1171,
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -970,20 +970,20 @@
         "mongodb-database"
       ],
       "updatedAt": "2026-12-09T22:49:01Z",
-      "pushedAt": "2026-12-12T00:02:06Z",
+      "pushedAt": "2026-12-14T16:12:14Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:09:03.630Z"
+      "lastFetchedAt": "2026-12-14T16:32:07.955Z"
     },
     {
       "name": "context7",
       "fullName": "upstash/context7",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "url": "https://github.com/upstash/context7",
-      "stars": 66343,
-      "forks": 3353,
-      "openIssues": 111,
-      "watchers": 66343,
+      "stars": 66398,
+      "forks": 3371,
+      "openIssues": 127,
+      "watchers": 66398,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1006,21 +1006,21 @@
         "mcp-server",
         "vibe-coding"
       ],
-      "updatedAt": "2026-12-13T14:32:56Z",
-      "pushedAt": "2026-12-12T21:45:52Z",
+      "updatedAt": "2026-12-14T16:25:57Z",
+      "pushedAt": "2026-12-14T16:11:48Z",
       "archived": false,
       "homepage": "https://context7.com",
-      "lastFetchedAt": "2026-12-13T15:09:04.393Z"
+      "lastFetchedAt": "2026-12-14T16:32:10.611Z"
     },
     {
       "name": "firecrawl-mcp-server",
       "fullName": "firecrawl/firecrawl-mcp-server",
       "description": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.",
       "url": "https://github.com/firecrawl/firecrawl-mcp-server",
-      "stars": 8060,
+      "stars": 8063,
       "forks": 972,
-      "openIssues": 215,
-      "watchers": 8060,
+      "openIssues": 210,
+      "watchers": 8063,
       "language": "JavaScript",
       "license": "MIT",
       "manualTags": [
@@ -1062,21 +1062,21 @@
         "mcp",
         "gemini-cli-extension"
       ],
-      "updatedAt": "2026-12-13T13:30:09Z",
-      "pushedAt": "2026-12-13T10:27:23Z",
+      "updatedAt": "2026-12-13T21:51:46Z",
+      "pushedAt": "2026-12-14T16:22:08Z",
       "archived": false,
       "homepage": "https://firecrawl.dev",
-      "lastFetchedAt": "2026-12-13T15:09:05.180Z"
+      "lastFetchedAt": "2026-12-14T16:32:12.984Z"
     },
     {
       "name": "apify-mcp-server",
       "fullName": "apify/apify-mcp-server",
       "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
       "url": "https://github.com/apify/apify-mcp-server",
-      "stars": 20599,
-      "forks": 543,
-      "openIssues": 282,
-      "watchers": 20599,
+      "stars": 20771,
+      "forks": 546,
+      "openIssues": 283,
+      "watchers": 20771,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1097,21 +1097,21 @@
         "mcp",
         "mcp-server"
       ],
-      "updatedAt": "2026-12-13T15:07:05Z",
-      "pushedAt": "2026-12-13T07:55:20Z",
+      "updatedAt": "2026-12-14T16:28:32Z",
+      "pushedAt": "2026-12-14T13:29:11Z",
       "archived": false,
       "homepage": "https://mcp.apify.com",
-      "lastFetchedAt": "2026-12-13T15:09:06.019Z"
+      "lastFetchedAt": "2026-12-14T16:32:15.465Z"
     },
     {
       "name": "exa-mcp-server",
       "fullName": "exa-labs/exa-mcp-server",
       "description": "Exa MCP for web search and web crawling!",
       "url": "https://github.com/exa-labs/exa-mcp-server",
-      "stars": 5330,
-      "forks": 422,
-      "openIssues": 10,
-      "watchers": 5330,
+      "stars": 5333,
+      "forks": 421,
+      "openIssues": 11,
+      "watchers": 5333,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1140,21 +1140,21 @@
         "web-search",
         "websearch"
       ],
-      "updatedAt": "2026-12-13T05:52:48Z",
+      "updatedAt": "2026-12-14T07:35:54Z",
       "pushedAt": "2026-12-13T04:53:52Z",
       "archived": false,
       "homepage": "https://exa.ai/docs/reference/exa-mcp",
-      "lastFetchedAt": "2026-12-13T15:09:06.812Z"
+      "lastFetchedAt": "2026-12-14T16:32:17.940Z"
     },
     {
       "name": "notion-mcp-server",
       "fullName": "makenotion/notion-mcp-server",
       "description": "Official Notion MCP Server",
       "url": "https://github.com/makenotion/notion-mcp-server",
-      "stars": 4747,
+      "stars": 4748,
       "forks": 659,
-      "openIssues": 220,
-      "watchers": 4747,
+      "openIssues": 219,
+      "watchers": 4748,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1166,21 +1166,21 @@
         "official-vendor",
         "productivity"
       ],
-      "updatedAt": "2026-12-13T01:00:04Z",
+      "updatedAt": "2026-12-14T13:05:05Z",
       "pushedAt": "2026-12-10T15:27:05Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:09:07.603Z"
+      "lastFetchedAt": "2026-12-14T16:32:19.871Z"
     },
     {
       "name": "Figma-Context-MCP",
       "fullName": "GLips/Figma-Context-MCP",
       "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
       "url": "https://github.com/GLips/Figma-Context-MCP",
-      "stars": 16437,
-      "forks": 1312,
-      "openIssues": 36,
-      "watchers": 16437,
+      "stars": 16440,
+      "forks": 1311,
+      "openIssues": 35,
+      "watchers": 16440,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1202,21 +1202,21 @@
         "mcp",
         "typescript"
       ],
-      "updatedAt": "2026-12-13T14:57:00Z",
+      "updatedAt": "2026-12-14T13:25:00Z",
       "pushedAt": "2026-12-08T06:30:42Z",
       "archived": false,
       "homepage": "https://www.framelink.ai/",
-      "lastFetchedAt": "2026-12-13T15:09:08.367Z"
+      "lastFetchedAt": "2026-12-14T16:32:21.959Z"
     },
     {
       "name": "google_workspace_mcp",
       "fullName": "taylorwilsdon/google_workspace_mcp",
       "description": "Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool",
       "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
-      "stars": 3656,
+      "stars": 3660,
       "forks": 1166,
-      "openIssues": 104,
-      "watchers": 3656,
+      "openIssues": 87,
+      "watchers": 3660,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1269,21 +1269,21 @@
         "claude-desktop",
         "gemini-cli-extension"
       ],
-      "updatedAt": "2026-12-12T18:59:34Z",
-      "pushedAt": "2026-12-12T20:45:26Z",
+      "updatedAt": "2026-12-14T10:01:53Z",
+      "pushedAt": "2026-12-13T22:13:57Z",
       "archived": false,
       "homepage": "https://workspacemcp.com",
-      "lastFetchedAt": "2026-12-13T15:09:09.198Z"
+      "lastFetchedAt": "2026-12-14T16:32:23.921Z"
     },
     {
       "name": "n8n-mcp",
       "fullName": "czlonkowski/n8n-mcp",
       "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
       "url": "https://github.com/czlonkowski/n8n-mcp",
-      "stars": 23378,
-      "forks": 3681,
-      "openIssues": 62,
-      "watchers": 23378,
+      "stars": 23390,
+      "forks": 3683,
+      "openIssues": 64,
+      "watchers": 23390,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1303,21 +1303,21 @@
         "mcp-server",
         "workflows"
       ],
-      "updatedAt": "2026-12-13T14:41:53Z",
-      "pushedAt": "2026-12-11T19:57:58Z",
+      "updatedAt": "2026-12-14T16:28:04Z",
+      "pushedAt": "2026-12-14T09:47:59Z",
       "archived": false,
       "homepage": "https://www.n8n-mcp.com/",
-      "lastFetchedAt": "2026-12-13T15:09:10.080Z"
+      "lastFetchedAt": "2026-12-14T16:32:25.850Z"
     },
     {
       "name": "serena",
       "fullName": "oraios/serena",
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "url": "https://github.com/oraios/serena",
-      "stars": 32175,
-      "forks": 2224,
-      "openIssues": 187,
-      "watchers": 32175,
+      "stars": 32230,
+      "forks": 2230,
+      "openIssues": 185,
+      "watchers": 32230,
       "language": "Python",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1354,21 +1354,21 @@
         "ide",
         "jetbrains"
       ],
-      "updatedAt": "2026-12-13T13:14:29Z",
-      "pushedAt": "2026-12-11T16:22:47Z",
+      "updatedAt": "2026-12-14T16:00:56Z",
+      "pushedAt": "2026-12-14T14:28:28Z",
       "archived": false,
       "homepage": "https://oraios.github.io/serena",
-      "lastFetchedAt": "2026-12-13T15:09:10.854Z"
+      "lastFetchedAt": "2026-12-14T16:32:27.720Z"
     },
     {
       "name": "codebase-memory-mcp",
       "fullName": "DeusData/codebase-memory-mcp",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "url": "https://github.com/DeusData/codebase-memory-mcp",
-      "stars": 49970,
-      "forks": 4160,
-      "openIssues": 606,
-      "watchers": 49970,
+      "stars": 50013,
+      "forks": 4162,
+      "openIssues": 590,
+      "watchers": 50013,
       "language": "C",
       "license": "MIT",
       "manualTags": [
@@ -1420,21 +1420,21 @@
         "ast",
         "cypher"
       ],
-      "updatedAt": "2026-12-13T15:04:08Z",
-      "pushedAt": "2026-12-12T21:38:54Z",
+      "updatedAt": "2026-12-14T16:26:08Z",
+      "pushedAt": "2026-12-14T03:06:21Z",
       "archived": false,
       "homepage": "https://deusdata.github.io/codebase-memory-mcp/",
-      "lastFetchedAt": "2026-12-13T15:09:11.681Z"
+      "lastFetchedAt": "2026-12-14T16:32:29.686Z"
     },
     {
       "name": "dbhub",
       "fullName": "bytebase/dbhub",
       "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse.",
       "url": "https://github.com/bytebase/dbhub",
-      "stars": 4130,
-      "forks": 384,
+      "stars": 4136,
+      "forks": 386,
       "openIssues": 15,
-      "watchers": 4130,
+      "watchers": 4136,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1484,21 +1484,21 @@
         "clickhouse",
         "claude-code"
       ],
-      "updatedAt": "2026-12-13T12:31:22Z",
+      "updatedAt": "2026-12-14T14:40:20Z",
       "pushedAt": "2026-12-10T16:24:31Z",
       "archived": false,
       "homepage": "https://dbhub.ai",
-      "lastFetchedAt": "2026-12-13T15:09:12.476Z"
+      "lastFetchedAt": "2026-12-14T16:32:31.626Z"
     },
     {
       "name": "magic-mcp",
       "fullName": "21st-dev/magic-mcp",
       "description": "It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,000+ React/Tailwind components, generate new UI with AI, and publish your own — right from your editor. Magic MCP is now the 21st MCP; this package keeps old configs working. Setup: 21st.dev/mcp",
       "url": "https://github.com/21st-dev/magic-mcp",
-      "stars": 6992,
-      "forks": 603,
-      "openIssues": 11,
-      "watchers": 6992,
+      "stars": 7029,
+      "forks": 605,
+      "openIssues": 10,
+      "watchers": 7029,
       "language": "TypeScript",
       "license": "ISC",
       "manualTags": [
@@ -1527,21 +1527,21 @@
         "tailwindcss",
         "ui-components"
       ],
-      "updatedAt": "2026-12-13T13:56:02Z",
+      "updatedAt": "2026-12-14T16:08:07Z",
       "pushedAt": "2026-12-09T21:09:03Z",
       "archived": false,
       "homepage": "https://21st.dev/mcp",
-      "lastFetchedAt": "2026-12-13T15:09:13.285Z"
+      "lastFetchedAt": "2026-12-14T16:32:33.606Z"
     },
     {
       "name": "unity-mcp",
       "fullName": "CoplayDev/unity-mcp",
       "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
       "url": "https://github.com/CoplayDev/unity-mcp",
-      "stars": 16649,
-      "forks": 1690,
-      "openIssues": 136,
-      "watchers": 16649,
+      "stars": 16678,
+      "forks": 1691,
+      "openIssues": 135,
+      "watchers": 16678,
       "language": "C#",
       "license": "MIT",
       "manualTags": [
@@ -1584,21 +1584,21 @@
         "unity3d",
         "videogames"
       ],
-      "updatedAt": "2026-12-13T15:05:42Z",
+      "updatedAt": "2026-12-14T15:49:14Z",
       "pushedAt": "2026-12-13T04:44:44Z",
       "archived": false,
       "homepage": "https://coplaydev.github.io/unity-mcp/",
-      "lastFetchedAt": "2026-12-13T15:09:14.063Z"
+      "lastFetchedAt": "2026-12-14T16:32:35.211Z"
     },
     {
       "name": "Unity-MCP",
       "fullName": "IvanMurzak/Unity-MCP",
       "description": "AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.",
       "url": "https://github.com/IvanMurzak/Unity-MCP",
-      "stars": 4842,
-      "forks": 434,
+      "stars": 4844,
+      "forks": 435,
       "openIssues": 69,
-      "watchers": 4842,
+      "watchers": 4844,
       "language": "C#",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1647,21 +1647,21 @@
         "anthropic",
         "cli"
       ],
-      "updatedAt": "2026-12-13T15:05:44Z",
-      "pushedAt": "2026-12-13T14:52:46Z",
+      "updatedAt": "2026-12-14T13:24:56Z",
+      "pushedAt": "2026-12-14T10:33:42Z",
       "archived": false,
       "homepage": "https://ai-game.dev",
-      "lastFetchedAt": "2026-12-13T15:09:14.925Z"
+      "lastFetchedAt": "2026-12-14T16:32:36.887Z"
     },
     {
       "name": "mcp-for-blender",
       "fullName": "ahujasid/mcp-for-blender",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "url": "https://github.com/ahujasid/mcp-for-blender",
-      "stars": 38733,
-      "forks": 3597,
-      "openIssues": 70,
-      "watchers": 38733,
+      "stars": 38990,
+      "forks": 3633,
+      "openIssues": 69,
+      "watchers": 38990,
       "language": "Python",
       "license": "GPL-3.0",
       "manualTags": [
@@ -1696,21 +1696,21 @@
         "python",
         "blender-mcp"
       ],
-      "updatedAt": "2026-12-13T15:05:28Z",
-      "pushedAt": "2026-12-08T05:45:54Z",
+      "updatedAt": "2026-12-14T16:28:39Z",
+      "pushedAt": "2026-12-14T16:30:09Z",
       "archived": false,
       "homepage": "https://www.mcp-for-blender.com/",
-      "lastFetchedAt": "2026-12-13T15:09:15.678Z"
+      "lastFetchedAt": "2026-12-14T16:32:38.647Z"
     },
     {
       "name": "ida-pro-mcp",
       "fullName": "mrexodia/ida-pro-mcp",
       "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
       "url": "https://github.com/mrexodia/ida-pro-mcp",
-      "stars": 13746,
+      "stars": 13756,
       "forks": 1700,
       "openIssues": 59,
-      "watchers": 13746,
+      "watchers": 13756,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1740,21 +1740,21 @@
         "aiagent",
         "binary-analysis"
       ],
-      "updatedAt": "2026-12-13T10:40:54Z",
+      "updatedAt": "2026-12-14T14:46:59Z",
       "pushedAt": "2026-12-02T01:21:22Z",
       "archived": false,
       "homepage": "https://plugins.hex-rays.com/mrexodia/ida-pro-mcp",
-      "lastFetchedAt": "2026-12-13T15:09:16.534Z"
+      "lastFetchedAt": "2026-12-14T16:32:40.274Z"
     },
     {
       "name": "ghidra-mcp",
       "fullName": "bethington/ghidra-mcp",
       "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
       "url": "https://github.com/bethington/ghidra-mcp",
-      "stars": 6497,
-      "forks": 423,
-      "openIssues": 14,
-      "watchers": 6497,
+      "stars": 6498,
+      "forks": 424,
+      "openIssues": 13,
+      "watchers": 6498,
       "language": "Java",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1788,21 +1788,21 @@
         "ghidra-extension",
         "mcp-server"
       ],
-      "updatedAt": "2026-12-13T13:57:09Z",
+      "updatedAt": "2026-12-14T15:45:11Z",
       "pushedAt": "2026-12-13T05:09:54Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:09:17.317Z"
+      "lastFetchedAt": "2026-12-14T16:32:42.116Z"
     },
     {
       "name": "mcp-context-forge",
       "fullName": "IBM/mcp-context-forge",
       "description": "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and supports plugins.",
       "url": "https://github.com/IBM/mcp-context-forge",
-      "stars": 4993,
-      "forks": 1042,
-      "openIssues": 1109,
-      "watchers": 4993,
+      "stars": 4999,
+      "forks": 1045,
+      "openIssues": 1108,
+      "watchers": 4999,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1856,11 +1856,11 @@
         "python",
         "tools"
       ],
-      "updatedAt": "2026-12-13T11:35:09Z",
-      "pushedAt": "2026-12-11T18:59:37Z",
+      "updatedAt": "2026-12-14T12:59:20Z",
+      "pushedAt": "2026-12-14T16:28:16Z",
       "archived": false,
       "homepage": "https://ibm.github.io/mcp-context-forge/",
-      "lastFetchedAt": "2026-12-13T15:09:18.149Z"
+      "lastFetchedAt": "2026-12-14T16:32:43.893Z"
     },
     {
       "name": "mcp-gateway",
@@ -1886,17 +1886,17 @@
       "pushedAt": "2026-11-19T17:01:41Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:09:18.955Z"
+      "lastFetchedAt": "2026-12-14T16:32:45.422Z"
     },
     {
       "name": "toolhive",
       "fullName": "stacklok/toolhive",
       "description": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
       "url": "https://github.com/stacklok/toolhive",
-      "stars": 2385,
-      "forks": 361,
-      "openIssues": 412,
-      "watchers": 2385,
+      "stars": 2387,
+      "forks": 362,
+      "openIssues": 413,
+      "watchers": 2387,
       "language": "Go",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1932,21 +1932,21 @@
         "kubernetes",
         "model-context-protocol"
       ],
-      "updatedAt": "2026-12-13T09:26:02Z",
-      "pushedAt": "2026-12-13T03:10:48Z",
+      "updatedAt": "2026-12-14T16:24:12Z",
+      "pushedAt": "2026-12-14T16:21:23Z",
       "archived": false,
       "homepage": "https://stacklok.com/download/",
-      "lastFetchedAt": "2026-12-13T15:09:19.717Z"
+      "lastFetchedAt": "2026-12-14T16:32:47.168Z"
     },
     {
       "name": "activepieces",
       "fullName": "activepieces/activepieces",
       "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
       "url": "https://github.com/activepieces/activepieces",
-      "stars": 26061,
-      "forks": 4666,
-      "openIssues": 910,
-      "watchers": 26061,
+      "stars": 26092,
+      "forks": 4674,
+      "openIssues": 932,
+      "watchers": 26092,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1986,11 +1986,11 @@
         "ai-agents-framework",
         "mcp-server"
       ],
-      "updatedAt": "2026-12-13T14:43:55Z",
-      "pushedAt": "2026-12-13T15:07:13Z",
+      "updatedAt": "2026-12-14T15:08:58Z",
+      "pushedAt": "2026-12-14T16:07:57Z",
       "archived": false,
       "homepage": "https://www.activepieces.com",
-      "lastFetchedAt": "2026-12-13T15:09:20.505Z"
+      "lastFetchedAt": "2026-12-14T16:32:48.812Z"
     },
     {
       "name": "metamcp",
@@ -2047,17 +2047,17 @@
       "pushedAt": "2026-11-12T03:16:39Z",
       "archived": true,
       "homepage": "https://docs.metamcp.com",
-      "lastFetchedAt": "2026-12-13T15:09:21.312Z"
+      "lastFetchedAt": "2026-12-14T16:32:50.423Z"
     },
     {
       "name": "awesome-mcp-servers",
       "fullName": "punkpeye/awesome-mcp-servers",
       "description": "A collection of MCP servers.",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": 99128,
-      "forks": 22519,
-      "openIssues": 7198,
-      "watchers": 99128,
+      "stars": 99173,
+      "forks": 22645,
+      "openIssues": 7330,
+      "watchers": 99173,
       "language": "Unknown",
       "license": "MIT",
       "manualTags": [
@@ -2074,21 +2074,21 @@
         "ai",
         "mcp"
       ],
-      "updatedAt": "2026-12-13T14:35:40Z",
-      "pushedAt": "2026-12-13T12:11:31Z",
+      "updatedAt": "2026-12-14T15:52:16Z",
+      "pushedAt": "2026-12-14T13:08:38Z",
       "archived": false,
       "homepage": "https://glama.ai/mcp/servers",
-      "lastFetchedAt": "2026-12-13T15:09:22.084Z"
+      "lastFetchedAt": "2026-12-14T16:32:51.980Z"
     },
     {
       "name": "awesome-mcp-servers",
       "fullName": "wong2/awesome-mcp-servers",
       "description": "A curated list of Model Context Protocol (MCP) servers",
       "url": "https://github.com/wong2/awesome-mcp-servers",
-      "stars": 4425,
-      "forks": 2556,
+      "stars": 4427,
+      "forks": 2570,
       "openIssues": 34,
-      "watchers": 4425,
+      "watchers": 4427,
       "language": "Unknown",
       "license": "MIT",
       "manualTags": [
@@ -2098,21 +2098,21 @@
       "topics": [
         "directory"
       ],
-      "updatedAt": "2026-12-12T12:38:57Z",
+      "updatedAt": "2026-12-14T11:17:32Z",
       "pushedAt": "2026-07-13T12:44:30Z",
       "archived": false,
       "homepage": "https://mcpservers.org",
-      "lastFetchedAt": "2026-12-13T15:09:22.854Z"
+      "lastFetchedAt": "2026-12-14T16:32:53.498Z"
     },
     {
       "name": "Awesome-MCP-ZH",
       "fullName": "yzfly/Awesome-MCP-ZH",
       "description": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients",
       "url": "https://github.com/yzfly/Awesome-MCP-ZH",
-      "stars": 7912,
-      "forks": 1515,
-      "openIssues": 85,
-      "watchers": 7912,
+      "stars": 7916,
+      "forks": 1540,
+      "openIssues": 118,
+      "watchers": 7916,
       "language": "Unknown",
       "license": "MIT",
       "manualTags": [
@@ -2149,11 +2149,11 @@
         "qwen-mcp",
         "mcp-servers-directory"
       ],
-      "updatedAt": "2026-12-13T10:52:57Z",
+      "updatedAt": "2026-12-14T12:38:44Z",
       "pushedAt": "2026-12-11T12:27:58Z",
       "archived": false,
       "homepage": "",
-      "lastFetchedAt": "2026-12-13T15:09:23.625Z"
+      "lastFetchedAt": "2026-12-14T16:32:54.890Z"
     }
   ]
 }
