@@ -1,0 +1,135 @@
+---
+active_nav: building
+---
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="https://cdn.kiprotect.com/klaro/v0.7.18/klaro.js"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three safety levels. | Build A Harness</title>
+<meta name="description" content="The three safety levels planned for the Studio: Ask me first, Ask for big things and Ask only when it is risky. They are being implemented.">
+<link rel="canonical" href="https://buildaharness.com/safety">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/safety">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Three safety levels. | Build A Harness">
+<meta property="og:description" content="The three safety levels planned for the Studio: Ask me first, Ask for big things and Ask only when it is risky. They are being implemented.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Three safety levels. | Build A Harness">
+<meta name="twitter:description" content="The three safety levels planned for the Studio: Ask me first, Ask for big things and Ask only when it is risky. They are being implemented.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261216">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">SAFETY LEVELS · COMING</div>
+    <h1>Three safety <em>levels.</em></h1>
+    <p class="hero-sub">Choose how much the app may do without asking.</p>
+    <p class="lede"><b>This part is being implemented.</b> <span class="st st-soon">Coming</span> Nothing on this page can be used yet. It explains what it will be, so you know what to expect.</p>
+    <p class="crumb"><a class="text-link" href="/roadmap">Roadmap</a> · <a class="text-link" href="/today-vs-coming">Today vs coming</a></p>
+  </div>
+</section>
+
+<section class="section" id="levels">
+  <div class="wrap">
+    <div class="table-wrap"><table class="plain-table">
+      <thead><tr><th>Level</th><th>What it means</th><th>Underneath</th></tr></thead>
+      <tbody>
+        <tr><td><b>Ask me first</b></td><td>The app asks before it changes anything, and spends only a small amount.</td><td>Approval on every effect that changes something; a low spending cap.</td></tr>
+        <tr><td><b>Ask for big things</b> (default)</td><td>The app handles small, reversible things itself and asks before anything big or hard to undo.</td><td>Approval on irreversible and high-risk effects; the default spending cap on.</td></tr>
+        <tr><td><b>Ask only when it’s risky</b></td><td>The app asks only when something looks risky. You accept more chance of mistakes. You opt in, with the risks shown.</td><td>Approval only above a risk threshold, after an explicit opt-in screen.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note-box"><b>What exists today.</b> The levels are not a setting yet. The building blocks they bundle, approval, undo and spending caps, are separate <a class="text-link" href="/libraries">parts you can use</a> <span class="st st-ok">Available today</span>. Developers will be able to edit the values under each level.</div>
+    <div class="note-box"><b>Cost.</b> You always pay your own model provider. We do not sell model calls.</div>
+  </div>
+</section>
+
+
+{% include footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

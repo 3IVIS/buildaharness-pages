@@ -1,0 +1,133 @@
+---
+active_nav: building
+---
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="https://cdn.kiprotect.com/klaro/v0.7.18/klaro.js"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telemetry: off unless you say so. | Build A Harness</title>
+<meta name="description" content="How telemetry will work in the Studio: off by default, opt-in after the first successful run, counters only. Being implemented.">
+<link rel="canonical" href="https://buildaharness.com/telemetry">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/telemetry">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Telemetry: off unless you say so. | Build A Harness">
+<meta property="og:description" content="How telemetry will work in the Studio: off by default, opt-in after the first successful run, counters only. Being implemented.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Telemetry: off unless you say so. | Build A Harness">
+<meta name="twitter:description" content="How telemetry will work in the Studio: off by default, opt-in after the first successful run, counters only. Being implemented.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261216">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">TELEMETRY · COMING</div>
+    <h1>Telemetry: <em>off unless you say so.</em></h1>
+    <p class="hero-sub">What we will measure, and what we will not.</p>
+    <p class="lede"><b>This part is being implemented.</b> <span class="st st-soon">Coming</span> Nothing on this page can be used yet. It explains what it will be, so you know what to expect.</p>
+    <p class="crumb"><a class="text-link" href="/roadmap">Roadmap</a> · <a class="text-link" href="/today-vs-coming">Today vs coming</a></p>
+  </div>
+</section>
+
+<section class="section" id="rules">
+  <div class="wrap">
+    <ul class="plain-list">
+      <li><b>Off by default.</b> Nothing is sent until you opt in.</li>
+      <li><b>You are asked once, after your first successful run</b>, not before you have seen the product.</li>
+      <li><b>Counters only.</b> For example, that a run finished. Never the content of your prompts, files or results.</li>
+      <li><b>Every counter will be listed</b> on this page, with what it is for.</li>
+      <li><b>You can turn it off at any time.</b></li>
+    </ul>
+    <p class="fine">Before launch we will test the Studio with about ten people in usability sessions. The Studio does not exist yet, so nothing is collected now. This website’s own cookies are covered in the <a class="text-link" href="/privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+
+
+{% include footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

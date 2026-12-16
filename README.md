@@ -20,16 +20,17 @@ gets a screenshot or an install command. `today-vs-coming.html` is the single in
 there first, then the front page, `roadmap.html`, `what-we-are-building.html` and `llms.txt`. Counts (parts, node types,
 services) come from the product repo's `docs/stats.md` and `parts.json`, not from memory.
 
-## What the product ships today
+## What exists today
 
-- **Aielia**, the reference assistant — `npx @buildaharness/aielia`, or the
-  hosted browser build at https://myaielia.com/try (see the note above)
-- Visual canvas with 29 node types (16 execution + 13 harness)
-- FlowSpec v1.0.0 — open, portable JSON format
-- 4 framework adapters: LangGraph, CrewAI, Mastra, Microsoft Agent Framework
-- Langfuse observability across all 4 runtimes
-- HITL pause/resume, REST/MCP/A2A deployment
-- 13 services, single `docker compose up`
+See `today-vs-coming.html` for the full list with status. In short, available today:
+
+- **Libraries** on npm (`@buildaharness/runtime`, `harness`, `app-node`, `flow-spec`, `app-generator`, `app-exporter`, plus `react` and `canvas`): approval, undo, spending caps, untrusted-content handling, memory rules, the tool loop and a test kit. 296 parts.
+- **App design file, generator and exporter**: a design file becomes a standalone TypeScript project; exports to LangGraph, CrewAI, Mastra and Microsoft Agent Framework are partial.
+- **Visual canvas** with 29 node types (16 execution + 13 harness); runs locally, 13 services with `docker compose up`.
+- **FlowSpec**, the open JSON format for flows.
+- **Aielia** Chat (available), Write (alpha) and Email (in development), built from the parts.
+
+Not built yet: the Studio, the `bah` command line, safety-level settings, import of existing agents, a hosted runtime.
 
 ## Supported runtimes
 
