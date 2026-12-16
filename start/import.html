@@ -1,0 +1,132 @@
+---
+active_nav: home
+---
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="https://cdn.kiprotect.com/klaro/v0.7.18/klaro.js"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Import an agent you already have. | Build A Harness</title>
+<meta name="description" content="Import an existing AI agent and put approval, a spending cap and undo in front of it. Coming; what to do in the meantime.">
+<link rel="canonical" href="https://buildaharness.com/start/import">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/start/import">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Import an agent you already have. | Build A Harness">
+<meta property="og:description" content="Import an existing AI agent and put approval, a spending cap and undo in front of it. Coming; what to do in the meantime.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Import an agent you already have. | Build A Harness">
+<meta name="twitter:description" content="Import an existing AI agent and put approval, a spending cap and undo in front of it. Coming; what to do in the meantime.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261216">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">IMPORT · Coming</div>
+    <h1>Import an agent <em>you already have.</em></h1>
+    <p class="hero-sub">This is the furthest away, and it will be narrow. It is not available yet, so here is the plan and what you can do now.</p>
+    <p class="crumb"><a class="text-link" href="/">← All three options</a></p>
+  </div>
+</section>
+<section class="section" id="steps">
+  <div class="wrap">
+    <div class="section-eyebrow">THE STEPS</div>
+    <ol class="path-steps"><li><b>Point it at your agent</b><span>You tell us which tools your existing agent uses, such as sending email or editing files.</span></li><li><b>Put limits in front of the tools</b><span>Approval before anything irreversible, undo where it is possible, and a spending cap.</span></li><li><b>See what it did</b><span>A record of each action, so you can check what the agent did and why it was asked.</span></li></ol>
+  </div>
+</section>
+<section class="section alt" id="next">
+  <div class="wrap">
+    <div class="section-eyebrow">YOUR NEXT STEP</div>
+    <div class="cell-grid cols-3"><div class="cell option clickable"><div class="lane-top"><span class="st st-ok">Available today</span></div><h3>Add the parts yourself</h3><p>The same approval, undo and spending-cap parts work around an agent you already have. You wire them in with code.</p><a class="btn" href="/start/design">Start with Design →</a></div><div class="cell option clickable"><h3>See where this is going</h3><p>Import is step 5 of the roadmap.</p><a class="btn" href="/roadmap">See the roadmap →</a></div><div class="cell option clickable"><h3>Read the limits</h3><p>We will govern the tools an agent uses. We will not promise to instrument any agent’s code.</p><a class="btn" href="/what-we-are-building#import">Read the plan →</a></div></div>
+    
+  </div>
+</section>
+
+
+{% include footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>
