@@ -96,27 +96,56 @@ active_nav: home
 </section>
 <section class="section" id="wizard">
   <div class="wrap">
-    <div class="wz-top"><span id="wz-label">4 steps</span><div class="wz-track"><div id="wz-bar" class="wz-fill" style="width:0"></div></div></div>
+    <div class="wz-top"><span id="wz-label">7 steps</span><div class="wz-track"><div id="wz-bar" class="wz-fill" style="width:0"></div></div></div>
     <div class="wz-steps">
       <div class="wz-step" id="step1">
+        <div class="wz-chip"><span class="st st-ok">Available today</span></div>
         <h2><span class="wz-num">1</span> Pick how you want to design</h2>
+        
         <div class="wz-do"><div class="wz-h">What you do</div><p>Draw it on a canvas, write it as a design file, or use the parts directly in code. You choose at the end of these steps.</p></div>
         <div class="wz-learn"><div class="wz-h">What to know</div><p>The canvas is for drawing flows. A design file plus the generator produces a whole project. The parts are for code you already have. All three are built from open-source TypeScript.</p></div>
       </div>
       <div class="wz-step" id="step2">
+        <div class="wz-chip"><span class="st st-ok">Available today</span></div>
         <h2><span class="wz-num">2</span> Add the safety parts</h2>
+        
         <div class="wz-do"><div class="wz-h">What you do</div><p>Use ready-made parts for approval, undo, a spending cap and outside text.</p></div>
         <div class="wz-learn"><div class="wz-h">What to know</div><p>Approval is tied to what you were shown, so a changed action is refused. Undo will not overwrite something edited since. A spending cap stops the app at a limit. Outside text, such as an email or web page, is marked as data, not as instructions. That lowers the risk of a hijacked app and does not remove it.</p></div>
       </div>
       <div class="wz-step" id="step3">
-        <h2><span class="wz-num">3</span> Generate a project</h2>
-        <div class="wz-do"><div class="wz-h">What you do</div><p>A design file becomes a standalone TypeScript project.</p></div>
-        <div class="wz-learn"><div class="wz-h">What to know</div><p>The generated project comes with tests that run on a scripted model, so you can check it works without a network, a key or any spend.</p></div>
+        <div class="wz-chip"><span class="st st-soon">Coming</span></div>
+        <h2><span class="wz-num">3</span> Choose a safety level</h2>
+        <p class="wz-wip">This step is being built. Here is what it will do.</p>
+        <div class="wz-do"><div class="wz-h">What you will do</div><p>Pick “Ask me first”, “Ask for big things” or “Ask only when it’s risky”, and see the real values underneath.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>A level is a bundle of the settings from the last step, such as which actions need approval and how high the spending cap is. Today you set each one yourself.</p></div>
       </div>
       <div class="wz-step" id="step4">
-        <h2><span class="wz-num">4</span> Try it and change it</h2>
-        <div class="wz-do"><div class="wz-h">What you do</div><p>Run the generated tests, then edit the project.</p></div>
-        <div class="wz-learn"><div class="wz-h">What to know</div><p>It is plain code that you own. These packages are a public alpha (0.x), so pin a version: a minor release can change behaviour.</p></div>
+        <div class="wz-chip"><span class="st st-ok">Available today</span></div>
+        <h2><span class="wz-num">4</span> Generate a project</h2>
+        
+        <div class="wz-do"><div class="wz-h">What you do</div><p>A design file becomes a standalone TypeScript project.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>The generated project is plain code that you own. These packages are a public alpha (0.x), so pin a version: a minor release can change behaviour.</p></div>
+      </div>
+      <div class="wz-step" id="step5">
+        <div class="wz-chip"><span class="st st-ok">Available today</span></div>
+        <h2><span class="wz-num">5</span> Test it</h2>
+        
+        <div class="wz-do"><div class="wz-h">What you do</div><p>Run the generated tests.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>They run on a scripted model, so you can check the app works without a network, a key or any spend.</p></div>
+      </div>
+      <div class="wz-step" id="step6">
+        <div class="wz-chip"><span class="st st-soon">Coming</span></div>
+        <h2><span class="wz-num">6</span> See how it behaves</h2>
+        <p class="wz-wip">This step is being built. Here is what it will do.</p>
+        <div class="wz-do"><div class="wz-h">What you will do</div><p>Generate realistic scenarios, run two settings on the same ones, and read a report.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>Scripted tests show the app runs. Scenarios and comparisons show whether a change made it better, and the report states how uncertain the result is.</p></div>
+      </div>
+      <div class="wz-step" id="step7">
+        <div class="wz-chip"><span class="st st-soon">Coming</span></div>
+        <h2><span class="wz-num">7</span> Run it always on</h2>
+        <p class="wz-wip">This step is being built. Here is what it will do.</p>
+        <div class="wz-do"><div class="wz-h">What you will do</div><p>Run the app on a schedule or while your computer is off, with managed secrets.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>This is a hosted runtime. It will be the first paid part, and there is no price or date yet. Today you run the generated project yourself.</p></div>
       </div>
     </div>
     <div class="wz-nav"><button type="button" id="wz-back" class="btn btn-ghost" hidden>← Back</button><button type="button" id="wz-next" class="btn">Next step →</button></div>

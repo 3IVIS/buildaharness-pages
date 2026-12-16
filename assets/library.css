@@ -237,3 +237,5 @@ figure{margin:0}
 #wizard:not(.wz-on) .wz-final{margin-top:40px}
 .wz-final{margin-top:8px}
 #wizard [hidden]{display:none!important}
+.wz-chip{margin-bottom:10px}
+.wz-wip{margin:0 0 14px;font-size:15px;color:var(--ink-2);font-style:italic}
