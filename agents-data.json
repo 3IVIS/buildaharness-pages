@@ -1,8 +1,6 @@
 {
-  "fetchedAt": "2026-12-15T20:56:40.976Z",
+  "fetchedAt": "2026-12-16T12:56:38.301Z",
   "count": 54,
-  "partial": true,
-  "partialReason": "Rate limited at 2026-12-15T20:56:40.725Z — remaining repos deferred to next run",
   "items": [
     {
       "name": "claude-code",
@@ -687,10 +685,10 @@
       "fullName": "continuedev/continue",
       "description": "open-source coding agent",
       "url": "https://github.com/continuedev/continue",
-      "stars": 36651,
-      "forks": 5625,
-      "openIssues": 876,
-      "watchers": 36651,
+      "stars": 36691,
+      "forks": 5637,
+      "openIssues": 877,
+      "watchers": 36691,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -713,21 +711,21 @@
         "agent",
         "cli"
       ],
-      "updatedAt": "2026-12-10T17:35:35Z",
+      "updatedAt": "2026-12-16T12:25:06Z",
       "pushedAt": "2026-12-09T10:05:43Z",
       "archived": false,
       "homepage": "https://continue.dev",
-      "lastFetchedAt": "2026-12-10T19:33:36.550Z"
+      "lastFetchedAt": "2026-12-16T12:56:06.201Z"
     },
     {
       "name": "tabby",
       "fullName": "TabbyML/tabby",
       "description": "Self-hosted AI coding assistant",
       "url": "https://github.com/TabbyML/tabby",
-      "stars": 33945,
-      "forks": 1804,
-      "openIssues": 355,
-      "watchers": 33945,
+      "stars": 33932,
+      "forks": 1802,
+      "openIssues": 346,
+      "watchers": 33932,
       "language": "Rust",
       "license": "NOASSERTION",
       "manualTags": [
@@ -759,21 +757,21 @@
         "gen-ai",
         "llms"
       ],
-      "updatedAt": "2026-12-10T18:16:52Z",
+      "updatedAt": "2026-12-16T12:14:34Z",
       "pushedAt": "2026-06-30T20:38:02Z",
       "archived": true,
       "homepage": "https://tabbyml.com",
-      "lastFetchedAt": "2026-12-10T19:33:37.893Z"
+      "lastFetchedAt": "2026-12-16T12:56:07.072Z"
     },
     {
       "name": "SWE-agent",
       "fullName": "SWE-agent/SWE-agent",
       "description": "SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] ",
       "url": "https://github.com/SWE-agent/SWE-agent",
-      "stars": 20963,
+      "stars": 20995,
       "forks": 2298,
-      "openIssues": 194,
-      "watchers": 20963,
+      "openIssues": 195,
+      "watchers": 20995,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -802,21 +800,21 @@
         "lms",
         "cybersecurity"
       ],
-      "updatedAt": "2026-12-10T19:15:18Z",
-      "pushedAt": "2026-12-08T00:01:24Z",
+      "updatedAt": "2026-12-16T10:18:17Z",
+      "pushedAt": "2026-12-14T22:56:36Z",
       "archived": false,
       "homepage": "https://swe-agent.com",
-      "lastFetchedAt": "2026-12-10T19:33:38.917Z"
+      "lastFetchedAt": "2026-12-16T12:56:07.916Z"
     },
     {
       "name": "mini-swe-agent",
       "fullName": "SWE-agent/mini-swe-agent",
       "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
       "url": "https://github.com/SWE-agent/mini-swe-agent",
-      "stars": 10485,
-      "forks": 1417,
-      "openIssues": 189,
-      "watchers": 10485,
+      "stars": 10614,
+      "forks": 1442,
+      "openIssues": 201,
+      "watchers": 10614,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -843,21 +841,21 @@
         "ai-agent",
         "textual"
       ],
-      "updatedAt": "2026-12-10T18:52:28Z",
-      "pushedAt": "2026-12-08T11:54:58Z",
+      "updatedAt": "2026-12-16T12:20:16Z",
+      "pushedAt": "2026-12-16T04:09:45Z",
       "archived": false,
       "homepage": "https://mini-swe-agent.com",
-      "lastFetchedAt": "2026-12-10T19:33:40.152Z"
+      "lastFetchedAt": "2026-12-16T12:56:08.963Z"
     },
     {
       "name": "pr-agent",
       "fullName": "The-PR-Agent/pr-agent",
       "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "url": "https://github.com/The-PR-Agent/pr-agent",
-      "stars": 17002,
-      "forks": 2292,
-      "openIssues": 122,
-      "watchers": 17002,
+      "stars": 17089,
+      "forks": 2305,
+      "openIssues": 140,
+      "watchers": 17089,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -887,21 +885,21 @@
         "anthropic",
         "ollama"
       ],
-      "updatedAt": "2026-12-10T18:59:20Z",
-      "pushedAt": "2026-12-07T23:16:01Z",
+      "updatedAt": "2026-12-16T11:38:24Z",
+      "pushedAt": "2026-12-16T11:48:28Z",
       "archived": false,
       "homepage": "https://www.pr-agent.ai",
-      "lastFetchedAt": "2026-12-10T19:33:41.172Z"
+      "lastFetchedAt": "2026-12-16T12:56:09.816Z"
     },
     {
       "name": "ChatDev",
       "fullName": "OpenBMB/ChatDev",
       "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
       "url": "https://github.com/OpenBMB/ChatDev",
-      "stars": 34959,
+      "stars": 34974,
       "forks": 4370,
-      "openIssues": 150,
-      "watchers": 34959,
+      "openIssues": 132,
+      "watchers": 34974,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -913,21 +911,21 @@
         "coding",
         "multi-agent"
       ],
-      "updatedAt": "2026-12-10T19:19:30Z",
+      "updatedAt": "2026-12-16T12:08:38Z",
       "pushedAt": "2026-11-06T07:37:13Z",
       "archived": false,
       "homepage": "https://arxiv.org/abs/2307.07924",
-      "lastFetchedAt": "2026-12-10T19:33:42.192Z"
+      "lastFetchedAt": "2026-12-16T12:56:10.634Z"
     },
     {
       "name": "orca",
       "fullName": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "url": "https://github.com/stablyai/orca",
-      "stars": 172399,
-      "forks": 11073,
-      "openIssues": 12726,
-      "watchers": 172399,
+      "stars": 187875,
+      "forks": 12108,
+      "openIssues": 13799,
+      "watchers": 187875,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -982,21 +980,21 @@
         "runtime",
         "swarm"
       ],
-      "updatedAt": "2026-12-10T19:33:36Z",
-      "pushedAt": "2026-12-10T19:33:09Z",
+      "updatedAt": "2026-12-16T12:56:10Z",
+      "pushedAt": "2026-12-16T12:56:08Z",
       "archived": false,
       "homepage": "https://orca.dev",
-      "lastFetchedAt": "2026-12-10T19:33:43.447Z"
+      "lastFetchedAt": "2026-12-16T12:56:11.556Z"
     },
     {
       "name": "Paradev",
       "fullName": "ParadevAI/Paradev",
       "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
       "url": "https://github.com/ParadevAI/Paradev",
-      "stars": 17344,
-      "forks": 1565,
-      "openIssues": 1366,
-      "watchers": 17344,
+      "stars": 17471,
+      "forks": 1581,
+      "openIssues": 1412,
+      "watchers": 17471,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1051,21 +1049,21 @@
         "devtools",
         "conductor"
       ],
-      "updatedAt": "2026-12-10T18:29:43Z",
-      "pushedAt": "2026-12-10T19:28:39Z",
+      "updatedAt": "2026-12-16T12:39:00Z",
+      "pushedAt": "2026-12-16T12:55:27Z",
       "archived": false,
       "homepage": "https://paradev.com",
-      "lastFetchedAt": "2026-12-10T19:33:45.082Z"
+      "lastFetchedAt": "2026-12-16T12:56:12.369Z"
     },
     {
       "name": "oh-my-claudecode",
       "fullName": "Yeachan-Heo/oh-my-claudecode",
       "description": "Teams-first Multi-agent orchestration for Claude Code",
       "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
-      "stars": 41305,
-      "forks": 3678,
-      "openIssues": 54,
-      "watchers": 41305,
+      "stars": 41372,
+      "forks": 3688,
+      "openIssues": 42,
+      "watchers": 41372,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1100,21 +1098,21 @@
         "multi-agent-systems",
         "parallel-execution"
       ],
-      "updatedAt": "2026-12-10T18:18:11Z",
-      "pushedAt": "2026-12-10T19:11:22Z",
+      "updatedAt": "2026-12-16T11:54:30Z",
+      "pushedAt": "2026-12-16T12:12:46Z",
       "archived": false,
       "homepage": "https://oh-my-claudecode.dev",
-      "lastFetchedAt": "2026-12-10T19:33:46.069Z"
+      "lastFetchedAt": "2026-12-16T12:56:13.149Z"
     },
     {
       "name": "Archon",
       "fullName": "coleam00/Archon",
       "description": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.",
       "url": "https://github.com/coleam00/Archon",
-      "stars": 24094,
-      "forks": 3545,
-      "openIssues": 319,
-      "watchers": 24094,
+      "stars": 24126,
+      "forks": 3543,
+      "openIssues": 345,
+      "watchers": 24126,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1149,21 +1147,21 @@
         "workflow-engine",
         "yaml"
       ],
-      "updatedAt": "2026-12-10T18:16:55Z",
-      "pushedAt": "2026-12-10T19:31:31Z",
+      "updatedAt": "2026-12-16T03:25:46Z",
+      "pushedAt": "2026-12-16T12:50:02Z",
       "archived": false,
       "homepage": "https://archon.diy",
-      "lastFetchedAt": "2026-12-10T19:33:47.053Z"
+      "lastFetchedAt": "2026-12-16T12:56:14.130Z"
     },
     {
       "name": "paperclip",
       "fullName": "paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "url": "https://github.com/paperclipai/paperclip",
-      "stars": 120909,
-      "forks": 20184,
-      "openIssues": 6863,
-      "watchers": 120909,
+      "stars": 122312,
+      "forks": 20441,
+      "openIssues": 6730,
+      "watchers": 122312,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1216,21 +1214,21 @@
         "llm",
         "project-management"
       ],
-      "updatedAt": "2026-12-10T19:29:07Z",
-      "pushedAt": "2026-12-10T19:24:45Z",
+      "updatedAt": "2026-12-16T12:56:12Z",
+      "pushedAt": "2026-12-16T12:54:28Z",
       "archived": false,
       "homepage": "https://paperclip.ing",
-      "lastFetchedAt": "2026-12-10T19:33:48.200Z"
+      "lastFetchedAt": "2026-12-16T12:56:14.982Z"
     },
     {
       "name": "openclaw",
       "fullName": "openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "url": "https://github.com/openclaw/openclaw",
-      "stars": 395971,
-      "forks": 83142,
-      "openIssues": 10385,
-      "watchers": 395971,
+      "stars": 396292,
+      "forks": 83222,
+      "openIssues": 10751,
+      "watchers": 396292,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1259,21 +1257,21 @@
         "molty",
         "openclaw"
       ],
-      "updatedAt": "2026-12-10T19:26:25Z",
-      "pushedAt": "2026-12-10T19:33:44Z",
+      "updatedAt": "2026-12-16T12:39:52Z",
+      "pushedAt": "2026-12-16T12:55:52Z",
       "archived": false,
       "homepage": "https://openclaw.ai",
-      "lastFetchedAt": "2026-12-10T19:33:49.414Z"
+      "lastFetchedAt": "2026-12-16T12:56:15.823Z"
     },
     {
       "name": "hermes-agent",
       "fullName": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 270118,
-      "forks": 61679,
-      "openIssues": 55227,
-      "watchers": 270118,
+      "stars": 273390,
+      "forks": 62657,
+      "openIssues": 56593,
+      "watchers": 273390,
       "language": "Python",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1314,21 +1312,21 @@
         "nous-research",
         "openai"
       ],
-      "updatedAt": "2026-12-10T19:32:43Z",
-      "pushedAt": "2026-12-10T19:32:17Z",
+      "updatedAt": "2026-12-16T12:55:15Z",
+      "pushedAt": "2026-12-16T12:54:56Z",
       "archived": false,
       "homepage": "https://hermesagent.com",
-      "lastFetchedAt": "2026-12-10T19:33:50.574Z"
+      "lastFetchedAt": "2026-12-16T12:56:16.852Z"
     },
     {
       "name": "nanoclaw",
       "fullName": "nanocoai/nanoclaw",
       "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
       "url": "https://github.com/nanocoai/nanoclaw",
-      "stars": 31252,
-      "forks": 12572,
-      "openIssues": 1079,
-      "watchers": 31252,
+      "stars": 31301,
+      "forks": 12556,
+      "openIssues": 1082,
+      "watchers": 31301,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1363,21 +1361,21 @@
         "opencode",
         "self-hosted"
       ],
-      "updatedAt": "2026-12-10T18:37:44Z",
-      "pushedAt": "2026-12-10T18:29:01Z",
+      "updatedAt": "2026-12-16T10:31:47Z",
+      "pushedAt": "2026-12-16T12:25:16Z",
       "archived": false,
       "homepage": "https://nanoclaw.dev",
-      "lastFetchedAt": "2026-12-10T19:33:51.663Z"
+      "lastFetchedAt": "2026-12-16T12:56:17.717Z"
     },
     {
       "name": "CowAgent",
       "fullName": "zhayujie/CowAgent",
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "url": "https://github.com/zhayujie/CowAgent",
-      "stars": 48301,
-      "forks": 10462,
-      "openIssues": 61,
-      "watchers": 48301,
+      "stars": 48365,
+      "forks": 10475,
+      "openIssues": 64,
+      "watchers": 48365,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1423,21 +1421,21 @@
         "multi-agent",
         "personal-agent"
       ],
-      "updatedAt": "2026-12-10T18:15:44Z",
-      "pushedAt": "2026-12-10T14:53:35Z",
+      "updatedAt": "2026-12-16T12:26:03Z",
+      "pushedAt": "2026-12-16T11:44:56Z",
       "archived": false,
       "homepage": "https://cowagent.ai",
-      "lastFetchedAt": "2026-12-10T19:33:52.709Z"
+      "lastFetchedAt": "2026-12-16T12:56:18.643Z"
     },
     {
       "name": "QwenPaw",
       "fullName": "agentscope-ai/QwenPaw",
       "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
       "url": "https://github.com/agentscope-ai/QwenPaw",
-      "stars": 38680,
-      "forks": 3357,
-      "openIssues": 1262,
-      "watchers": 38680,
+      "stars": 38418,
+      "forks": 3371,
+      "openIssues": 1288,
+      "watchers": 38418,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1481,21 +1479,21 @@
         "webui",
         "mcp"
       ],
-      "updatedAt": "2026-12-10T19:25:31Z",
-      "pushedAt": "2026-12-10T12:34:22Z",
+      "updatedAt": "2026-12-16T12:46:10Z",
+      "pushedAt": "2026-12-16T08:56:19Z",
       "archived": false,
       "homepage": "http://qwenpaw.agentscope.io/",
-      "lastFetchedAt": "2026-12-10T19:33:53.730Z"
+      "lastFetchedAt": "2026-12-16T12:56:19.526Z"
     },
     {
       "name": "leon",
       "fullName": "leon-ai/leon",
       "description": "🧠 Leon is your open-source personal assistant.",
       "url": "https://github.com/leon-ai/leon",
-      "stars": 17773,
-      "forks": 1498,
-      "openIssues": 119,
-      "watchers": 17773,
+      "stars": 17787,
+      "forks": 1500,
+      "openIssues": 124,
+      "watchers": 17787,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -1547,21 +1545,21 @@
         "ai-assistant",
         "ai-agent"
       ],
-      "updatedAt": "2026-12-10T19:13:25Z",
-      "pushedAt": "2026-12-10T07:03:10Z",
+      "updatedAt": "2026-12-16T12:24:44Z",
+      "pushedAt": "2026-12-16T05:13:22Z",
       "archived": false,
       "homepage": "https://getleon.ai",
-      "lastFetchedAt": "2026-12-10T19:33:55.145Z"
+      "lastFetchedAt": "2026-12-16T12:56:20.334Z"
     },
     {
       "name": "openhuman",
       "fullName": "tinyhumansai/openhuman",
       "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
       "url": "https://github.com/tinyhumansai/openhuman",
-      "stars": 43123,
-      "forks": 4253,
-      "openIssues": 347,
-      "watchers": 43123,
+      "stars": 43193,
+      "forks": 4248,
+      "openIssues": 320,
+      "watchers": 43193,
       "language": "Rust",
       "license": "GPL-3.0",
       "manualTags": [
@@ -1599,21 +1597,21 @@
         "second-brain",
         "tauri"
       ],
-      "updatedAt": "2026-12-10T19:12:44Z",
-      "pushedAt": "2026-12-10T18:06:02Z",
+      "updatedAt": "2026-12-16T12:52:05Z",
+      "pushedAt": "2026-12-15T11:30:52Z",
       "archived": false,
       "homepage": "https://tinyhumans.ai/openhuman",
-      "lastFetchedAt": "2026-12-10T19:33:56.180Z"
+      "lastFetchedAt": "2026-12-16T12:56:21.225Z"
     },
     {
       "name": "CompanyOS",
       "fullName": "kortix-ai/CompanyOS",
       "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
       "url": "https://github.com/kortix-ai/CompanyOS",
-      "stars": 20890,
-      "forks": 3487,
-      "openIssues": 80,
-      "watchers": 20890,
+      "stars": 20928,
+      "forks": 3490,
+      "openIssues": 49,
+      "watchers": 20928,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1662,21 +1660,21 @@
         "multi-agent",
         "self-hosted-ai"
       ],
-      "updatedAt": "2026-12-10T13:21:32Z",
-      "pushedAt": "2026-12-10T19:28:27Z",
+      "updatedAt": "2026-12-16T08:48:40Z",
+      "pushedAt": "2026-12-16T12:49:33Z",
       "archived": false,
       "homepage": "https://kortix.com",
-      "lastFetchedAt": "2026-12-10T19:33:58.159Z"
+      "lastFetchedAt": "2026-12-16T12:56:22.127Z"
     },
     {
       "name": "OpenManus",
       "fullName": "FoundationAgents/OpenManus",
       "description": "No fortress, purely open ground.  OpenManus is Coming.",
       "url": "https://github.com/FoundationAgents/OpenManus",
-      "stars": 59104,
-      "forks": 10241,
-      "openIssues": 450,
-      "watchers": 59104,
+      "stars": 59106,
+      "forks": 10234,
+      "openIssues": 448,
+      "watchers": 59106,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1690,21 +1688,21 @@
         "autonomous",
         "popular"
       ],
-      "updatedAt": "2026-12-10T16:21:21Z",
+      "updatedAt": "2026-12-16T09:03:11Z",
       "pushedAt": "2026-11-02T08:38:21Z",
       "archived": false,
       "homepage": "https://openmanus.github.io/",
-      "lastFetchedAt": "2026-12-10T19:33:59.288Z"
+      "lastFetchedAt": "2026-12-16T12:56:23.010Z"
     },
     {
       "name": "agenticSeek",
       "fullName": "Fosowl/agenticSeek",
       "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
       "url": "https://github.com/Fosowl/agenticSeek",
-      "stars": 27734,
-      "forks": 3129,
-      "openIssues": 44,
-      "watchers": 27734,
+      "stars": 27753,
+      "forks": 3132,
+      "openIssues": 46,
+      "watchers": 27753,
       "language": "Python",
       "license": "GPL-3.0",
       "manualTags": [
@@ -1735,21 +1733,21 @@
         "voice-assistant",
         "autonomous-agents"
       ],
-      "updatedAt": "2026-12-10T05:32:44Z",
+      "updatedAt": "2026-12-16T06:56:32Z",
       "pushedAt": "2026-12-09T19:42:15Z",
       "archived": false,
       "homepage": "http://agenticseek.tech",
-      "lastFetchedAt": "2026-12-10T19:34:00.250Z"
+      "lastFetchedAt": "2026-12-16T12:56:23.771Z"
     },
     {
       "name": "agent-zero",
       "fullName": "agent0ai/agent-zero",
       "description": "Agent Zero AI framework",
       "url": "https://github.com/agent0ai/agent-zero",
-      "stars": 20096,
-      "forks": 3913,
-      "openIssues": 54,
-      "watchers": 20096,
+      "stars": 20152,
+      "forks": 3930,
+      "openIssues": 37,
+      "watchers": 20152,
       "language": "Python",
       "license": "NOASSERTION",
       "manualTags": [
@@ -1775,21 +1773,21 @@
         "linux",
         "zero"
       ],
-      "updatedAt": "2026-12-10T12:08:18Z",
-      "pushedAt": "2026-12-10T07:45:42Z",
+      "updatedAt": "2026-12-16T12:49:04Z",
+      "pushedAt": "2026-12-16T02:24:49Z",
       "archived": false,
       "homepage": "https://agent-zero.ai",
-      "lastFetchedAt": "2026-12-10T19:34:01.396Z"
+      "lastFetchedAt": "2026-12-16T12:56:24.626Z"
     },
     {
       "name": "eigent",
       "fullName": "eigent-ai/eigent",
-      "description": "Eigent: The Open Source Cowork Desktop - Local and Free Alternative to Claude Cowork and Codex",
+      "description": "Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork",
       "url": "https://github.com/eigent-ai/eigent",
-      "stars": 16001,
-      "forks": 1900,
-      "openIssues": 266,
-      "watchers": 16001,
+      "stars": 16024,
+      "forks": 1901,
+      "openIssues": 267,
+      "watchers": 16024,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -1822,21 +1820,21 @@
         "desktop-agent",
         "multi-agent-systems"
       ],
-      "updatedAt": "2026-12-10T16:00:50Z",
-      "pushedAt": "2026-12-10T10:14:35Z",
+      "updatedAt": "2026-12-16T11:09:02Z",
+      "pushedAt": "2026-12-16T11:00:06Z",
       "archived": false,
       "homepage": "https://www.eigent.ai",
-      "lastFetchedAt": "2026-12-10T19:34:02.491Z"
+      "lastFetchedAt": "2026-12-16T12:56:25.459Z"
     },
     {
       "name": "browser-use",
       "fullName": "browser-use/browser-use",
       "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
       "url": "https://github.com/browser-use/browser-use",
-      "stars": 123194,
-      "forks": 13802,
-      "openIssues": 576,
-      "watchers": 123194,
+      "stars": 123656,
+      "forks": 13864,
+      "openIssues": 575,
+      "watchers": 123656,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1886,21 +1884,21 @@
         "web-scraping",
         "browser-infrastructure"
       ],
-      "updatedAt": "2026-12-10T19:33:23Z",
-      "pushedAt": "2026-12-09T15:50:25Z",
+      "updatedAt": "2026-12-16T12:28:13Z",
+      "pushedAt": "2026-12-16T10:14:47Z",
       "archived": false,
       "homepage": "https://browser-use.com",
-      "lastFetchedAt": "2026-12-10T19:34:03.676Z"
+      "lastFetchedAt": "2026-12-16T12:56:26.302Z"
     },
     {
       "name": "web-ui",
       "fullName": "browser-use/web-ui",
       "description": "🖥️ Run AI Agent in your browser.",
       "url": "https://github.com/browser-use/web-ui",
-      "stars": 16692,
+      "stars": 16694,
       "forks": 2763,
-      "openIssues": 329,
-      "watchers": 16692,
+      "openIssues": 330,
+      "watchers": 16694,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -1921,21 +1919,21 @@
         "browser-use-box",
         "cloud-browser"
       ],
-      "updatedAt": "2026-12-10T18:10:17Z",
-      "pushedAt": "2026-11-30T06:18:56Z",
+      "updatedAt": "2026-12-16T11:43:58Z",
+      "pushedAt": "2026-12-11T17:40:59Z",
       "archived": false,
       "homepage": "https://browser-use.com",
-      "lastFetchedAt": "2026-12-10T19:34:04.797Z"
+      "lastFetchedAt": "2026-12-16T12:56:27.158Z"
     },
     {
       "name": "skyvern",
       "fullName": "Skyvern-AI/skyvern",
       "description": "Automate browser based workflows with AI",
       "url": "https://github.com/Skyvern-AI/skyvern",
-      "stars": 23657,
-      "forks": 2278,
-      "openIssues": 327,
-      "watchers": 23657,
+      "stars": 23695,
+      "forks": 2280,
+      "openIssues": 325,
+      "watchers": 23695,
       "language": "Python",
       "license": "AGPL-3.0",
       "manualTags": [
@@ -1979,21 +1977,21 @@
         "puppeteer",
         "selenium"
       ],
-      "updatedAt": "2026-12-10T15:38:18Z",
-      "pushedAt": "2026-12-10T19:24:12Z",
+      "updatedAt": "2026-12-16T12:27:21Z",
+      "pushedAt": "2026-12-16T09:28:43Z",
       "archived": false,
       "homepage": "https://www.skyvern.com",
-      "lastFetchedAt": "2026-12-10T19:34:05.963Z"
+      "lastFetchedAt": "2026-12-16T12:56:27.988Z"
     },
     {
       "name": "stagehand",
       "fullName": "browserbase/stagehand",
       "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
       "url": "https://github.com/browserbase/stagehand",
-      "stars": 26298,
-      "forks": 1863,
-      "openIssues": 508,
-      "watchers": 26298,
+      "stars": 26343,
+      "forks": 1876,
+      "openIssues": 529,
+      "watchers": 26343,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -2034,21 +2032,21 @@
         "web-automation",
         "web-scraping"
       ],
-      "updatedAt": "2026-12-10T05:31:37Z",
-      "pushedAt": "2026-12-10T19:29:14Z",
+      "updatedAt": "2026-12-16T12:18:40Z",
+      "pushedAt": "2026-12-16T02:57:33Z",
       "archived": false,
       "homepage": "https://stagehand.dev",
-      "lastFetchedAt": "2026-12-10T19:34:07.224Z"
+      "lastFetchedAt": "2026-12-16T12:56:28.833Z"
     },
     {
       "name": "cua",
       "fullName": "trycua/cua",
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "url": "https://github.com/trycua/cua",
-      "stars": 35378,
-      "forks": 2653,
-      "openIssues": 1695,
-      "watchers": 35378,
+      "stars": 36009,
+      "forks": 2705,
+      "openIssues": 1701,
+      "watchers": 36009,
       "language": "Rust",
       "license": "MIT",
       "manualTags": [
@@ -2096,21 +2094,21 @@
         "computer-use-agent",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-10T19:08:23Z",
-      "pushedAt": "2026-12-10T19:29:30Z",
+      "updatedAt": "2026-12-16T12:25:31Z",
+      "pushedAt": "2026-12-16T12:26:56Z",
       "archived": false,
       "homepage": "https://cua.ai",
-      "lastFetchedAt": "2026-12-10T19:34:08.401Z"
+      "lastFetchedAt": "2026-12-16T12:56:29.687Z"
     },
     {
       "name": "Agent-S",
       "fullName": "simular-ai/Agent-S",
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "url": "https://github.com/simular-ai/Agent-S",
-      "stars": 13157,
-      "forks": 1543,
-      "openIssues": 84,
-      "watchers": 13157,
+      "stars": 13216,
+      "forks": 1548,
+      "openIssues": 88,
+      "watchers": 13216,
       "language": "Swift",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2148,21 +2146,21 @@
         "computer-use-agent",
         "cua"
       ],
-      "updatedAt": "2026-12-10T19:34:06Z",
-      "pushedAt": "2026-12-10T09:07:50Z",
+      "updatedAt": "2026-12-16T11:46:17Z",
+      "pushedAt": "2026-12-14T05:16:51Z",
       "archived": false,
       "homepage": "https://www.simular.ai",
-      "lastFetchedAt": "2026-12-10T19:34:09.410Z"
+      "lastFetchedAt": "2026-12-16T12:56:30.585Z"
     },
     {
       "name": "UI-TARS-desktop",
       "fullName": "bytedance/UI-TARS-desktop",
       "description": "The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra",
       "url": "https://github.com/bytedance/UI-TARS-desktop",
-      "stars": 39608,
-      "forks": 4079,
+      "stars": 39603,
+      "forks": 4086,
       "openIssues": 490,
-      "watchers": 39608,
+      "watchers": 39603,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2201,21 +2199,21 @@
         "agent-tars",
         "cowork"
       ],
-      "updatedAt": "2026-12-10T13:09:20Z",
+      "updatedAt": "2026-12-16T12:43:36Z",
       "pushedAt": "2026-10-09T01:29:53Z",
       "archived": true,
       "homepage": "https://agent-tars.com",
-      "lastFetchedAt": "2026-12-10T19:34:10.524Z"
+      "lastFetchedAt": "2026-12-16T12:56:31.432Z"
     },
     {
       "name": "page-agent",
       "fullName": "alibaba/page-agent",
       "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
       "url": "https://github.com/alibaba/page-agent",
-      "stars": 29805,
-      "forks": 2663,
-      "openIssues": 110,
-      "watchers": 29805,
+      "stars": 29793,
+      "forks": 2640,
+      "openIssues": 112,
+      "watchers": 29793,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -2246,21 +2244,21 @@
         "browser-automation",
         "mcp"
       ],
-      "updatedAt": "2026-12-10T19:09:11Z",
-      "pushedAt": "2026-12-10T03:16:26Z",
+      "updatedAt": "2026-12-16T06:30:26Z",
+      "pushedAt": "2026-12-14T20:07:19Z",
       "archived": false,
       "homepage": "https://alibaba.github.io/page-agent/",
-      "lastFetchedAt": "2026-12-10T19:34:11.578Z"
+      "lastFetchedAt": "2026-12-16T12:56:32.280Z"
     },
     {
       "name": "midscene",
       "fullName": "web-infra-dev/midscene",
       "description": "Use the UI like a user. E2E testing in natural language.",
       "url": "https://github.com/web-infra-dev/midscene",
-      "stars": 15924,
-      "forks": 1253,
-      "openIssues": 53,
-      "watchers": 15924,
+      "stars": 15974,
+      "forks": 1259,
+      "openIssues": 60,
+      "watchers": 15974,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -2279,21 +2277,21 @@
         "e2e-testing",
         "gui-agent"
       ],
-      "updatedAt": "2026-12-10T16:18:02Z",
-      "pushedAt": "2026-12-10T08:45:41Z",
+      "updatedAt": "2026-12-16T11:44:34Z",
+      "pushedAt": "2026-12-16T10:53:35Z",
       "archived": false,
       "homepage": "https://midscenejs.com",
-      "lastFetchedAt": "2026-12-10T19:34:12.897Z"
+      "lastFetchedAt": "2026-12-16T12:56:33.141Z"
     },
     {
       "name": "gpt-researcher",
       "fullName": "assafelovic/gpt-researcher",
       "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
       "url": "https://github.com/assafelovic/gpt-researcher",
-      "stars": 31135,
-      "forks": 4314,
-      "openIssues": 65,
-      "watchers": 31135,
+      "stars": 31198,
+      "forks": 4329,
+      "openIssues": 35,
+      "watchers": 31198,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2329,11 +2327,11 @@
         "mcp",
         "mcp-server"
       ],
-      "updatedAt": "2026-12-10T18:50:08Z",
-      "pushedAt": "2026-11-28T18:34:39Z",
+      "updatedAt": "2026-12-16T09:59:13Z",
+      "pushedAt": "2026-12-16T10:50:07Z",
       "archived": false,
       "homepage": "https://gptr.dev",
-      "lastFetchedAt": "2026-12-10T19:34:13.882Z"
+      "lastFetchedAt": "2026-12-16T12:56:33.956Z"
     },
     {
       "name": "MiroThinker",
@@ -2341,8 +2339,8 @@
       "description": "MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0 and 75.3 on the BrowseComp and BrowseComp Zh, respectively.",
       "url": "https://github.com/MiroMindAI/MiroThinker",
       "stars": 8465,
-      "forks": 650,
-      "openIssues": 5,
+      "forks": 652,
+      "openIssues": 6,
       "watchers": 8465,
       "language": "Python",
       "license": "Apache-2.0",
@@ -2375,21 +2373,21 @@
         "agent-framework",
         "search-agent"
       ],
-      "updatedAt": "2026-12-10T00:31:22Z",
+      "updatedAt": "2026-12-15T03:33:44Z",
       "pushedAt": "2026-11-30T14:41:05Z",
       "archived": false,
       "homepage": "https://miromind.ai/",
-      "lastFetchedAt": "2026-12-10T19:34:15.034Z"
+      "lastFetchedAt": "2026-12-16T12:56:34.767Z"
     },
     {
       "name": "TradingAgents",
       "fullName": "TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "url": "https://github.com/TauricResearch/TradingAgents",
-      "stars": 126018,
-      "forks": 24088,
-      "openIssues": 163,
-      "watchers": 126018,
+      "stars": 126467,
+      "forks": 24167,
+      "openIssues": 174,
+      "watchers": 126467,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2401,7 +2399,8 @@
         "finance",
         "llm",
         "multiagent",
-        "trading"
+        "trading",
+        "investment"
       ],
       "topics": [
         "finance",
@@ -2409,23 +2408,24 @@
         "agent",
         "llm",
         "multiagent",
-        "trading"
+        "trading",
+        "investment"
       ],
-      "updatedAt": "2026-12-10T19:29:28Z",
-      "pushedAt": "2026-12-08T21:46:59Z",
+      "updatedAt": "2026-12-16T12:46:22Z",
+      "pushedAt": "2026-12-15T21:48:11Z",
       "archived": false,
       "homepage": "https://tauric.ai",
-      "lastFetchedAt": "2026-12-10T19:34:16.115Z"
+      "lastFetchedAt": "2026-12-16T12:56:35.507Z"
     },
     {
       "name": "Vibe-Trading",
       "fullName": "HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 39929,
-      "forks": 6499,
-      "openIssues": 25,
-      "watchers": 39929,
+      "stars": 40114,
+      "forks": 6509,
+      "openIssues": 30,
+      "watchers": 40114,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -2456,21 +2456,21 @@
         "mcp",
         "python"
       ],
-      "updatedAt": "2026-12-10T19:33:41Z",
-      "pushedAt": "2026-12-10T10:58:55Z",
+      "updatedAt": "2026-12-16T12:51:18Z",
+      "pushedAt": "2026-12-16T11:56:25Z",
       "archived": false,
       "homepage": "https://vibetrading.wiki/",
-      "lastFetchedAt": "2026-12-10T19:34:17.130Z"
+      "lastFetchedAt": "2026-12-16T12:56:36.335Z"
     },
     {
       "name": "strix",
       "fullName": "usestrix/strix",
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "url": "https://github.com/usestrix/strix",
-      "stars": 79897,
-      "forks": 9332,
-      "openIssues": 738,
-      "watchers": 79897,
+      "stars": 80686,
+      "forks": 9425,
+      "openIssues": 746,
+      "watchers": 80686,
       "language": "Python",
       "license": "Apache-2.0",
       "manualTags": [
@@ -2522,21 +2522,21 @@
         "ai-hacking",
         "hacking"
       ],
-      "updatedAt": "2026-12-10T19:25:11Z",
-      "pushedAt": "2026-12-10T08:10:20Z",
+      "updatedAt": "2026-12-16T12:41:15Z",
+      "pushedAt": "2026-12-16T04:55:41Z",
       "archived": false,
       "homepage": "https://strix.ai",
-      "lastFetchedAt": "2026-12-10T19:34:18.255Z"
+      "lastFetchedAt": "2026-12-16T12:56:37.249Z"
     },
     {
       "name": "pentagi",
       "fullName": "vxcontrol/pentagi",
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "url": "https://github.com/vxcontrol/pentagi",
-      "stars": 36004,
-      "forks": 5906,
-      "openIssues": 95,
-      "watchers": 36004,
+      "stars": 36310,
+      "forks": 5995,
+      "openIssues": 98,
+      "watchers": 36310,
       "language": "Go",
       "license": "MIT",
       "manualTags": [
@@ -2587,203 +2587,11 @@
         "penetration-testing",
         "self-hosted"
       ],
-      "updatedAt": "2026-12-10T19:28:18Z",
+      "updatedAt": "2026-12-16T12:54:10Z",
       "pushedAt": "2026-12-08T04:02:16Z",
       "archived": false,
       "homepage": "https://pentagi.com",
-      "lastFetchedAt": "2026-12-10T19:34:19.365Z"
-    }
-  ],
-  "fetchErrors": [
-    {
-      "slug": "continuedev/continue",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "TabbyML/tabby",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "SWE-agent/SWE-agent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "SWE-agent/mini-swe-agent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "The-PR-Agent/pr-agent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "OpenBMB/ChatDev",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "stablyai/orca",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "ParadevAI/Paradev",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "Yeachan-Heo/oh-my-claudecode",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "coleam00/Archon",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "paperclipai/paperclip",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "openclaw/openclaw",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "NousResearch/hermes-agent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "nanocoai/nanoclaw",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "zhayujie/CowAgent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "agentscope-ai/QwenPaw",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "leon-ai/leon",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "tinyhumansai/openhuman",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "kortix-ai/CompanyOS",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "FoundationAgents/OpenManus",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "Fosowl/agenticSeek",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "agent0ai/agent-zero",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "eigent-ai/eigent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "browser-use/browser-use",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "browser-use/web-ui",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "Skyvern-AI/skyvern",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "browserbase/stagehand",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "trycua/cua",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "simular-ai/Agent-S",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "bytedance/UI-TARS-desktop",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "alibaba/page-agent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "web-infra-dev/midscene",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "assafelovic/gpt-researcher",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "MiroMindAI/MiroThinker",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "TauricResearch/TradingAgents",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "HKUDS/Vibe-Trading",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "usestrix/strix",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
-    },
-    {
-      "slug": "vxcontrol/pentagi",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-15T20:56:40.725Z)",
-      "status": "skipped-rate-limit"
+      "lastFetchedAt": "2026-12-16T12:56:38.050Z"
     }
   ]
 }
