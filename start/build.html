@@ -94,17 +94,42 @@ active_nav: home
     <p class="crumb"><a class="text-link" href="/">← All three options</a></p>
   </div>
 </section>
-<section class="section" id="steps">
+<section class="section" id="wizard">
   <div class="wrap">
-    <div class="section-eyebrow">THE STEPS</div>
-    <ol class="path-steps"><li><b>Say what you want</b><span>Describe the app in your own words, for example “read the documents I upload and tell me what each one asks me to do”.</span></li><li><b>See how it works</b><span>You get the app laid out in plain steps: what it reads, what it does, and where it stops to ask you.</span></li><li><b>Decide what it may do</b><span>Pick a safety level. “Ask me first” asks before any change. “Ask for big things” handles small, reversible things itself. “Ask only when it’s risky” asks least, and you accept more risk.</span></li><li><b>Try it before you rely on it</b><span>Run it on a few realistic examples with your own model key. You pay your model provider directly, and a spending cap stops it at the limit you set.</span></li><li><b>Keep it</b><span>Your app is a project you can read, change and take with you.</span></li></ol>
-  </div>
-</section>
-<section class="section alt" id="next">
-  <div class="wrap">
-    <div class="section-eyebrow">YOUR NEXT STEP</div>
-    <div class="cell-grid cols-3"><div class="cell option clickable"><div class="lane-top"><span class="st st-ok">Available today</span></div><h3>See an app made this way</h3><p>Aielia is an assistant built from the same parts. It asks before it sends email, changes files or runs commands.</p><a class="btn" href="https://myaielia.com">Try Aielia ↗</a></div><div class="cell option clickable"><h3>Learn the ideas</h3><p>Approval, undo, spending caps and outside text, explained in plain words.</p><a class="btn" href="/what-we-are-building#build">Read the explanation →</a></div><div class="cell option clickable"><h3>Follow the progress</h3><p>Work happens in the open. The roadmap lists what comes next, in order, without dates.</p><a class="btn" href="/roadmap">See the roadmap →</a></div></div>
-    <p class="fine" style="margin-top:22px;">Prefer to build now? <a class="text-link" href="/start/design">Design it yourself</a> works today, with some code.</p>
+    <div class="wz-top"><span id="wz-label">5 steps</span><div class="wz-track"><div id="wz-bar" class="wz-fill" style="width:0"></div></div></div>
+    <div class="wz-steps">
+      <div class="wz-step" id="step1">
+        <h2><span class="wz-num">1</span> Say what you want</h2>
+        <div class="wz-do"><div class="wz-h">What you do</div><p>Describe the app in your own words, for example: “read the documents I upload and tell me what each one asks me to do”.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>The more concrete you are about what the app reads and what it may change, the easier the later steps are. An AI app is only as clear as its instructions.</p></div>
+      </div>
+      <div class="wz-step" id="step2">
+        <h2><span class="wz-num">2</span> See how it works</h2>
+        <div class="wz-do"><div class="wz-h">What you do</div><p>You get the app laid out in plain steps: what it reads, where it asks the AI model for help, and what it does with the answer.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>Most AI apps follow the same pattern: read something, ask a model, then act. The important question is the last one. Acting is where mistakes cost something.</p></div>
+      </div>
+      <div class="wz-step" id="step3">
+        <h2><span class="wz-num">3</span> Decide what it may do</h2>
+        <div class="wz-do"><div class="wz-h">What you do</div><p>Pick a safety level. “Ask me first” asks before any change. “Ask for big things” handles small, reversible things itself. “Ask only when it’s risky” asks least, and you accept more risk.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>Anything that cannot be undone, like sending an email, should wait for your yes, and you should see exactly what will happen first. If the details change after you looked, a good app asks again.</p></div>
+      </div>
+      <div class="wz-step" id="step4">
+        <h2><span class="wz-num">4</span> Try it before you rely on it</h2>
+        <div class="wz-do"><div class="wz-h">What you do</div><p>Run it on a few realistic examples with your own model key. A spending cap stops it at the limit you set.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>You pay your model provider directly. Trying an app on examples shows what it does before it matters. When a check turns out to make no difference, we will say so.</p></div>
+      </div>
+      <div class="wz-step" id="step5">
+        <h2><span class="wz-num">5</span> Keep it</h2>
+        <div class="wz-do"><div class="wz-h">What you do</div><p>Your app is a project you can read, change and take with you.</p></div>
+        <div class="wz-learn"><div class="wz-h">What to know</div><p>You are not locked in: the project is yours, and it never contains your secret keys.</p></div>
+      </div>
+    </div>
+    <div class="wz-nav"><button type="button" id="wz-back" class="btn btn-ghost" hidden>← Back</button><button type="button" id="wz-next" class="btn">Next step →</button></div>
+    <div id="wz-final" class="wz-final">
+      <div class="section-eyebrow">YOUR NEXT STEP</div>
+      <div class="cell-grid cols-3"><div class="cell option clickable"><div class="lane-top"><span class="st st-ok">Available today</span></div><h3>See an app made this way</h3><p>Aielia is an assistant built from the same parts. It asks before it sends email, changes files or runs commands.</p><a class="btn" href="https://myaielia.com">Try Aielia ↗</a></div><div class="cell option clickable"><h3>Learn the ideas</h3><p>Approval, undo, spending caps and outside text, explained in plain words.</p><a class="btn" href="/what-we-are-building#build">Read the explanation →</a></div><div class="cell option clickable"><h3>Follow the progress</h3><p>Work happens in the open. The roadmap lists what comes next, in order, without dates.</p><a class="btn" href="/roadmap">See the roadmap →</a></div></div>
+      <p class="fine" style="margin-top:22px;">Prefer to build now? <a class="text-link" href="/start/design">Design it yourself</a> works today, with some code.</p>
+    </div>
   </div>
 </section>
 
@@ -126,7 +151,26 @@ active_nav: home
   });
 })();
 </script>
-
+<script>
+(function(){
+  var w=document.getElementById('wizard'); if(!w) return;
+  var steps=[].slice.call(w.querySelectorAll('.wz-step')), i=0, n=steps.length;
+  var bar=document.getElementById('wz-bar'), lab=document.getElementById('wz-label'), back=document.getElementById('wz-back'), next=document.getElementById('wz-next'), fin=document.getElementById('wz-final');
+  w.classList.add('wz-on');
+  function show(k){ i=Math.max(0,Math.min(n,k));
+    steps.forEach(function(s,j){ s.hidden = j!==i; });
+    var done = i>=n;
+    fin.hidden = !done;
+    lab.textContent = done ? 'All '+n+' steps done' : 'Step '+(i+1)+' of '+n;
+    bar.style.width = (Math.min(i+1,n)/n*100)+'%';
+    back.hidden = i===0; next.hidden = done;
+    next.textContent = i===n-1 ? 'Finish →' : 'Next step →';
+    if(history.replaceState) history.replaceState(null,'', '#'+(done?'done':'step'+(i+1)));
+  }
+  back.addEventListener('click',function(){show(i-1)}); next.addEventListener('click',function(){show(i+1)});
+  var h=location.hash.match(/step(\d+)/); show(h?+h[1]-1:(location.hash==='#done'?n:0));
+})();
+</script>
 <script src="/assets/site-nav.js"></script>
 </body>
 </html>
