@@ -168,3 +168,40 @@ figure{margin:0}
 .shot{margin-top:40px}
 .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#0b0a10}
 .shot figcaption{margin-top:10px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-3)}
+
+/* platform positioning: status labels, lanes, approval illustration, tables */
+.st{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;border:1px solid var(--line);white-space:nowrap;vertical-align:middle;line-height:1.5}
+.st::before{content:"";display:inline-block;width:7px;height:7px;margin-right:6px;border-radius:50%;background:currentColor;vertical-align:baseline}
+.st-ok{background:var(--green-tint);color:var(--green);border-color:oklch(.72 .09 148)}
+.st-alpha{background:oklch(.95 .05 80);color:oklch(.42 .1 70);border-color:oklch(.8 .09 80)}
+.st-alpha::before{border-radius:0;transform:rotate(45deg) scale(.85)}
+.st-dev{background:var(--paper);color:var(--accent-ink);border-color:var(--accent)}
+.st-dev::before{background:transparent;border:1.5px solid currentColor;width:6px;height:6px}
+.st-soon{background:var(--bg-2);color:var(--ink-2);border-style:dashed}
+.st-soon::before{background:transparent;border:1.5px dashed currentColor;width:6px;height:6px}
+.lane-top{margin-bottom:10px}
+.lane-links{margin-top:14px}
+.status-line{font-size:13.5px;color:var(--ink-2);line-height:2}
+.fine{font-size:13.5px;color:var(--ink-3)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.plain-list{margin:0 0 14px;padding-left:20px;color:var(--ink-2);font-size:16px}
+.plain-list li{margin:0 0 6px}
+.legend{margin:0 0 20px;font-size:13.5px;color:var(--ink-2);line-height:2.2}
+.table-wrap{overflow-x:auto;margin:8px 0 28px}
+.plain-table{border-collapse:collapse;width:100%;font-size:15px;background:var(--paper);border:1px solid var(--line)}
+.plain-table th{text-align:left;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);padding:10px 14px;border-bottom:1px solid var(--line);background:var(--bg-2)}
+.plain-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2)}
+.plain-table td:first-child{color:var(--ink);min-width:200px}
+.plain-table tr:last-child td{border-bottom:0}
+.ask-card{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;max-width:460px}
+.ask-head{padding:12px 18px;border-bottom:1px solid var(--line);background:var(--bg-2);font-weight:500;font-size:15px}
+.ask-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:oklch(.62 .15 75);margin-right:8px}
+.ask-body{padding:16px 18px 18px}
+.ask-line{font-size:15px;color:var(--ink-2);margin:0 0 8px}
+.ask-line b{color:var(--ink);font-weight:500}
+.ask-warn{color:oklch(.42 .1 70)}
+.ask-actions{display:flex;gap:10px;margin-top:16px}
+.ask-btn{display:inline-block;padding:8px 18px;border:1px solid var(--line);border-radius:6px;font-size:14px;color:var(--ink)}
+.ask-yes{background:var(--accent-ink);border-color:var(--accent-ink);color:#fff}
+.ask-card figcaption{padding:10px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
+@media (max-width:760px){.cell-grid.cols-2{grid-template-columns:1fr}}

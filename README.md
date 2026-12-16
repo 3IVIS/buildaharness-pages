@@ -1,8 +1,10 @@
 # Build A Harness
 
-Developer-facing static site for **Build A Harness** — the open-source visual canvas and
-runtime for AI agent harnesses (11 layers, FlowSpec, four framework adapters), plus the
-architecture, comparison, evaluation and observatory pages. Apache 2.0.
+Static site for **Build A Harness**: build AI apps you can trust. It describes what exists today
+(open-source parts, a generator, a flow canvas, three Aielia apps) and what is still coming (the
+Studio, the `bah` command line, safety levels, import, hosting), with one status label on every
+capability. It also holds the developer guide, the architecture, comparison and evaluation pages and
+the observatory indexes. Apache 2.0.
 
 **Live site:** https://buildaharness.com
 **Product repository:** https://github.com/3IVIS/buildaharness
@@ -11,16 +13,23 @@ architecture, comparison, evaluation and observatory pages. Apache 2.0.
 > `/try` browser build) lives in its own repo and is served at https://myaielia.com.
 > `/personal-assistant` and `/try` here are redirect stubs to it.
 
+## Pages to keep in step
+
+Every capability carries one label: **Available today**, **Alpha**, **In development** or **Coming**. Nothing that is not built
+gets a screenshot or an install command. `today-vs-coming.html` is the single inventory: when something ships, change its row
+there first, then the front page, `roadmap.html`, `what-we-are-building.html` and `llms.txt`. Counts (parts, node types,
+services) come from the product repo's `docs/stats.md` and `parts.json`, not from memory.
+
 ## What the product ships today
 
 - **Aielia**, the reference assistant — `npx @buildaharness/aielia`, or the
   hosted browser build at https://myaielia.com/try (see the note above)
-- Visual canvas with 27 node types (14 execution + 13 harness)
+- Visual canvas with 29 node types (16 execution + 13 harness)
 - FlowSpec v1.0.0 — open, portable JSON format
 - 4 framework adapters: LangGraph, CrewAI, Mastra, Microsoft Agent Framework
 - Langfuse observability across all 4 runtimes
 - HITL pause/resume, REST/MCP/A2A deployment
-- 12 services, single `docker compose up`
+- 13 services, single `docker compose up`
 
 ## Supported runtimes
 
