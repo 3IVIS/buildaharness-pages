@@ -152,87 +152,39 @@ active_nav: home
 <section class="hero page-hero">
   <div class="wrap">
     <h1>Build AI apps<br><em>you can trust.</em></h1>
-    <p class="hero-sub">Say what you want. Decide what it may do. See how it behaves.</p>
-    <div class="cta-row">
-      <a class="btn" href="#what">How it works ↓</a>
-      <a class="btn btn-ghost" href="/build">I’m a developer →</a>
-    </div>
+    <p class="hero-sub">Apps that ask before they act, and that you control. Choose how you want to start.</p>
   </div>
 </section>
 
-<section class="section" id="what">
+<section class="section" id="options">
   <div class="wrap">
-    <div class="split">
-      <div>
-        <div class="section-eyebrow">THE IDEA</div>
-        <h2 style="font-size:32px;">An AI app that <em>asks before it acts.</em></h2>
-        <p>An AI app can do real things for you: send an email, change a file, spend money.</p>
-        <p>You should decide which of those it may do on its own, and which it must ask you about first. Anything that cannot be undone should wait for your yes.</p>
-        <p>That is what we help you build.</p>
+    <div class="cell-grid cols-3 options">
+      <div class="cell option">
+        <div class="lane-top"><span class="st st-soon">Coming</span></div>
+        <h2>Build</h2>
+        <p class="opt-sub">Describe what you want.</p>
+        <p>Tell us what the app should do in your own words. We show you how it works, you decide what it may do on its own, and you try it before you rely on it.</p>
+        <p class="opt-for">For anyone. No code.</p>
+        <a class="btn" href="/what-we-are-building#build">Learn how building works →</a>
       </div>
-      <figure class="ask-card" aria-label="Illustration of an approval step">
-        <div class="ask-head"><span class="ask-dot"></span> Needs your approval</div>
-        <div class="ask-body">
-          <div class="ask-line"><b>Wants to:</b> send an email</div>
-          <div class="ask-line"><b>To:</b> a.example@example.com</div>
-          <div class="ask-line"><b>Message:</b> “Hello, I can make Thursday.”</div>
-          <div class="ask-line ask-warn">This cannot be undone once sent.</div>
-          <div class="ask-actions"><span class="ask-btn ask-yes">Send</span><span class="ask-btn">Don’t send</span></div>
-        </div>
-        <figcaption>An example of the approval step. The content is made up.</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="section alt" id="steps">
-  <div class="wrap">
-    <div class="section-eyebrow">THREE STEPS</div>
-    <h2>How you build one.</h2>
-    <div class="cell-grid cols-3">
-      <div class="cell">
-        <h3>1. Say what you want</h3>
-        <p>Describe the app in your own words, or design it yourself.</p>
-        <p class="status-line"><span class="st st-soon">Coming</span></p>
+      <div class="cell option">
+        <div class="lane-top"><span class="st st-ok">Available today</span></div>
+        <h2>Design</h2>
+        <p class="opt-sub">Choose the steps yourself.</p>
+        <p>Pick the steps, tools and limits, using a canvas or code. Use ready-made parts for approval, undo and spending limits, and generate a working project.</p>
+        <p class="opt-for">For developers.</p>
+        <a class="btn" href="/build">Start with the guide →</a>
       </div>
-      <div class="cell">
-        <h3>2. Decide what it may do</h3>
-        <p>Choose what it does alone, what it asks first, and how much it may spend.</p>
-        <p class="status-line"><span class="st st-soon">Coming</span></p>
-      </div>
-      <div class="cell">
-        <h3>3. See how it behaves</h3>
-        <p>Try it on realistic examples before you rely on it.</p>
-        <p class="status-line"><span class="st st-soon">Coming</span></p>
+      <div class="cell option">
+        <div class="lane-top"><span class="st st-soon">Coming</span></div>
+        <h2>Import</h2>
+        <p class="opt-sub">Bring an agent you already have.</p>
+        <p>Put approval, a spending cap and undo in front of an agent you built somewhere else.</p>
+        <p class="opt-for">For developers.</p>
+        <a class="btn btn-ghost" href="/what-we-are-building#import">See the plan →</a>
       </div>
     </div>
-    <p class="fine" style="margin-top:20px;">We are still building the place where you do this. Developers can already do these steps with code. <a class="text-link" href="/what-we-are-building">Read what we are building</a>.</p>
-  </div>
-</section>
-
-<section class="section" id="today">
-  <div class="wrap">
-    <div class="section-eyebrow">TRY IT TODAY</div>
-    <h2>See an app made this way.</h2>
-    <p class="section-lede"><b>Aielia</b> is an assistant built from the same parts. It asks before it sends email, changes files or runs commands. It is free and open source, and you use your own model key.</p>
-    <p><span class="st st-ok">Available today</span></p>
-    <div class="cta-row"><a class="btn" href="https://myaielia.com">Try Aielia ↗</a></div>
-  </div>
-</section>
-
-<section class="section alt" id="devs">
-  <div class="wrap">
-    <div class="section-eyebrow">FOR DEVELOPERS</div>
-    <h2>Use the parts <em>in your own code.</em></h2>
-    <p class="section-lede">Open-source TypeScript parts for approval, undo and spending limits, a generator and a canvas. All available today, as a public alpha.</p>
-    <button type="button" class="install-line js-copy-cmd" data-copy="npm install @buildaharness/runtime"><span class="prompt">$</span><span>npm install @buildaharness/runtime</span></button>
-    <p class="home-more"><a class="text-link" href="/build">Build one in five steps →</a> &nbsp; <a class="text-link" href="/libraries">Libraries →</a> &nbsp; <a class="text-link" href="/canvas">Canvas →</a></p>
-  </div>
-</section>
-
-<section class="section" id="more">
-  <div class="wrap">
-    <p class="fine">Every item on this site is labelled <span class="st st-ok">Available today</span> <span class="st st-alpha">Alpha</span> <span class="st st-dev">In development</span> or <span class="st st-soon">Coming</span>. <a class="text-link" href="/today-vs-coming">See the full list</a> · <a class="text-link" href="/roadmap">Roadmap</a></p>
+    <p class="fine opt-note">Build and Import are still being built. Design works today. Not sure where to start? Try <a class="text-link" href="https://myaielia.com">Aielia</a>, an app already made this way. <a class="text-link" href="/today-vs-coming">What exists today</a></p>
   </div>
 </section>
 
