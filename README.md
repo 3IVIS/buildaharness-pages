@@ -3,7 +3,7 @@
 Static site for **Build A Harness**: build AI apps you can trust. It describes what exists today
 (open-source parts, a generator, a flow canvas, three Aielia apps), what runs in alpha from the
 product repository (the Studio in the browser, the `bah` command line, safety levels, the gateway) and what is still
-coming (accounts, a map view, hosting), with one status label on every
+coming (accounts, the canvas joined to an app's design, hosting), with one status label on every
 capability. The three `/start/*` pages are walkthroughs where the reader does each step; their
 commands were run from a fresh clone, so re-run them when the product's setup changes. It also holds the developer guide, the architecture, comparison and evaluation pages and
 the observatory indexes. Apache 2.0.

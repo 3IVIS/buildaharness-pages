@@ -97,53 +97,63 @@ active_nav: home
 <section class="section" id="wizard">
   <div class="wrap wz-wide">
     <div class="note-box wz-before"><b>How this works.</b> The real Studio opens beside the steps and runs in your browser. There is nothing to install and no account. It is an early alpha. Steps marked <span class="wz-tag">No key needed</span> cost nothing; steps marked <span class="wz-tag wz-tag-key">Uses your model key</span> need your own key from Anthropic, OpenAI, OpenRouter or DeepSeek (you pay that provider; the key stays in the tab).</div>
-    <div class="wz-top"><span id="wz-label">7 steps</span><div class="wz-track"><div id="wz-bar" class="wz-fill" style="width:0"></div></div></div>
+    <div class="wz-top"><span id="wz-label">8 steps</span><div class="wz-track"><div id="wz-bar" class="wz-fill" style="width:0"></div></div></div>
     <div class="wz-layout" id="wz-layout">
       <div class="wz-left">
         <div class="wz-steps">
-      <div class="wz-step" id="step1" data-pane="studio" data-studio="#run" data-cap="Run an app · Document Intelligence">
+      <div class="wz-step" id="step1" data-pane="studio" data-studio="#run/doc-triage" data-cap="Ready-made apps · Document Intelligence">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
         <h2><span class="wz-num">1</span> Read an app’s promises</h2>
         
-        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>In the Studio, click <b>Document Intelligence</b>.</li><li>Read <b>It asks you first</b> and <b>What could go wrong</b>.</li></ol></div>
+        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>In the Studio, <b>Document Intelligence</b> is already open (or click <b>Open</b> on its card).</li><li>Read <b>It asks you first</b> and <b>What could go wrong</b>.</li></ol></div>
         <div class="wz-see"><div class="wz-h">You should see</div><p>Under <b>It asks you first</b>: <b>move</b> and <b>undo</b>. Under <b>What could go wrong</b>, each step: whether it changes something, whether it can be put back, whether it asks first, and how it fails.</p></div>
         <div class="wz-learn"><div class="wz-h">What just happened</div><p>All of this is read from each part’s own description, not written by hand for the page. That is the idea behind the parts: each one says what it does, so a design can be checked and explained.</p></div>
         
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step2" data-pane="studio" data-studio="#run" data-cap="Run an app · Support Triage">
+      <div class="wz-step" id="step2" data-pane="studio" data-studio="#run/support-triage" data-cap="Ready-made apps · Support Triage">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
         <h2><span class="wz-num">2</span> Run its cases in the tab</h2>
         
-        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>Click <b>Support Triage</b>.</li><li>Under <b>Cases</b>, click <b>Run all cases (5)</b>.</li></ol></div>
+        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>Click <b>Open</b> on the <b>Support Triage</b> card.</li><li>Under <b>Cases</b>, click <b>Run all cases (5)</b>.</li></ol></div>
         <div class="wz-see"><div class="wz-h">You should see</div><p><b>All 5 cases pass.</b></p></div>
         <div class="wz-learn"><div class="wz-h">What just happened</div><p>The design is compiled in the tab and run in a sandboxed worker with no network and a time limit, with a scripted model. Designs with hand-written code are refused in the tab. The sandbox is a guard, not a proof of containment.</p></div>
         
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step3" data-pane="studio" data-studio="#run" data-cap="Run an app · Project">
+      <div class="wz-step" id="step3" data-pane="studio" data-studio="#run/support-triage" data-cap="Ready-made apps · Project">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
         <h2><span class="wz-num">3</span> Export it, then open it in the design view</h2>
         
         <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>Click <b>Export the project (.bah)</b>.</li><li>Next to <b>Open a project</b>, choose the file you just downloaded.</li><li>Click <b>Open the design</b>.</li><li>On the right, click <b>Run the cases on this design (5)</b>.</li></ol></div>
-        <div class="wz-see"><div class="wz-h">You should see</div><p>The design view with <b>NO PROBLEMS</b>, an export check that lists <b>langgraph, crewai, mastra and microsoft_agent_framework</b>, and the five cases passing again.</p></div>
+        <div class="wz-see"><div class="wz-h">You should see</div><p>The design view, with an <b>App map</b> of the app at the top, <b>NO PROBLEMS</b>, an export check that lists <b>langgraph, crewai, mastra and microsoft_agent_framework</b>, and the five cases passing again.</p></div>
         <div class="wz-learn"><div class="wz-h">What just happened</div><p>A <code>.bah</code> is one file holding the design, the cases and the settings. It never holds a key: every text file in it is scanned for key shapes, and a match refuses the whole project. <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/platform/project-format.md">The format</a>.</p></div>
         
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step4" data-pane="studio" data-studio="#design" data-cap="Design an app">
+      <div class="wz-step" id="step4" data-pane="studio" data-studio="#design" data-cap="Design">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
         <h2><span class="wz-num">4</span> Look through the parts</h2>
         
         <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>In <b>Filter parts</b> on the left, type <i>approval</i>.</li><li>Look at the other filters: try <i>undo</i> and <i>spend</i>.</li><li>In the middle, look at the design’s identity, model and settings.</li></ol></div>
         <div class="wz-see"><div class="wz-h">You should see</div><p>Only the matching parts are listed, each marked as a step, a helper or wiring. The checker keeps showing <b>NO PROBLEMS</b> while the design holds together.</p></div>
-        <div class="wz-learn"><div class="wz-h">What just happened</div><p>The design is made of these parts, and the checker tells you at once if it no longer holds together. The canvas is a separate tool today; joining it to this view is not built yet.</p></div>
+        <div class="wz-learn"><div class="wz-h">What just happened</div><p>The design is made of these parts, and the checker tells you at once if it no longer holds together. The canvas, in the next step, is a separate view for now; joining it to this one is not built yet.</p></div>
         
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step5" data-pane="studio" data-studio="#design" data-cap="Design an app">
+      <div class="wz-step" id="step5" data-pane="studio" data-studio="#canvas" data-cap="Design · Canvas">
+        <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
+        <h2><span class="wz-num">5</span> Open a flow on the canvas</h2>
+        
+        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>Download the sample flow below. It is a content-moderation flow that sends high-risk items to a person.</li><li>In the Studio, click <b>Open a flow file</b>, choose the file and click <b>Load flow</b>.</li><li>Click <b>Check</b>. Then drag a box to move it, or drag a box from the list on the left onto the canvas.</li><li>Click <b>Save as a file</b> to keep your version.</li></ol><div class="wz-files"><a class="btn btn-ghost wz-file" href="/start/sample-flow.json" download>Sample flow ↓</a></div></div>
+        <div class="wz-see"><div class="wz-h">You should see</div><p>A map of six boxes joined by arrows: incoming content, classify severity, route by severity, a <b>Human review</b> box for high severity, a generated response for low and medium, and the result. After <b>Check</b>: <b>No problems</b>.</p></div>
+        <div class="wz-learn"><div class="wz-h">What just happened</div><p>The canvas is the visual way to design: one box for each step, arrows for the order. The <b>Human review</b> box is where the flow stops to ask a person. It edits flows in the browser and keeps your work here; running a flow needs a server and is not part of the Studio. It is <b>not yet joined</b> to an app’s design: changing a flow here does not change a design.</p></div>
+        
+        <label class="wz-check"><input type="checkbox"> I did this</label>
+      </div>
+      <div class="wz-step" id="step6" data-pane="studio" data-studio="#design" data-cap="Design">
         <div class="wz-chip"><span class="st st-ok">Available today</span> <span class="wz-tag">No key needed</span></div>
-        <h2><span class="wz-num">5</span> Generate real code from a design</h2>
+        <h2><span class="wz-num">6</span> Generate real code from a design</h2>
         
         <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>Follow the generator guide: write a design file, run the generator and get a standalone TypeScript project.</li><li>Run its tests.</li></ol></div>
         <div class="wz-see"><div class="wz-h">You should see</div><p>A project you can read, with its own tests, that runs on a scripted model with no network and no key.</p></div>
@@ -151,9 +161,9 @@ active_nav: home
         
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step6" data-pane="studio" data-studio="#run" data-cap="Run an app · Project">
+      <div class="wz-step" id="step7" data-pane="studio" data-studio="#run/support-triage" data-cap="Ready-made apps · Project">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
-        <h2><span class="wz-num">6</span> Take it to your own machine with bah</h2>
+        <h2><span class="wz-num">7</span> Take it to your own machine with bah</h2>
         
         <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>The same project runs from a terminal with the <code>bah</code> program: inspect it, run its cases, change its safety level, compare versions, and measure it with a real model.</li><li>It is not published yet, so for now it is built from the repository. Open the box below for the commands, and run them in a terminal.</li></ol></div>
         
@@ -161,9 +171,9 @@ active_nav: home
         <details class="wz-dev"><summary>Show the commands</summary><ol class="wz-list"><li>Get the code and build it.<div class="wz-cmds"><button type="button" class="install-line js-copy-cmd" data-copy="git clone https://github.com/3IVIS/buildaharness"><span class="prompt">$</span><span>git clone https://github.com/3IVIS/buildaharness</span></button><button type="button" class="install-line js-copy-cmd" data-copy="cd buildaharness"><span class="prompt">$</span><span>cd buildaharness</span></button><button type="button" class="install-line js-copy-cmd" data-copy="npm install"><span class="prompt">$</span><span>npm install</span></button><button type="button" class="install-line js-copy-cmd" data-copy="npm run build -w spec &amp;&amp; npm run build:harness &amp;&amp; npm run build:runtime &amp;&amp; npm run build:app-node &amp;&amp; npm run build -w packages/nodes &amp;&amp; npm run build -w packages/app-generator &amp;&amp; npm run build -w packages/project &amp;&amp; npm run build -w packages/bah"><span class="prompt">$</span><span>npm run build -w spec &amp;&amp; npm run build:harness &amp;&amp; npm run build:runtime &amp;&amp; npm run build:app-node &amp;&amp; npm run build -w packages/nodes &amp;&amp; npm run build -w packages/app-generator &amp;&amp; npm run build -w packages/project &amp;&amp; npm run build -w packages/bah</span></button></div></li><li>Make a shortcut called <code>bah</code> for this terminal and check your machine. You should see a list of <b>ok</b> lines.<div class="wz-cmds"><button type="button" class="install-line js-copy-cmd" data-copy="alias bah=&quot;node $(pwd)/packages/bah/dist/src/cli.js&quot;"><span class="prompt">$</span><span>alias bah=&quot;node $(pwd)/packages/bah/dist/src/cli.js&quot;</span></button><button type="button" class="install-line js-copy-cmd" data-copy="bah doctor"><span class="prompt">$</span><span>bah doctor</span></button></div></li><li>Look inside the project you exported, then run its cases. You should see <b>Cases: 5</b> and <b>All 5 cases pass.</b><div class="wz-cmds"><button type="button" class="install-line js-copy-cmd" data-copy="bah inspect ~/Downloads/support-triage.bah"><span class="prompt">$</span><span>bah inspect ~/Downloads/support-triage.bah</span></button><button type="button" class="install-line js-copy-cmd" data-copy="bah test ~/Downloads/support-triage.bah"><span class="prompt">$</span><span>bah test ~/Downloads/support-triage.bah</span></button></div></li><li>Unpack it, change <code>"safetyLevel": "ask_big"</code> to <code>"ask_first"</code> in <code>my-triage/project.json</code>, pack it and compare. You should see <b>5 cases: 0 newly failing, 0 newly passing, 5 unchanged</b>.<div class="wz-cmds"><button type="button" class="install-line js-copy-cmd" data-copy="bah unpack ~/Downloads/support-triage.bah my-triage"><span class="prompt">$</span><span>bah unpack ~/Downloads/support-triage.bah my-triage</span></button><button type="button" class="install-line js-copy-cmd" data-copy="bah pack my-triage --out stricter.bah"><span class="prompt">$</span><span>bah pack my-triage --out stricter.bah</span></button><button type="button" class="install-line js-copy-cmd" data-copy="bah compare ~/Downloads/support-triage.bah stricter.bah"><span class="prompt">$</span><span>bah compare ~/Downloads/support-triage.bah stricter.bah</span></button></div></li><li>Optional, uses a real model and costs money (stops at your limit): run the cases several times and see how often it agrees with the recorded answers, with its uncertainty. Our first measurement was 15 runs and cost about two cents; it is a small sample, not a reliability figure.<div class="wz-cmds"><button type="button" class="install-line js-copy-cmd" data-copy="bah measure ~/Downloads/support-triage.bah --runs 3 --max-cost 0.50"><span class="prompt">$</span><span>bah measure ~/Downloads/support-triage.bah --runs 3 --max-cost 0.50</span></button></div></li></ol></details>
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step7" data-pane="studio">
+      <div class="wz-step" id="step8" data-pane="studio">
         <div class="wz-chip"><span class="st st-soon">Coming</span></div>
-        <h2><span class="wz-num">7</span> Run it always on</h2>
+        <h2><span class="wz-num">8</span> Run it always on</h2>
         <p class="wz-wip">This step is being built, so there is nothing to do yet. Here is what it will be.</p>
         <div class="wz-do"><p>Run the app on a schedule or while your computer is off, with managed secrets.</p></div>
         <div class="wz-learn"><div class="wz-h">What to know</div><p>This is a hosted runtime. It will be the first paid part, and there is no price or date yet. Today you run the project yourself.</p></div>

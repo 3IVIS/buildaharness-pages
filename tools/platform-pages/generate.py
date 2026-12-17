@@ -276,7 +276,7 @@ wwab = f"""
       </div>
       <div>
         <p>Describe an app in your own words, or pick a small template. Read what it can do, what it asks first and what leaves your machine. Choose how careful it is. Try it in your browser with your own model key, and take the project with you as one file.</p>
-        <p>You can open it now at <a class="text-link" href="/studio/">buildaharness.com/studio</a>: there is no account and nothing to install, and it is an early alpha. The key is kept only for the tab. Seeing the app as a map on a canvas inside the Studio is not built yet. <a class="text-link" href="/studio/about">What the Studio can do today</a>.</p>
+        <p>You can open it now at <a class="text-link" href="/studio/">buildaharness.com/studio</a>: there is no account and nothing to install, and it is an early alpha. The key is kept only for the tab. The canvas is in the Studio too (under Design), but it does not yet show your app as a map. <a class="text-link" href="/studio/about">What the Studio can do today</a>.</p>
       </div>
     </div>
   </div>
@@ -432,7 +432,9 @@ T = [
  ('Gateway for an existing agent','Import entry point: <code>bah gateway</code>','Alpha','Approval, a spending limit, a call limit and an audit file in front of tool calls, over HTTP or in front of an MCP server. Tried with one agent (Claude Code). It governs only calls routed through it.'),
  ('<a class="text-link" href="/telemetry">Usage counts</a>','Optional counters, kept on your device','Alpha','Off unless you tick a box in the Studio. Nothing is sent anywhere. Sending counts to us is not built.'),
  ('<a class="text-link" href="/keys">Key handling</a>','Session only in the browser; environment in <code>bah</code>','Alpha','No remember-on-this-device option, no keychain, no proxy option yet.'),
- ('See your app as a map in the Studio','The canvas inside the Studio','Coming','Not built. The canvas is a separate tool today.'),
+ ('The canvas in the Studio','Open, edit, check and save flows in the browser','Alpha','Under Design, then Canvas. No account and no server; your work is kept in this browser and you save flows as files. It is not yet joined to an app’s design, and running a flow needs a server and is not part of it.'),
+ ('App map in the design view','Each action drawn as boxes, with the controls where they act','Alpha','Shows where an app reads, asks a model and waits for your approval, and its spending cap. Click a box for the controls that act there.'),
+ ('The canvas joined to an app’s design','Edit the map on the canvas','Coming','Not built. The canvas and the design are separate views today.'),
  ('Template gallery','Starting apps in the Studio','Coming','Three templates ship in the Studio. There is no gallery.'),
  ('Talk to a chat app in the Studio','A chat view for chat-style apps','Coming','Not built. Chat apps’ cases run, but you cannot talk to one in the Studio.'),
  ('Import an agent from its code or description','Beyond the gateway','Coming','Not built. The gateway governs tool calls only.'),
@@ -674,15 +676,15 @@ def before_box(extra=''):
 
 # ----------------------------------------------------------------------------- BUILD
 build_steps = [
- dict(title='Meet a finished app first', status='Alpha', key=False, studio='#run', cap='Run an app · Document Intelligence',
-  do=['In the Studio on the right, click <b>Document Intelligence</b> (it is the first app at the top).', 'Read <b>What this app does</b>. Find the lists called <b>It can</b>, <b>It asks you first</b>, <b>What leaves this machine</b> and <b>It never</b>.'],
+ dict(title='Meet a finished app first', status='Alpha', key=False, studio='#run/doc-triage', cap='Ready-made apps · Document Intelligence',
+  do=['In the Studio on the right, <b>Document Intelligence</b> is already open (or click <b>Open</b> on its card at the top).', 'Read <b>What this app does</b>. Find the lists called <b>It can</b>, <b>It asks you first</b>, <b>What leaves this machine</b> and <b>It never</b>.'],
   see='Under <b>It asks you first</b>: <b>move</b> and <b>undo</b>, the two actions that change your files. Under <b>It never</b>: change a file without showing you first, and spend more than the cap you set.',
   learn='Before an app does anything, it tells you what it can do, what it will ask you about, and what leaves your machine. The things it asks about are exactly the things that change something. Reading is free; changing waits for your yes.'),
- dict(title='Run its tests, with no key', status='Alpha', key=False, studio='#run', cap='Run an app · Support Triage',
-  do=['Click <b>Support Triage</b> at the top of the Studio.', 'Scroll down to <b>Cases</b> and click <b>Run all cases (5)</b>.'],
+ dict(title='Run its tests, with no key', status='Alpha', key=False, studio='#run/support-triage', cap='Ready-made apps · Support Triage',
+  do=['At the top of the Studio, click <b>Open</b> on the <b>Support Triage</b> card.', 'Scroll down to <b>Cases</b> and click <b>Run all cases (5)</b>.'],
   see='<b>All 5 cases pass</b>, with a line for each case, such as <i>passes: 02-empty-folder.json</i>.',
   learn='A case is a short, scripted run of the app with a <b>pretend model</b>, so it costs nothing and needs no key. It checks that the app does what its design says. It cannot tell you whether a real model gives good answers. That comes later.'),
- dict(title='Say what you want', status='Alpha', key=True, studio='#build', cap='Describe an app',
+ dict(title='Say what you want', status='Alpha', key=True, studio='#build', cap='Build · Describe an app',
   note='<b>This step calls a model with your key</b>, up to three calls for one draft. Your key is kept in the Studio tab until you close it and is sent only to the provider you pick.',
   do=['In the Studio, choose your provider, paste your key and click <b>Use for this tab</b>.', 'Under <b>What should it do?</b> type something concrete, for example: <i>Read the support emails in a folder and tell me which are urgent, with a one-line reason.</i>', 'Click <b>Draft a design</b>.'],
   see='A draft design with a plain-language summary: what the app can do, what it asks you first, and what leaves your machine. If the model had to leave a part out, it lists it. Nothing has been applied or run.',
@@ -691,22 +693,23 @@ build_steps = [
   do=['Under the draft, open the <b>Safety level</b> menu and try each of the three levels.', 'Pick <b>Ask only when it’s risky</b> and read what it shows.'],
   see='For each level, a line that says <b>This level changes the draft like this:</b> and the changes. The risky level lists what you give up and will not go on until you tick <b>I understand and choose this</b>.',
   learn='“Ask me first”, “Ask for big things” (the default) and “Ask only when it’s risky” move limits the app already has: its spending cap, whether small changes happen without asking, how long what it sends is held. <a class="text-link" href="/safety">The exact values</a>.'),
- dict(title='Open it and read the parts', status='Alpha', key=True, studio='#build', cap='Describe an app → Design an app',
+ dict(title='Open it and read the parts', status='Alpha', key=True, studio='#build', cap='Build → Design',
   do=['Click <b>Open in the design view to review and edit</b>.', 'Read the list of parts on the left and the box on the right.', 'Optional: click <b>Suggest 3 cases</b> to have a model propose test scenarios. You keep or drop each one.'],
   see='Your design as parts and settings, and <b>NO PROBLEMS</b> if the checker is happy (or its messages if not). An export check lists the four frameworks it could be compiled to.',
   learn='This is the app laid out as what it is made of. A case you keep records what the app does today. It will catch a later change. It does not prove today’s behaviour is right. Only you can say that.'),
- dict(title='Run it, and approve what it changes', status='Alpha', key=True, studio='#run', cap='Run an app · Support Triage',
+ dict(title='Run it, and approve what it changes', status='Alpha', key=True, studio='#run/support-triage', cap='Ready-made apps · Support Triage',
   note='<b>This step uses your key.</b> The Studio stops at the spending cap you set (the default is $0.50). The app changes only the Studio’s copy of your files, never a folder on your computer.',
-  do=['Click <b>Support Triage</b>.', 'Paste your key under <b>Model</b> and click <b>Use for this tab</b>. Check the <b>Spending cap</b>.', 'Under <b>Documents</b>, add a few <code>.txt</code> files, for example short pretend customer emails.', 'Under <b>Run</b>, click <b>check</b>.'],
+  do=['Click <b>Open</b> on the <b>Support Triage</b> card.', 'Paste your key under <b>Model</b> and click <b>Use for this tab</b>. Check the <b>Spending cap</b>.', 'Under <b>Documents</b>, add a few <code>.txt</code> files, for example short pretend customer emails.', 'Under <b>Run</b>, click <b>check</b>.'],
   see='The app reads your files, calls the model, and shows the result with a trace of what happened, how much it spent against your cap, and any question it asks you first. Where it asks, it shows exactly what it would change and waits for yes or no.',
   learn='The “ask first” list you read in step 1 is not a promise on a web page. It is how the app behaves. The Studio also keeps the trace, so you can check afterwards what happened and what it cost.'),
- dict(title='Keep it', status='Alpha', key=False, studio='#run', cap='Run an app · Project',
+ dict(title='Keep it', status='Alpha', key=False, studio='#run/support-triage', cap='Ready-made apps · Project',
   do=['Scroll to <b>Project</b> and click <b>Export the project (.bah)</b>.', 'Optional: click <b>Keep this project here</b> to keep it in this browser.'],
   see='A file named like <b>support-triage.bah</b> in your downloads folder.',
   learn='A project is the app’s design and its test cases in one file. It holds your provider and cap, never your key and never your documents, so it is safe to send to someone. It opens in the Studio and with the <code>bah</code> program on a computer.'),
- dict(title='See your app as a map', status='Coming',
-  do='Open the app on the <b>canvas</b>: a map of boxes and arrows, one box for each step. You read it, and click a box to change it if you want.',
-  learn='The canvas is not something you have to work in. It is a map of the app, so you can see how it is put together and where it stops to ask you. Today the canvas is a separate tool, and the Studio’s design view shows the same app as a list of parts. Joining them is being built.'),
+ dict(title='See your app as a map', status='Alpha', key=False, studio='#run/support-triage', cap='Ready-made apps → Design · App map',
+  do=['Click <b>Open</b> on the <b>Support Triage</b> card, scroll to <b>Project</b> and click <b>Open the design</b>.', 'Look at the <b>App map</b> at the top of the design view. Click one of the boxes.'],
+  see='One row for each thing the app can do, drawn as boxes: <b>Start</b>, the steps, <b>Finish</b>. Marks on the boxes say <b>Reads folder</b>, <b>Asks a model</b> or <b>Waits for your approval</b>, and above the rows: the <b>Spending cap</b> and the <b>Model providers</b>. Clicking a box opens <b>About this step</b>, with the controls that act there.',
+  learn='This is the app as a map: where it reads, where it asks a model, and where it stops to ask you, with the safety controls drawn where they act. It is a first version in the design view. The flow canvas (under Design, then Canvas) is separate and is not yet joined to it.'),
 ]
 path_page('build','Alpha','Build an app <em>by describing it.</em>',
  'Describe what you want, decide what the app may do on its own, and try it. You click through a real Studio beside these steps, and each step shows you something about how a trustworthy AI app works.',
@@ -721,27 +724,32 @@ path_page('build','Alpha','Build an app <em>by describing it.</em>',
 
 # ----------------------------------------------------------------------------- DESIGN
 design_steps = [
- dict(title='Read an app’s promises', status='Alpha', key=False, studio='#run', cap='Run an app · Document Intelligence',
-  do=['In the Studio, click <b>Document Intelligence</b>.', 'Read <b>It asks you first</b> and <b>What could go wrong</b>.'],
+ dict(title='Read an app’s promises', status='Alpha', key=False, studio='#run/doc-triage', cap='Ready-made apps · Document Intelligence',
+  do=['In the Studio, <b>Document Intelligence</b> is already open (or click <b>Open</b> on its card).', 'Read <b>It asks you first</b> and <b>What could go wrong</b>.'],
   see='Under <b>It asks you first</b>: <b>move</b> and <b>undo</b>. Under <b>What could go wrong</b>, each step: whether it changes something, whether it can be put back, whether it asks first, and how it fails.',
   learn='All of this is read from each part’s own description, not written by hand for the page. That is the idea behind the parts: each one says what it does, so a design can be checked and explained.'),
- dict(title='Run its cases in the tab', status='Alpha', key=False, studio='#run', cap='Run an app · Support Triage',
-  do=['Click <b>Support Triage</b>.', 'Under <b>Cases</b>, click <b>Run all cases (5)</b>.'],
+ dict(title='Run its cases in the tab', status='Alpha', key=False, studio='#run/support-triage', cap='Ready-made apps · Support Triage',
+  do=['Click <b>Open</b> on the <b>Support Triage</b> card.', 'Under <b>Cases</b>, click <b>Run all cases (5)</b>.'],
   see='<b>All 5 cases pass.</b>',
   learn='The design is compiled in the tab and run in a sandboxed worker with no network and a time limit, with a scripted model. Designs with hand-written code are refused in the tab. The sandbox is a guard, not a proof of containment.'),
- dict(title='Export it, then open it in the design view', status='Alpha', key=False, studio='#run', cap='Run an app · Project',
+ dict(title='Export it, then open it in the design view', status='Alpha', key=False, studio='#run/support-triage', cap='Ready-made apps · Project',
   do=['Click <b>Export the project (.bah)</b>.', 'Next to <b>Open a project</b>, choose the file you just downloaded.', 'Click <b>Open the design</b>.', 'On the right, click <b>Run the cases on this design (5)</b>.'],
-  see='The design view with <b>NO PROBLEMS</b>, an export check that lists <b>langgraph, crewai, mastra and microsoft_agent_framework</b>, and the five cases passing again.',
+  see='The design view, with an <b>App map</b> of the app at the top, <b>NO PROBLEMS</b>, an export check that lists <b>langgraph, crewai, mastra and microsoft_agent_framework</b>, and the five cases passing again.',
   learn='A <code>.bah</code> is one file holding the design, the cases and the settings. It never holds a key: every text file in it is scanned for key shapes, and a match refuses the whole project. <a class="text-link" href="'+REPO+'/blob/main/docs/platform/project-format.md">The format</a>.'),
- dict(title='Look through the parts', status='Alpha', key=False, studio='#design', cap='Design an app',
+ dict(title='Look through the parts', status='Alpha', key=False, studio='#design', cap='Design',
   do=['In <b>Filter parts</b> on the left, type <i>approval</i>.', 'Look at the other filters: try <i>undo</i> and <i>spend</i>.', 'In the middle, look at the design’s identity, model and settings.'],
   see='Only the matching parts are listed, each marked as a step, a helper or wiring. The checker keeps showing <b>NO PROBLEMS</b> while the design holds together.',
-  learn='The design is made of these parts, and the checker tells you at once if it no longer holds together. The canvas is a separate tool today; joining it to this view is not built yet.'),
- dict(title='Generate real code from a design', status='Available today', key=False, pane='studio', studio='#design', cap='Design an app',
+  learn='The design is made of these parts, and the checker tells you at once if it no longer holds together. The canvas, in the next step, is a separate view for now; joining it to this one is not built yet.'),
+ dict(title='Open a flow on the canvas', status='Alpha', key=False, studio='#canvas', cap='Design · Canvas',
+  do=['Download the sample flow below. It is a content-moderation flow that sends high-risk items to a person.', 'In the Studio, click <b>Open a flow file</b>, choose the file and click <b>Load flow</b>.', 'Click <b>Check</b>. Then drag a box to move it, or drag a box from the list on the left onto the canvas.', 'Click <b>Save as a file</b> to keep your version.'],
+  files=[('Sample flow','/start/sample-flow.json')],
+  see='A map of six boxes joined by arrows: incoming content, classify severity, route by severity, a <b>Human review</b> box for high severity, a generated response for low and medium, and the result. After <b>Check</b>: <b>No problems</b>.',
+  learn='The canvas is the visual way to design: one box for each step, arrows for the order. The <b>Human review</b> box is where the flow stops to ask a person. It edits flows in the browser and keeps your work here; running a flow needs a server and is not part of the Studio. It is <b>not yet joined</b> to an app’s design: changing a flow here does not change a design.'),
+ dict(title='Generate real code from a design', status='Available today', key=False, pane='studio', studio='#design', cap='Design',
   do=['Follow the generator guide: write a design file, run the generator and get a standalone TypeScript project.', 'Run its tests.'],
   see='A project you can read, with its own tests, that runs on a scripted model with no network and no key.',
   learn='The generated project is plain code that you own. These packages are a public alpha (0.x), so pin a version: a minor release can change behaviour. <a class="text-link" href="/build#generate">Open the generator guide →</a>'),
- dict(title='Take it to your own machine with bah', status='Alpha', key=False, studio='#run', cap='Run an app · Project',
+ dict(title='Take it to your own machine with bah', status='Alpha', key=False, studio='#run/support-triage', cap='Ready-made apps · Project',
   do=['The same project runs from a terminal with the <code>bah</code> program: inspect it, run its cases, change its safety level, compare versions, and measure it with a real model.', 'It is not published yet, so for now it is built from the repository. Open the box below for the commands, and run them in a terminal.'],
   dev_title='Show the commands', 
   dev=[('Get the code and build it.', GET+[BUILD]), ('Make a shortcut called <code>bah</code> for this terminal and check your machine. You should see a list of <b>ok</b> lines.', [ALIAS, 'bah doctor']), ('Look inside the project you exported, then run its cases. You should see <b>Cases: 5</b> and <b>All 5 cases pass.</b>', ['bah inspect ~/Downloads/support-triage.bah', 'bah test ~/Downloads/support-triage.bah']), ('Unpack it, change <code>"safetyLevel": "ask_big"</code> to <code>"ask_first"</code> in <code>my-triage/project.json</code>, pack it and compare. You should see <b>5 cases: 0 newly failing, 0 newly passing, 5 unchanged</b>.', ['bah unpack ~/Downloads/support-triage.bah my-triage', 'bah pack my-triage --out stricter.bah', 'bah compare ~/Downloads/support-triage.bah stricter.bah']), ('Optional, uses a real model and costs money (stops at your limit): run the cases several times and see how often it agrees with the recorded answers, with its uncertainty. Our first measurement was 15 runs and cost about two cents; it is a small sample, not a reliability figure.', ['bah measure ~/Downloads/support-triage.bah --runs 3 --max-cost 0.50'])],
@@ -863,7 +871,7 @@ info_page('studio/about.html','THE STUDIO · ALPHA','The <em>Studio.</em>',
     <h2>What it <em>cannot do yet.</em></h2>
     <ul class="plain-list">
       <li><b>No accounts, sharing or sync.</b> Projects live in your browser and in <code>.bah</code> files.</li>
-      <li><b>No map view.</b> The canvas is a separate tool; the Studio shows an app as a list of parts. {st("Coming")}</li>
+      <li><b>The canvas is not joined to the app’s design.</b> The design view has an app map, and the canvas edits flows, but changing one does not change the other. Running a flow needs a server and is not part of the Studio. {st("Coming")}</li>
       <li><b>No chat view.</b> Chat-style apps’ cases run, but you cannot talk to one in the Studio, so there are no chat templates. {st("Coming")}</li>
       <li><b>Hand-written steps do not run in the tab.</b> The sandbox is a guard, not a proof of containment.</li>
       <li><b>Not tried by hand in Safari</b>, and only Anthropic’s path has been tried live. OpenAI, OpenRouter and DeepSeek are built and tested with fake clients only.</li>
