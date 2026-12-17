@@ -1,7 +1,16 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <script>if(!location.hash)location.replace(location.pathname+'#run')</script>
+    <script>
+/* hosted Studio: the older canvas workspace needs a sign-in and is not part of this build, so keep every view inside the Studio */
+(function(){
+  var OK=/^#(run(\/.*)?|build|design|compare|audit)$/;
+  function guard(){ if(!OK.test(location.hash)) location.replace(location.pathname+'#run'); }
+  guard(); addEventListener('hashchange',guard);
+  function hide(){ [].forEach.call(document.querySelectorAll('a[href="#"]'),function(a){a.hidden=true;a.style.display='none'}); }
+  new MutationObserver(hide).observe(document.documentElement,{childList:true,subtree:true}); hide();
+})();
+</script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>buildaharness</title>

@@ -23,11 +23,11 @@ node scripts/build-templates.mjs
 # the in-tab compiler needs the vendored library modules and esbuild.wasm
 node scripts/build-vendor.mjs
 npx vite build --base /studio/ --outDir "$PAGES/studio" --emptyOutDir
-# a bare /studio/ would open the older workspace sign-in; open the Studio instead
+# the older canvas workspace (sign-in) is not part of this build: open the Studio, and hide links that lead to it
 python3 - "$PAGES/studio/index.html" <<'PY'
 import sys
 p=sys.argv[1]; s=open(p).read()
-tag="<script>if(!location.hash)location.replace(location.pathname+'#run')</script>"
+tag='<script>\n/* hosted Studio: the older canvas workspace needs a sign-in and is not part of this build, so keep every view inside the Studio */\n(function(){\n  var OK=/^#(run(\\/.*)?|build|design|compare|audit)$/;\n  function guard(){ if(!OK.test(location.hash)) location.replace(location.pathname+\'#run\'); }\n  guard(); addEventListener(\'hashchange\',guard);\n  function hide(){ [].forEach.call(document.querySelectorAll(\'a[href="#"]\'),function(a){a.hidden=true;a.style.display=\'none\'}); }\n  new MutationObserver(hide).observe(document.documentElement,{childList:true,subtree:true}); hide();\n})();\n</script>'
 assert '<head>' in s
 open(p,'w').write(s.replace('<head>','<head>\n    '+tag,1))
 PY
