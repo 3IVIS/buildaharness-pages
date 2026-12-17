@@ -1,9 +1,11 @@
 # Build A Harness
 
 Static site for **Build A Harness**: build AI apps you can trust. It describes what exists today
-(open-source parts, a generator, a flow canvas, three Aielia apps) and what is still coming (the
-Studio, the `bah` command line, safety levels, import, hosting), with one status label on every
-capability. It also holds the developer guide, the architecture, comparison and evaluation pages and
+(open-source parts, a generator, a flow canvas, three Aielia apps), what runs in alpha from the
+product repository (the Studio, the `bah` command line, safety levels, the gateway) and what is still
+coming (a hosted Studio, accounts, a map view, hosting), with one status label on every
+capability. The three `/start/*` pages are walkthroughs where the reader does each step; their
+commands were run from a fresh clone, so re-run them when the product's setup changes. It also holds the developer guide, the architecture, comparison and evaluation pages and
 the observatory indexes. Apache 2.0.
 
 **Live site:** https://buildaharness.com
@@ -30,7 +32,9 @@ See `today-vs-coming.html` for the full list with status. In short, available to
 - **FlowSpec**, the open JSON format for flows.
 - **Aielia** Chat (available), Write (alpha) and Email (in development), built from the parts.
 
-Not built yet: the Studio, the `bah` command line, safety-level settings, import of existing agents, a hosted runtime.
+In alpha, run from the product repository (not released): the **Studio**, **`bah`** (inspect, test, run, compare, measure, pack, gateway), `.bah` project files and the three **safety levels**. Source of truth: `docs/platform/README.md` in the product repo.
+
+Not built yet: a hosted Studio and accounts, the canvas inside the Studio, a chat view, importing an agent from its code, an installer for `bah`, a hosted runtime.
 
 ## Supported runtimes
 
