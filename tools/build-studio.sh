@@ -31,5 +31,7 @@ tag='<script>\n/* hosted Studio: the older canvas workspace needs a sign-in and 
 assert '<head>' in s
 open(p,'w').write(s.replace('<head>','<head>\n    '+tag,1))
 PY
+# the build empties studio/, which also holds the generated About page: write it again
+python3 "$PAGES/tools/platform-pages/generate.py"
 printf 'Built from https://github.com/3IVIS/buildaharness at %s on %s\n' "$(git rev-parse --short HEAD)" "$(date -u +%F)" > "$PAGES/studio/BUILD.txt"
 echo "Studio written to $PAGES/studio"

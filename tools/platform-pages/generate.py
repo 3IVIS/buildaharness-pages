@@ -750,7 +750,7 @@ design_steps = [
   see='A project you can read, with its own tests, that runs on a scripted model with no network and no key.',
   learn='The generated project is plain code that you own. These packages are a public alpha (0.x), so pin a version: a minor release can change behaviour. <a class="text-link" href="/build#generate">Open the generator guide →</a>'),
  dict(title='Take it to your own machine with bah', status='Alpha', key=False, studio='#run/support-triage', cap='Ready-made apps · Project',
-  do=['The same project runs from a terminal with the <code>bah</code> program: inspect it, run its cases, change its safety level, compare versions, and measure it with a real model.', 'It is not published yet, so for now it is built from the repository. Open the box below for the commands, and run them in a terminal.'],
+  do=['The same project runs from a terminal with the <code>bah</code> program: inspect it, run its cases, change its safety level, compare versions, and measure it with a real model.', 'It is not published yet, so for now it is built from the repository (<a class="text-link" href="/install-bah">an installer is coming</a>). Open the box below for the commands, and run them in a terminal.'],
   dev_title='Show the commands', 
   dev=[('Get the code and build it.', GET+[BUILD]), ('Make a shortcut called <code>bah</code> for this terminal and check your machine. You should see a list of <b>ok</b> lines.', [ALIAS, 'bah doctor']), ('Look inside the project you exported, then run its cases. You should see <b>Cases: 5</b> and <b>All 5 cases pass.</b>', ['bah inspect ~/Downloads/support-triage.bah', 'bah test ~/Downloads/support-triage.bah']), ('Unpack it, change <code>"safetyLevel": "ask_big"</code> to <code>"ask_first"</code> in <code>my-triage/project.json</code>, pack it and compare. You should see <b>5 cases: 0 newly failing, 0 newly passing, 5 unchanged</b>.', ['bah unpack ~/Downloads/support-triage.bah my-triage', 'bah pack my-triage --out stricter.bah', 'bah compare ~/Downloads/support-triage.bah stricter.bah']), ('Optional, uses a real model and costs money (stops at your limit): run the cases several times and see how often it agrees with the recorded answers, with its uncertainty. Our first measurement was 15 runs and cost about two cents; it is a small sample, not a reliability figure.', ['bah measure ~/Downloads/support-triage.bah --runs 3 --max-cost 0.50'])],
   see='', 
@@ -942,3 +942,47 @@ info_page('keys.html','SECURITY AND KEYS · ALPHA','Your model key, <em>and wher
   </div>
 </section>""",
  'How the Build A Harness Studio and bah handle your model key today: held for the tab only in the Studio, read from the environment in bah, never inside a project. Alpha.','keys')
+
+# ============================================================ install bah (coming soon until a release exists)
+# Flip to True only when the Buildaharness session says the first release is out (bah/install.sh and bah/latest.json exist).
+# Those two files are published by the product repo's workflows: do not create or edit them here.
+BAH_RELEASED = False
+_cmd_block = install('curl -fsSL https://buildaharness.com/bah/install.sh | sh') if BAH_RELEASED else '<p class="fine"><b>The install command will appear here when the first release is out.</b> Until then there is nothing to install: <code class="inline-code">bah</code> can only be built from the repository (see the Design walkthrough).</p>'
+info_page('install-bah.html','BAH · '+('INSTALL ON A MAC' if BAH_RELEASED else 'COMING SOON'),'Install <em>bah</em> on a Mac.',
+ 'The program that runs your projects on your own computer.',
+ (st('Alpha') if BAH_RELEASED else st('Coming'))+(' It installs with one command.' if BAH_RELEASED else ' There is no installer yet. This page says what it will be, so you know what to expect.'),
+ f"""
+<section class="section" id="install">
+  <div class="wrap">
+    <div class="section-eyebrow">ONE COMMAND</div>
+    <h2>What the install <em>will do.</em></h2>
+    {_cmd_block}
+    <ul class="plain-list">
+      <li><b>Where it goes.</b> It puts <code class="inline-code">bah</code> in <code class="inline-code">~/.local/bin/bah</code>.</li>
+      <li><b>Checked before it runs.</b> The script reads a small file that says which version is current, and checks the download against its published sha256 fingerprint. It never overwrites a file that is not <code class="inline-code">bah</code> unless you add <code class="inline-code">--force</code>.</li>
+      <li><b>Afterwards.</b> <code class="inline-code">bah doctor</code> checks your machine. <code class="inline-code">bah update</code> updates it.</li>
+    </ul>
+    <div class="note-box"><b>Macs only for now.</b> Apple silicon and Intel. There is no Linux or Windows program yet. The program is not signed, so macOS will warn the first time you open it. Right-click it and choose Open, or run <code class="inline-code">xattr -d com.apple.quarantine ~/.local/bin/bah</code>. We will say here when it is signed.</div>
+  </div>
+</section>
+<section class="section alt" id="commands">
+  <div class="wrap">
+    <div class="section-eyebrow">WHAT IT DOES</div>
+    <h2>The commands, <em>in plain words.</em></h2>
+    <div class="table-wrap"><table class="plain-table">
+      <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+      <tbody>{rows([
+       ('<code>bah inspect</code>','Says what a project is, what it asks first and where it can run. Runs nothing.'),
+       ('<code>bah test</code>','Runs a project’s cases with a pretend model: no key, no network.'),
+       ('<code>bah run</code>','Runs the app on your own folders. Your key comes from your environment and approvals are asked in the terminal.'),
+       ('<code>bah compare</code>','Runs the first project’s cases on two versions and says which a change breaks or fixes.'),
+       ('<code>bah measure</code>','Runs the cases several times with a real model and reports how often it agrees with the recorded answers, with its uncertainty.'),
+       ('<code>bah pack</code> and <code>bah unpack</code>','Turn a project folder into one <code>.bah</code> file, and back.'),
+       ('<code>bah gateway</code>','Puts approval, a spending limit and an audit record in front of an agent you already have.'),
+       ('<code>bah doctor</code> and <code>bah update</code>','Check the machine, and update <code>bah</code>.'),
+      ])}</tbody>
+    </table></div>
+    <p>The full guide: <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/platform/bah.md">docs/platform/bah.md</a>. To try the same project without installing anything, <a class="text-link" href="/studio/">open the Studio</a>.</p>
+  </div>
+</section>""",
+ 'How to install bah, the Build A Harness command-line program for your own machine, on a Mac. Coming soon: there is no release yet.','install-bah')
