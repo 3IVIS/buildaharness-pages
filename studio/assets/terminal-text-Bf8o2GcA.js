@@ -1,0 +1,1 @@
+const e=/\u001b\][^\u0007\u001b]*(?:\u0007|\u001b\\)?|\u001b\[[0-?]*[ -/]*[@-~]|\u001b[@-Z\\-_]|\u001b/g,n=/[\u0000-\u0008\u000b-\u001f\u007f-\u009f\u061c\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g;function r(u){return u.replace(e,"").replace(n,"")}function t(u){return r(u).replace(/[\n\t\u2028\u2029]+/g," ")}export{t as o};

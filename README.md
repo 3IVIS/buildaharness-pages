@@ -2,8 +2,8 @@
 
 Static site for **Build A Harness**: build AI apps you can trust. It describes what exists today
 (open-source parts, a generator, a flow canvas, three Aielia apps), what runs in alpha from the
-product repository (the Studio, the `bah` command line, safety levels, the gateway) and what is still
-coming (a hosted Studio, accounts, a map view, hosting), with one status label on every
+product repository (the Studio in the browser, the `bah` command line, safety levels, the gateway) and what is still
+coming (accounts, a map view, hosting), with one status label on every
 capability. The three `/start/*` pages are walkthroughs where the reader does each step; their
 commands were run from a fresh clone, so re-run them when the product's setup changes. It also holds the developer guide, the architecture, comparison and evaluation pages and
 the observatory indexes. Apache 2.0.
@@ -24,6 +24,8 @@ services) come from the product repo's `docs/stats.md` and `parts.json`, not fro
 
 ## Generated pages
 
+`studio/` is the built Studio (a static app from the product repo), not hand-written. Rebuild it with `tools/build-studio.sh` whenever the Studio changes, review `git diff --stat studio/`, and commit. The wizards in `/start/*` embed it in a frame.
+
 The front page, `/start/*`, roadmap, today-vs-coming, what-we-are-building, studio, safety, telemetry and keys are generated: edit `tools/platform-pages/generate.py` and run it (see `tools/platform-pages/README.md`).
 
 ## What exists today
@@ -36,9 +38,9 @@ See `today-vs-coming.html` for the full list with status. In short, available to
 - **FlowSpec**, the open JSON format for flows.
 - **Aielia** Chat (available), Write (alpha) and Email (in development), built from the parts.
 
-In alpha, run from the product repository (not released): the **Studio**, **`bah`** (inspect, test, run, compare, measure, pack, gateway), `.bah` project files and the three **safety levels**. Source of truth: `docs/platform/README.md` in the product repo.
+In alpha: the **Studio** (served from `studio/`, built by `tools/build-studio.sh`; open at /studio/) and, run from the product repository (not released), **`bah`** (inspect, test, run, compare, measure, pack, gateway), `.bah` project files and the three **safety levels**. Source of truth: `docs/platform/README.md` in the product repo.
 
-Not built yet: a hosted Studio and accounts, the canvas inside the Studio, a chat view, importing an agent from its code, an installer for `bah`, a hosted runtime.
+Not built yet: accounts, sharing and sync, the canvas inside the Studio, a chat view, importing an agent from its code, an installer for `bah`, a hosted runtime.
 
 ## Supported runtimes
 

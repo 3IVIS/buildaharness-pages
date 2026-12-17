@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Builds the Studio from the product repo into studio/ so it is served at https://buildaharness.com/studio/
+# Usage: tools/build-studio.sh [path-to-product-repo]   (default: a fresh clone in a temp folder)
+# Then review `git diff --stat studio/` and commit. studio/ is generated: do not edit it by hand.
+set -euo pipefail
+PAGES="$(cd "$(dirname "$0")/.." && pwd)"
+REPO="${1:-}"
+if [ -z "$REPO" ]; then
+  REPO="$(mktemp -d)/buildaharness"
+  git clone --depth 1 https://github.com/3IVIS/buildaharness "$REPO"
+fi
+cd "$REPO"
+npm install --no-audit --no-fund
+# the starting apps are generated from the packages, so build those first (same list CI uses for bah)
+npm run build -w spec
+npm run build:harness
+npm run build:runtime
+npm run build:app-node
+npm run build -w packages/nodes
+npm run build -w packages/app-generator
+npm run build -w packages/project
+node scripts/build-templates.mjs
+# the in-tab compiler needs the vendored library modules and esbuild.wasm
+node scripts/build-vendor.mjs
+npx vite build --base /studio/ --outDir "$PAGES/studio" --emptyOutDir
+# a bare /studio/ would open the older workspace sign-in; open the Studio instead
+python3 - "$PAGES/studio/index.html" <<'PY'
+import sys
+p=sys.argv[1]; s=open(p).read()
+tag="<script>if(!location.hash)location.replace(location.pathname+'#run')</script>"
+assert '<head>' in s
+open(p,'w').write(s.replace('<head>','<head>\n    '+tag,1))
+PY
+printf 'Built from https://github.com/3IVIS/buildaharness at %s on %s\n' "$(git rev-parse --short HEAD)" "$(date -u +%F)" > "$PAGES/studio/BUILD.txt"
+echo "Studio written to $PAGES/studio"

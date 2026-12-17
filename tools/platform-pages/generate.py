@@ -4,7 +4,7 @@ Run from anywhere:  python3 tools/platform-pages/generate.py
 
 It WRITES (overwrites) these pages, so edit the text here, not in the HTML:
   index.html, what-we-are-building.html, roadmap.html, today-vs-coming.html,
-  studio.html, safety.html, telemetry.html, keys.html, start/build.html,
+  studio/about.html, safety.html, telemetry.html, keys.html, start/build.html,
   start/design.html, start/import.html
 The consent/analytics head block is copied from build.html. Steps in the /start walkthroughs
 must be re-run from a fresh clone of the product repo whenever its setup or the Studio changes.
@@ -108,13 +108,13 @@ JSONLD = """<script type="application/ld+json">
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "AI app libraries",
       "operatingSystem": "Node.js, browsers; the canvas runs locally with Docker",
-      "releaseNotes": "Public alpha: open-source TypeScript parts on npm, a generator, a flow canvas and three apps built from them. The Studio and the bah command line run from the repository and are not released; the hosted runtime does not exist yet.",
+      "releaseNotes": "Public alpha: open-source TypeScript parts on npm, a generator, a flow canvas and three apps built from them. The Studio opens in the browser at buildaharness.com/studio (alpha); the bah command line runs from the repository and is not released; the hosted runtime does not exist yet.",
       "image": "https://buildaharness.com/og-image.png",
       "url": "https://buildaharness.com/",
       "downloadUrl": "https://github.com/3IVIS/buildaharness",
       "programmingLanguage": ["TypeScript"],
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
-      "description": "Build AI apps you can trust: describe what you want, decide what it may do, and see how it behaves. Today: open-source parts for approval, undo, spending caps and untrusted-content handling, an app generator, a flow canvas, an alpha Studio you run from the repository, and the Aielia apps.",
+      "description": "Build AI apps you can trust: describe what you want, decide what it may do, and see how it behaves. Today: open-source parts for approval, undo, spending caps and untrusted-content handling, an app generator, a flow canvas, an alpha Studio that runs in your browser, and the Aielia apps.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "author": { "@id": "https://buildaharness.com/#org" },
       "isAccessibleForFree": true
@@ -207,7 +207,7 @@ home_body = f"""
         <a class="btn" href="/start/import">Start with Import →</a>
       </div>
     </div>
-    <p class="fine opt-note">Each path is a short walkthrough where you do each step. Build and Import are in alpha and run on your own computer for now; a hosted version is being built. <a class="text-link" href="/today-vs-coming">What exists today</a></p>
+    <p class="fine opt-note">Each path is a walkthrough where you do each step, with the live Studio beside the instructions. Build and Import are in alpha. <a class="text-link" href="/today-vs-coming">What exists today</a></p>
   </div>
 </section>
 
@@ -239,7 +239,7 @@ wwab = f"""
     <div class="eyebrow">THE DIRECTION · PARTLY BUILT</div>
     <h1>What we are <em>building.</em></h1>
     <p class="hero-sub">One place where anyone can make an AI app they can trust, and developers can go as deep as they like.</p>
-    <p class="lede">Each place below has one label. <b>Available today</b> and <b>Alpha</b> can be used now; <b>Coming</b> cannot. The Studio and <code class="inline-code">bah</code> run from the open-source repository on your own computer and are not released or hosted yet. There are no dates.</p>
+    <p class="lede">Each place below has one label. <b>Available today</b> and <b>Alpha</b> can be used now; <b>Coming</b> cannot. The Studio runs in your browser, and <code class="inline-code">bah</code> runs from the open-source repository; neither is a finished product. There are no dates.</p>
   </div>
 </section>
 
@@ -276,7 +276,7 @@ wwab = f"""
       </div>
       <div>
         <p>Describe an app in your own words, or pick a small template. Read what it can do, what it asks first and what leaves your machine. Choose how careful it is. Try it in your browser with your own model key, and take the project with you as one file.</p>
-        <p>Today you start it from the repository with a few commands. There is no account and no hosted version. The key is kept only for the tab. Seeing the app as a map on a canvas inside the Studio is not built yet. <a class="text-link" href="/studio">What the Studio can do today</a>.</p>
+        <p>You can open it now at <a class="text-link" href="/studio/">buildaharness.com/studio</a>: there is no account and nothing to install, and it is an early alpha. The key is kept only for the tab. Seeing the app as a map on a canvas inside the Studio is not built yet. <a class="text-link" href="/studio/about">What the Studio can do today</a>.</p>
       </div>
     </div>
   </div>
@@ -344,7 +344,7 @@ wwab = f"""
   <div class="wrap">
     <div class="section-eyebrow">OPEN AND PAID</div>
     <h2>What is open, <em>and what costs money.</em></h2>
-    <p class="section-lede">The libraries, the Studio and the local runtime are open source. Today “open” means the existing Apache 2.0 repository, where the Studio and <code class="inline-code">bah</code> live. The licence for what is released later is not yet decided. You always pay your own model provider, and we do not sell model calls.</p>
+    <p class="section-lede">The libraries, the Studio and the local runtime are open source. Today “open” means the existing Apache 2.0 repository, where the code for the Studio and <code class="inline-code">bah</code> lives. The licence for what is released later is not yet decided. You always pay your own model provider, and we do not sell model calls.</p>
     <p class="section-lede">What we plan to charge for first is a hosted runtime, for apps that must keep running while your computer is off, with scheduling and managed secrets. Team features come after that, then governance for larger organisations. There is no hosted product, no price and no date. Anything that runs on your machine and is open stays open.</p>
   </div>
 </section>
@@ -378,7 +378,7 @@ page('what-we-are-building.html',
 steps = [
  ('Libraries, generator, exporter, canvas','Add approval, undo and spending caps; generate an app from a design file; compile flows to four frameworks.','Available today','public alpha, 0.x'),
  ('Aielia Chat, Write, Email','Use an assistant that asks before it acts.',None,'Chat available, Write alpha, Email in development'),
- ('1. The Studio and portable projects','Pick a template, add a key, run it in the browser, see what it did, export the project as one file.','Alpha','runs from the repository, not hosted or released'),
+ ('1. The Studio and portable projects','Pick a template, add a key, run it in the browser, see what it did, export the project as one file.','Alpha','open it in your browser; early alpha'),
  ('2. The program for your machine','Run the same project on your own files, from the command line.','Alpha','bah runs from the repository; no installer or desktop app yet'),
  ('3. Guided building','Describe an app in your own words; choose a safety level; see what it will and will not do on its own.','Alpha','in the Studio; chat apps cannot be talked to there yet'),
  ('4. Seeing how it behaves','Test cases, compare two versions, run them with a real model and read how uncertain the result is.','Alpha','small samples only'),
@@ -395,7 +395,7 @@ roadmap = f"""
     <div class="eyebrow">NO DATES · IN ORDER</div>
     <h1>The <em>roadmap.</em></h1>
     <p class="hero-sub">What is available, what is in alpha, and what comes next.</p>
-    <p class="lede">We do not give dates. Steps 1 to 5 can be tried today by running the repository on your own computer. A step is finished when a person can use it without that, not when it is announced. The order can change, and this page changes with it.</p>
+    <p class="lede">We do not give dates. Steps 1, 3 and most of 4 can be tried in your browser today; steps 2 and 5 run from the repository on your own computer. A step is finished when it is released and easy to use, not when it is announced. The order can change, and this page changes with it.</p>
   </div>
 </section>
 <section class="section" id="steps">
@@ -423,7 +423,7 @@ T = [
  ('Aielia Chat','CLI, browser build, desktop app','Available today','Version 0.3.15 on npm; desktop 0.1.14. Desktop installers are not signed.'),
  ('Aielia Write','Browser and desktop','Alpha',''),
  ('Aielia Email','Desktop app','In development','Not available. No timing is promised.'),
- ('<a class="text-link" href="/studio">The Studio</a>','Describe, design, run, compare and export a project in the browser','Alpha','Runs from the repository (<code>npm run dev</code>); not released, not hosted, no accounts. Three templates. Chat apps cannot be talked to in it yet. Tried in Chromium, Firefox and WebKit by script; not hands-on in Safari.'),
+ ('<a class="text-link" href="/studio/">The Studio</a>','Describe, design, run, compare and export a project in the browser','Alpha','Open it at <a class="text-link" href="/studio/">buildaharness.com/studio</a>. It runs in your browser tab, with no account and nothing to install, and is an early alpha. Three templates. Chat apps cannot be talked to in it yet. Tried in Chromium, Firefox and WebKit by script; not hands-on in Safari.'),
  ('Describe an app','Build entry point, in the Studio','Alpha','A model drafts a design from your words, a checker vets it, and nothing is applied until you say so. Needs your own model key.'),
  ('<code class="inline-code">bah</code>','Inspect, test, run, compare, measure, pack and gateway','Alpha','Runs from the repository. Not published: no installer, no update check, no desktop app, no keychain (it reads keys from the environment).'),
  ('Project file (.bah)','One portable project, a folder or a single file','Alpha','Holds the design, cases and settings, never a key or your documents. Opens in the Studio and in <code>bah</code>. See <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/platform/project-format.md">the format</a>.'),
@@ -436,7 +436,7 @@ T = [
  ('Template gallery','Starting apps in the Studio','Coming','Three templates ship in the Studio. There is no gallery.'),
  ('Talk to a chat app in the Studio','A chat view for chat-style apps','Coming','Not built. Chat apps’ cases run, but you cannot talk to one in the Studio.'),
  ('Import an agent from its code or description','Beyond the gateway','Coming','Not built. The gateway governs tool calls only.'),
- ('A hosted Studio, accounts, sharing','Use it without running anything','Coming','Not built. The Studio stays account-free for now.'),
+ ('Accounts, sharing and sync','Beyond one browser','Coming','Not built. The Studio stays account-free for now.'),
  ('Hosted runtime and teams','Always-on apps, scheduling, managed secrets','Coming','Not built. It will be the first paid part. No price, no date.'),
 ]
 rows=''
@@ -448,7 +448,7 @@ tvc = f"""
     <div class="eyebrow">CHECKED 17 DECEMBER 2026</div>
     <h1>Today <em>vs coming.</em></h1>
     <p class="hero-sub">What works now, and what does not exist yet.</p>
-    <p class="lede">One label for each item. Alpha means it runs, from the open-source repository, and is not released. If it says Coming, it is not built, and nothing on this site shows a screenshot or a command for it.</p>
+    <p class="lede">One label for each item. Alpha means it runs and you can try it, but it is early and rough. The Studio opens in your browser; the rest run from the open-source repository. If it says Coming, it is not built, and nothing on this site shows a screenshot or a command for it.</p>
   </div>
 </section>
 <section class="section" id="inventory">
@@ -463,75 +463,171 @@ tvc = f"""
 </section>
 """
 page('today-vs-coming.html','Today vs coming | Build A Harness',
-     'What exists today: libraries, generator, exporter, canvas and the Aielia apps are available; the Studio, bah, safety levels, comparing and the gateway run in alpha from the repository; hosting, accounts and a map view are still coming.',
+     'What exists today: libraries, generator, exporter, canvas and the Aielia apps are available; the Studio (in your browser), bah, safety levels, comparing and the gateway run in alpha; accounts, a map view and hosting are still coming.',
      'https://buildaharness.com/today-vs-coming','status',tvc)
 
 
 # ============================================================ guided paths (do-it wizards)
 import os
 os.makedirs(SITE+'start', exist_ok=True)
-WZ_JS = """<script>
+os.makedirs(SITE+'start', exist_ok=True)
+WZ_JS = r"""<script>
 (function(){
   var w=document.getElementById('wizard'); if(!w) return;
   var steps=[].slice.call(w.querySelectorAll('.wz-step')), i=0, n=steps.length;
   var bar=document.getElementById('wz-bar'), lab=document.getElementById('wz-label'), back=document.getElementById('wz-back'), next=document.getElementById('wz-next'), fin=document.getElementById('wz-final');
+  var frame=document.getElementById('wz-frame'), pS=document.getElementById('pane-studio'), pG=document.getElementById('pane-gw'), layout=document.getElementById('wz-layout');
   w.classList.add('wz-on');
   function doneCount(){ return w.querySelectorAll('.wz-check input:checked').length; }
+  function label(){ var c=doneCount(); lab.textContent=(i>=n ? 'All '+n+' steps' : 'Step '+(i+1)+' of '+n)+(c ? ' · '+c+' done' : ''); }
+  function pane(s){
+    if(!s){ return; }
+    var which=s.getAttribute('data-pane')||'studio', h=s.getAttribute('data-studio');
+    if(pS) pS.hidden = which!=='studio'; if(pG) pG.hidden = which!=='gw';
+    if(which==='studio' && frame && h){
+      if(!frame.getAttribute('src')) frame.setAttribute('src','/studio/'+h);
+      else { try{ frame.contentWindow.location.hash=h; }catch(e){ frame.setAttribute('src','/studio/'+h); } }
+    }
+    var cap=document.getElementById('pane-cap'); if(cap) cap.textContent=s.getAttribute('data-cap')||'';
+  }
   function show(k){ i=Math.max(0,Math.min(n,k));
     steps.forEach(function(s,j){ s.hidden = j!==i; });
-    var done = i>=n, c=doneCount();
-    fin.hidden = !done;
-    lab.textContent = (done ? 'All '+n+' steps' : 'Step '+(i+1)+' of '+n) + (c ? ' · '+c+' done' : '');
+    var done = i>=n;
+    fin.hidden = !done; if(layout) layout.hidden = done;
+    label();
     bar.style.width = (Math.min(i+1,n)/n*100)+'%';
     back.hidden = i===0; next.hidden = done;
     next.textContent = i===n-1 ? 'Finish →' : 'Next step →';
+    if(!done) pane(steps[i]);
     if(history.replaceState) history.replaceState(null,'', '#'+(done?'done':'step'+(i+1)));
     window.scrollTo(0, Math.max(0, w.getBoundingClientRect().top + window.pageYOffset - 70));
   }
   back.addEventListener('click',function(){show(i-1)}); next.addEventListener('click',function(){show(i+1)});
-  w.addEventListener('change',function(e){ if(e.target.closest('.wz-check')){ var c=doneCount(); lab.textContent = (i>=n ? 'All '+n+' steps' : 'Step '+(i+1)+' of '+n) + (c ? ' · '+c+' done' : ''); } });
-  var h=location.hash.match(/step(\\d+)/); show(h?+h[1]-1:(location.hash==='#done'?n:0));
+  w.addEventListener('change',function(e){ if(e.target.closest('.wz-check')) label(); });
+  var h=location.hash.match(/step(\d+)/); show(h?+h[1]-1:(location.hash==='#done'?n:0));
 })();
 </script>"""
 
-def cmd(c): return install(c)
+GW_JS = r"""<script>
+(function(){
+  var root=document.getElementById('gw'); if(!root) return;
+  var TOOLS=['read_file','write_file','send_email','run_shell'];
+  var sel={}, log=document.getElementById('gw-log'), totals=document.getElementById('gw-totals'), ask=document.getElementById('gw-ask');
+  var spent=0, allowed=0, denied=0, pending=null;
+  function $(id){return document.getElementById(id)}
+  TOOLS.forEach(function(t){ sel[t]=$('gw-pol-'+t); sel[t].addEventListener('change',function(){say('Rule changed: '+t+' is now “'+sel[t].value+'”.')}); $('gw-call-'+t).addEventListener('click',function(){call(t)}); });
+  ['gw-default','gw-cap','gw-cost','gw-max'].forEach(function(id){ $(id).addEventListener('change',function(){say('Rule changed.')}); });
+  $('gw-reset').addEventListener('click',function(){ spent=0;allowed=0;denied=0;pending=null;ask.hidden=true;log.textContent='';totals_();say('Counters and the audit list are cleared. Your rules stay.') });
+  function say(t){ $('gw-say').textContent=t }
+  function num(id){ var v=parseFloat($(id).value); return isFinite(v)&&v>0?v:0 }
+  function totals_(){ var cap=num('gw-cap'); totals.textContent='Calls allowed: '+allowed+' · denied: '+denied+' · assumed spend: $'+spent.toFixed(2)+(cap?' of $'+cap.toFixed(2):' (no cap)'); }
+  function row(tool,verdict,decision,reason){
+    var tr=document.createElement('tr'); var t=new Date().toLocaleTimeString();
+    [t,'demo → '+tool,verdict,decision,reason].forEach(function(x,k){var td=document.createElement('td'); td.textContent=x; if(k===3) td.className=decision==='allow'?'gw-ok':'gw-no'; tr.appendChild(td)});
+    log.insertBefore(tr,log.firstChild);
+  }
+  function finish(tool,verdict,decision,reason,cost){
+    if(decision==='allow'){ allowed++; spent+=cost; } else denied++;
+    row(tool,verdict,decision,reason); totals_();
+    say('The gateway said “'+decision+'” to '+tool+': '+reason+'.');
+  }
+  function call(tool){
+    if(pending){ say('Answer the open question first: the gateway is waiting for you.'); return; }
+    var verdict=sel[tool].value==='default'?$('gw-default').value:sel[tool].value;
+    var max=Math.floor(num('gw-max')), cost=num('gw-cost'), cap=num('gw-cap');
+    if(verdict==='deny') return finish(tool,verdict,'deny','the policy denies this tool',0);
+    if(max && allowed>=max) return finish(tool,verdict,'deny','the limit of '+max+' calls is reached',0);
+    if(cap && spent+cost>cap+1e-9) return finish(tool,verdict,'deny','this call would take the total past the cap of $'+cap.toFixed(2),0);
+    if(verdict==='allow') return finish(tool,verdict,'allow','the policy allows this tool',cost);
+    pending={tool:tool,verdict:verdict,cost:cost}; ask.hidden=false; $('gw-ask-text').textContent='The agent wants to use “'+tool+'”. The policy says to ask you.'; say('Waiting for your answer.');
+  }
+  $('gw-yes').addEventListener('click',function(){ if(!pending)return; var p=pending; pending=null; ask.hidden=true; finish(p.tool,p.verdict,'allow','you approved it',p.cost) });
+  $('gw-no').addEventListener('click',function(){ if(!pending)return; var p=pending; pending=null; ask.hidden=true; finish(p.tool,p.verdict,'deny','declined by the person',0) });
+  totals_();
+})();
+</script>"""
 
 def render_step(k, d):
     wip = d['status']=='Coming'
     chip = st(d['status'])
-    tag = ''
     if d.get('key') is True: tag = '<span class="wz-tag wz-tag-key">Uses your model key</span>'
     elif d.get('key') is False: tag = '<span class="wz-tag">No key needed</span>'
+    else: tag = ''
+    attrs = f' data-pane="{d.get("pane","studio")}"' + (f' data-studio="{d["studio"]}"' if d.get('studio') else '') + (f' data-cap="{esc(d["cap"])}"' if d.get('cap') else '')
     if wip:
         return f"""
-      <div class="wz-step" id="step{k}">
+      <div class="wz-step" id="step{k}"{attrs}>
         <div class="wz-chip">{chip}</div>
         <h2><span class="wz-num">{k}</span> {esc(d['title'])}</h2>
         <p class="wz-wip">This step is being built, so there is nothing to do yet. Here is what it will be.</p>
         <div class="wz-do"><p>{d['do']}</p></div>
         <div class="wz-learn"><div class="wz-h">What to know</div><p>{d['learn']}</p></div>
       </div>"""
-    items = ''
-    for x in d['do']:
-        if isinstance(x, tuple):
-            items += f'<li>{x[0]}<div class="wz-cmds">' + ''.join(cmd(c) for c in x[1]) + '</div></li>'
-        else:
-            items += f'<li>{x}</li>'
+    items = ''.join(f'<li>{x}</li>' for x in d['do'])
+    files = ''.join(f'<a class="btn btn-ghost wz-file" href="{h}" download>{esc(t)} ↓</a>' for t,h in d.get('files',[]))
+    dev = ''
+    if d.get('dev'):
+        parts = ''
+        for x in d['dev']:
+            if isinstance(x, tuple): parts += f'<li>{x[0]}<div class="wz-cmds">' + ''.join(install(c) for c in x[1]) + '</div></li>'
+            else: parts += f'<li>{x}</li>'
+        dev = f'<details class="wz-dev"{" open" if d.get("dev_open") else ""}><summary>{d.get("dev_title","On your own machine (for developers)")}</summary><ol class="wz-list">{parts}</ol></details>'
     note = f'<div class="wz-note">{d["note"]}</div>' if d.get('note') else ''
+    see = f'<div class="wz-see"><div class="wz-h">You should see</div><p>{d["see"]}</p></div>' if d.get('see') else ''
     return f"""
-      <div class="wz-step" id="step{k}">
+      <div class="wz-step" id="step{k}"{attrs}>
         <div class="wz-chip">{chip} {tag}</div>
         <h2><span class="wz-num">{k}</span> {esc(d['title'])}</h2>
         {note}
-        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list">{items}</ol></div>
-        <div class="wz-see"><div class="wz-h">You should see</div><p>{d['see']}</p></div>
+        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list">{items}</ol>{('<div class="wz-files">'+files+'</div>') if files else ''}</div>
+        {see}
         <div class="wz-learn"><div class="wz-h">What just happened</div><p>{d['learn']}</p></div>
+        {dev}
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>"""
 
-def path_page(slug, label, title, intro, before, steps, choices_html, aside, desc):
+GW_PANE = """
+<div id="gw" class="gw">
+  <div class="gw-head"><b>Practice gateway</b> <span class="fine">Runs in this page. It follows the rules in the <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/platform/gateway.md" target="_blank" rel="noopener">gateway guide</a>. Nothing is sent anywhere.</span></div>
+  <div class="gw-grid">
+    <div class="gw-col">
+      <div class="wz-h">1 · The rules</div>
+      <table class="gw-rules">
+        <tr><td>read_file</td><td><select id="gw-pol-read_file"><option value="default">use the default</option><option>allow</option><option>ask</option><option>deny</option></select></td></tr>
+        <tr><td>write_file</td><td><select id="gw-pol-write_file"><option value="default">use the default</option><option>allow</option><option>ask</option><option>deny</option></select></td></tr>
+        <tr><td>send_email</td><td><select id="gw-pol-send_email"><option value="default">use the default</option><option>allow</option><option>ask</option><option>deny</option></select></td></tr>
+        <tr><td>run_shell</td><td><select id="gw-pol-run_shell"><option value="default">use the default</option><option>allow</option><option>ask</option><option>deny</option></select></td></tr>
+        <tr><td><b>Default</b></td><td><select id="gw-default"><option>deny</option><option>ask</option><option>allow</option></select></td></tr>
+      </table>
+      <div class="gw-limits">
+        <label>Spending cap, $ <input id="gw-cap" type="number" min="0" step="0.1" value="1"></label>
+        <label>Assumed cost of each allowed call, $ <input id="gw-cost" type="number" min="0" step="0.05" value="0"></label>
+        <label>Most calls allowed (0 = no limit) <input id="gw-max" type="number" min="0" step="1" value="0"></label>
+      </div>
+    </div>
+    <div class="gw-col">
+      <div class="wz-h">2 · The agent asks</div>
+      <div class="gw-calls">
+        <button type="button" class="btn" id="gw-call-read_file">read_file</button>
+        <button type="button" class="btn" id="gw-call-write_file">write_file</button>
+        <button type="button" class="btn" id="gw-call-send_email">send_email</button>
+        <button type="button" class="btn" id="gw-call-run_shell">run_shell</button>
+      </div>
+      <div id="gw-ask" class="gw-ask" hidden><span id="gw-ask-text"></span> <button type="button" class="btn" id="gw-yes">Allow</button> <button type="button" class="btn btn-ghost" id="gw-no">Deny</button></div>
+      <p id="gw-say" class="gw-say" aria-live="polite">Set the rules, then press a button as if you were the agent.</p>
+      <div class="wz-h">3 · The record</div>
+      <div id="gw-totals" class="gw-totals"></div>
+      <div class="gw-table"><table><thead><tr><th>Time</th><th>Call</th><th>Rule</th><th>Decision</th><th>Reason</th></tr></thead><tbody id="gw-log"></tbody></table></div>
+      <button type="button" class="btn btn-ghost" id="gw-reset">Clear the record</button>
+    </div>
+  </div>
+</div>"""
+
+def path_page(slug, label, title, intro, before, steps, choices_html, aside, desc, gw=False):
     n = len(steps)
     st_html = ''.join(render_step(k,d) for k,d in enumerate(steps,1))
+    pane_studio = """<div id="pane-studio" class="wz-pane-in"><div class="wz-pane-bar"><span>The live Studio</span><a class="text-link" href="/studio/" target="_blank" rel="noopener">Open in its own tab ↗</a></div><iframe id="wz-frame" title="The Build A Harness Studio" loading="lazy"></iframe></div>"""
+    pane_gw = f"""<div id="pane-gw" class="wz-pane-in" hidden>{GW_PANE}</div>""" if gw else ''
     body = f"""
 <section class="hero page-hero">
   <div class="wrap">
@@ -542,12 +638,18 @@ def path_page(slug, label, title, intro, before, steps, choices_html, aside, des
   </div>
 </section>
 <section class="section" id="wizard">
-  <div class="wrap">
+  <div class="wrap wz-wide">
     {before}
     <div class="wz-top"><span id="wz-label">{n} steps</span><div class="wz-track"><div id="wz-bar" class="wz-fill" style="width:0"></div></div></div>
-    <div class="wz-steps">{st_html}
+    <div class="wz-layout" id="wz-layout">
+      <div class="wz-left">
+        <div class="wz-steps">{st_html}
+        </div>
+        <div class="wz-nav"><button type="button" id="wz-back" class="btn btn-ghost" hidden>← Back</button><button type="button" id="wz-next" class="btn">Next step →</button></div>
+        <noscript><p class="fine">This walkthrough needs JavaScript. You can still <a class="text-link" href="/studio/">open the Studio</a> and read the steps above.</p></noscript>
+      </div>
+      <div class="wz-pane"><div id="pane-cap" class="wz-cap"></div>{pane_studio}{pane_gw}</div>
     </div>
-    <div class="wz-nav"><button type="button" id="wz-back" class="btn btn-ghost" hidden>← Back</button><button type="button" id="wz-next" class="btn">Next step →</button></div>
     <div id="wz-final" class="wz-final">
       <div class="section-eyebrow">YOUR NEXT STEP</div>
       {choices_html}
@@ -556,7 +658,7 @@ def path_page(slug, label, title, intro, before, steps, choices_html, aside, des
   </div>
 </section>
 """
-    page(f'start/{slug}.html', f'{title.replace("<em>","").replace("</em>","")} | Build A Harness', desc, f'https://buildaharness.com/start/{slug}', 'home', body, extra_js=WZ_JS)
+    page(f'start/{slug}.html', f'{title.replace("<em>","").replace("</em>","")} | Build A Harness', desc, f'https://buildaharness.com/start/{slug}', 'home', body, extra_js=WZ_JS+(GW_JS if gw else ''))
 
 def choice(title, text, href, btn, lab=None):
     l = f'<div class="lane-top">{st(lab)}</div>' if lab else ''
@@ -566,165 +668,146 @@ REPO='https://github.com/3IVIS/buildaharness'
 GET = ['git clone https://github.com/3IVIS/buildaharness', 'cd buildaharness', 'npm install']
 BUILD = 'npm run build -w spec && npm run build:harness && npm run build:runtime && npm run build:app-node && npm run build -w packages/nodes && npm run build -w packages/app-generator && npm run build -w packages/project && npm run build -w packages/bah'
 ALIAS = 'alias bah="node $(pwd)/packages/bah/dist/src/cli.js"'
-STUDIO_URL = 'http://localhost:5173/#run'
 
-SETUP_BOX = lambda need_key: f"""<div class="note-box wz-before"><b>Before you start.</b> This runs on your own computer, from the open-source repository. A hosted version, where you would only open a page, is being built. You need a terminal, <b>git</b> and <b>Node.js 18 or newer</b>, and the first set-up takes a few minutes.{need_key} Steps are marked <span class="wz-tag">No key needed</span> or <span class="wz-tag wz-tag-key">Uses your model key</span>.</div>"""
-
-KEYS_TXT = ' For the steps that call a model you need your own key from Anthropic, OpenAI, OpenRouter or DeepSeek; you pay that provider directly, a draft costs a few model calls, and you set a spending cap. The other steps cost nothing.'
+def before_box(extra=''):
+    return f"""<div class="note-box wz-before"><b>How this works.</b> The real Studio opens beside the steps and runs in your browser. There is nothing to install and no account. It is an early alpha. Steps marked <span class="wz-tag">No key needed</span> cost nothing; steps marked <span class="wz-tag wz-tag-key">Uses your model key</span> need your own key from Anthropic, OpenAI, OpenRouter or DeepSeek (you pay that provider; the key stays in the tab).{extra}</div>"""
 
 # ----------------------------------------------------------------------------- BUILD
 build_steps = [
- dict(title='Get the Studio running', status='Alpha', key=False,
-  do=[('In a terminal, get the code and install it.', GET), ('Build the parts the Studio uses (one long line; copy it as it is).', [BUILD]), ('Prepare the starting apps, then start the Studio.', ['node scripts/build-templates.mjs', 'npm run dev']), 'Open the address it prints in your browser and add <code>#run</code> to the end, for example <code>'+STUDIO_URL+'</code>. If it asks you to sign in, you opened the older page; the Studio is the one with <code>#run</code>.'],
-  see='A page with a bar at the top: <b>Run an app, Describe an app, Design an app, Compare versions, Gateway audit, Flow canvas</b>. There is no account and no sign-up.',
-  learn='The Studio is a web page that runs on your computer. Nothing is uploaded when you open it. This is also why it is in alpha: a hosted version, where you would just open a link, does not exist yet.'),
- dict(title='Meet a finished app first', status='Alpha', key=False,
-  do=['Click <b>Run an app</b>, then <b>Document Intelligence</b>.', 'Read <b>What this app does</b>. Find the lists called <b>It can</b>, <b>It asks you first</b>, <b>What leaves this machine</b> and <b>It never</b>.'],
-  see='Under <b>It asks you first</b> you should see <b>move</b> and <b>undo</b>: the two actions that change your files. Under <b>It never</b>: change a file without showing you first, and spend more than the cap you set.',
+ dict(title='Meet a finished app first', status='Alpha', key=False, studio='#run', cap='Run an app · Document Intelligence',
+  do=['In the Studio on the right, click <b>Document Intelligence</b> (it is the first app at the top).', 'Read <b>What this app does</b>. Find the lists called <b>It can</b>, <b>It asks you first</b>, <b>What leaves this machine</b> and <b>It never</b>.'],
+  see='Under <b>It asks you first</b>: <b>move</b> and <b>undo</b>, the two actions that change your files. Under <b>It never</b>: change a file without showing you first, and spend more than the cap you set.',
   learn='Before an app does anything, it tells you what it can do, what it will ask you about, and what leaves your machine. The things it asks about are exactly the things that change something. Reading is free; changing waits for your yes.'),
- dict(title='Run its tests, with no key', status='Alpha', key=False,
-  do=['Click <b>Support Triage</b> at the top of the page.', 'Scroll to <b>Cases</b> and click <b>Run all cases (5)</b>.'],
+ dict(title='Run its tests, with no key', status='Alpha', key=False, studio='#run', cap='Run an app · Support Triage',
+  do=['Click <b>Support Triage</b> at the top of the Studio.', 'Scroll down to <b>Cases</b> and click <b>Run all cases (5)</b>.'],
   see='<b>All 5 cases pass</b>, with a line for each case, such as <i>passes: 02-empty-folder.json</i>.',
   learn='A case is a short, scripted run of the app with a <b>pretend model</b>, so it costs nothing and needs no key. It checks that the app does what its design says. It cannot tell you whether a real model gives good answers. That comes later.'),
- dict(title='Say what you want', status='Alpha', key=True,
-  note='<b>This step calls a model with your key</b>, up to three calls for one draft. Your key is kept in this tab until you close it, and is sent only to the provider you pick.',
-  do=['Click <b>Describe an app</b>.', 'Choose your provider, paste your key and click <b>Use for this tab</b>.', 'Under <b>What should it do?</b> type something concrete, for example: <i>Read the support emails in a folder and tell me which are urgent, with a one-line reason.</i>', 'Click <b>Draft a design</b>.'],
+ dict(title='Say what you want', status='Alpha', key=True, studio='#build', cap='Describe an app',
+  note='<b>This step calls a model with your key</b>, up to three calls for one draft. Your key is kept in the Studio tab until you close it and is sent only to the provider you pick.',
+  do=['In the Studio, choose your provider, paste your key and click <b>Use for this tab</b>.', 'Under <b>What should it do?</b> type something concrete, for example: <i>Read the support emails in a folder and tell me which are urgent, with a one-line reason.</i>', 'Click <b>Draft a design</b>.'],
   see='A draft design with a plain-language summary: what the app can do, what it asks you first, and what leaves your machine. If the model had to leave a part out, it lists it. Nothing has been applied or run.',
   learn='A model drafts the design from ready-made parts, then a checker tests it and a repair loop fixes what it can. You review the result before anything is kept. The more concrete you are about what the app reads and what it may change, the better the draft.'),
- dict(title='Decide how careful it is', status='Alpha', key=True,
-  do=['In the same view, open the <b>Safety level</b> menu and try each of the three levels.', 'Pick <b>Ask only when it’s risky</b> and read what it shows.'],
+ dict(title='Decide how careful it is', status='Alpha', key=True, studio='#build', cap='Describe an app · Safety level',
+  do=['Under the draft, open the <b>Safety level</b> menu and try each of the three levels.', 'Pick <b>Ask only when it’s risky</b> and read what it shows.'],
   see='For each level, a line that says <b>This level changes the draft like this:</b> and the changes. The risky level lists what you give up and will not go on until you tick <b>I understand and choose this</b>.',
   learn='“Ask me first”, “Ask for big things” (the default) and “Ask only when it’s risky” move limits the app already has: its spending cap, whether small changes happen without asking, how long what it sends is held. <a class="text-link" href="/safety">The exact values</a>.'),
- dict(title='Open it and read the parts', status='Alpha', key=True,
+ dict(title='Open it and read the parts', status='Alpha', key=True, studio='#build', cap='Describe an app → Design an app',
   do=['Click <b>Open in the design view to review and edit</b>.', 'Read the list of parts on the left and the box on the right.', 'Optional: click <b>Suggest 3 cases</b> to have a model propose test scenarios. You keep or drop each one.'],
   see='Your design as parts and settings, and <b>NO PROBLEMS</b> if the checker is happy (or its messages if not). An export check lists the four frameworks it could be compiled to.',
   learn='This is the app laid out as what it is made of. A case you keep records what the app does today. It will catch a later change. It does not prove today’s behaviour is right. Only you can say that.'),
- dict(title='Run it, and approve what it changes', status='Alpha', key=True,
-  note='<b>This step uses your key.</b> The Studio stops at the spending cap you set (the default is $0.50). The app changes only the Studio’s copy of your files, never your folder.',
-  do=['Click <b>Run an app</b> and pick <b>Support Triage</b>.', 'Paste your key under <b>Model</b> and click <b>Use for this tab</b>. Check the <b>Spending cap</b>.', 'Under <b>Documents</b>, add a few <code>.txt</code> files, for example short pretend customer emails.', 'Under <b>Run</b>, click <b>check</b>.'],
+ dict(title='Run it, and approve what it changes', status='Alpha', key=True, studio='#run', cap='Run an app · Support Triage',
+  note='<b>This step uses your key.</b> The Studio stops at the spending cap you set (the default is $0.50). The app changes only the Studio’s copy of your files, never a folder on your computer.',
+  do=['Click <b>Support Triage</b>.', 'Paste your key under <b>Model</b> and click <b>Use for this tab</b>. Check the <b>Spending cap</b>.', 'Under <b>Documents</b>, add a few <code>.txt</code> files, for example short pretend customer emails.', 'Under <b>Run</b>, click <b>check</b>.'],
   see='The app reads your files, calls the model, and shows the result with a trace of what happened, how much it spent against your cap, and any question it asks you first. Where it asks, it shows exactly what it would change and waits for yes or no.',
-  learn='The “ask first” list you read in step 2 is not a promise on a web page. It is how the app behaves. The Studio also keeps the trace, so you can check afterwards what happened and what it cost.'),
- dict(title='Keep it', status='Alpha', key=False,
-  do=['On the Run page, click <b>Export the project (.bah)</b>.', 'Optional: click <b>Keep this project here</b> to keep it in this browser.'],
+  learn='The “ask first” list you read in step 1 is not a promise on a web page. It is how the app behaves. The Studio also keeps the trace, so you can check afterwards what happened and what it cost.'),
+ dict(title='Keep it', status='Alpha', key=False, studio='#run', cap='Run an app · Project',
+  do=['Scroll to <b>Project</b> and click <b>Export the project (.bah)</b>.', 'Optional: click <b>Keep this project here</b> to keep it in this browser.'],
   see='A file named like <b>support-triage.bah</b> in your downloads folder.',
-  learn='A project is the app’s design and its test cases in one file. It holds your provider and cap, never your key and never your documents, so it is safe to send to someone. It opens in the Studio and with the <code>bah</code> program on your machine.'),
+  learn='A project is the app’s design and its test cases in one file. It holds your provider and cap, never your key and never your documents, so it is safe to send to someone. It opens in the Studio and with the <code>bah</code> program on a computer.'),
  dict(title='See your app as a map', status='Coming',
   do='Open the app on the <b>canvas</b>: a map of boxes and arrows, one box for each step. You read it, and click a box to change it if you want.',
-  learn='The canvas is not something you have to work in. It is a map of the app, so you can see how it is put together and where it stops to ask you. Today the canvas exists as a separate tool, and the Studio’s design view shows the same app as a list of parts. Joining them is being built.'),
+  learn='The canvas is not something you have to work in. It is a map of the app, so you can see how it is put together and where it stops to ask you. Today the canvas is a separate tool, and the Studio’s design view shows the same app as a list of parts. Joining them is being built.'),
 ]
 path_page('build','Alpha','Build an app <em>by describing it.</em>',
- 'Describe what you want, decide what the app may do on its own, and try it. You do each step yourself, and each one shows you something about how a trustworthy AI app works.',
- SETUP_BOX(KEYS_TXT), build_steps,
+ 'Describe what you want, decide what the app may do on its own, and try it. You click through a real Studio beside these steps, and each step shows you something about how a trustworthy AI app works.',
+ before_box(), build_steps,
  '<div class="cell-grid cols-3">'+
  choice('See an app made this way','Aielia is an assistant built from the same parts. It asks before it sends email, changes files or runs commands.','https://myaielia.com','Try Aielia ↗','Available today')+
- choice('Read what the Studio can do today','And what it cannot do yet, in plain words.','/studio','About the Studio →','Alpha')+
+ choice('Use the Studio on its own','Open it full size and keep going.','/studio/','Open the Studio →','Alpha')+
  choice('Choose the steps yourself','Design is for developers: a design file, the canvas, or the parts in your own code.','/start/design','Start with Design →')+
  '</div>',
- '<p class="fine" style="margin-top:22px;">Stuck, or found something wrong? <a class="text-link" href="https://github.com/3IVIS/buildaharness/discussions">Ask in Discussions</a>.</p>',
- 'Build an AI app by describing it, step by step: run the Studio, draft an app from your words, choose a safety level, run it and approve what it changes. Alpha; runs from the repository.')
+ '<p class="fine" style="margin-top:22px;">What it can and cannot do yet: <a class="text-link" href="/studio/about">About the Studio</a>. Stuck, or found something wrong? <a class="text-link" href="https://github.com/3IVIS/buildaharness/discussions">Ask in Discussions</a>.</p>',
+ 'Build an AI app by describing it, step by step, in a live Studio beside the instructions: draft an app from your words, choose a safety level, run it and approve what it changes. Alpha.')
 
 # ----------------------------------------------------------------------------- DESIGN
 design_steps = [
- dict(title='Get the code and build it', status='Alpha', key=False,
-  do=[('Clone the repository and install.', GET), ('Build the parts the Studio and <code>bah</code> use (one long line).', [BUILD]), ('Make a shortcut called <code>bah</code> for this terminal window, then check your machine.', [ALIAS, 'bah doctor'])],
-  see='A list of <b>ok</b> lines: Node.js, a writable temporary folder, the bundler, and that the runtime, generator and project libraries load. A <b>note</b> that no model key is set is fine: only the steps that call a model need one.',
-  learn='<code>bah</code> bundles a generated app and runs it against the libraries you just built, the same ones you would get from npm. The shortcut lasts only for this terminal window. It is not published or installable yet, so for now it runs from the repository.'),
- dict(title='Start the Studio and read an app’s promises', status='Alpha', key=False,
-  do=[('Prepare the starting apps, then start the Studio.', ['node scripts/build-templates.mjs','npm run dev']), 'Open the address it prints, with <code>#run</code> on the end (usually <code>'+STUDIO_URL+'</code>).', 'Open <b>Document Intelligence</b> and read <b>It asks you first</b> and <b>What could go wrong</b>.'],
-  see='Under <b>It asks you first</b>: <b>move</b> and <b>undo</b>. Under <b>What could go wrong</b>, each step, whether it changes something, whether it can be put back, whether it asks first, and how it fails.',
+ dict(title='Read an app’s promises', status='Alpha', key=False, studio='#run', cap='Run an app · Document Intelligence',
+  do=['In the Studio, click <b>Document Intelligence</b>.', 'Read <b>It asks you first</b> and <b>What could go wrong</b>.'],
+  see='Under <b>It asks you first</b>: <b>move</b> and <b>undo</b>. Under <b>What could go wrong</b>, each step: whether it changes something, whether it can be put back, whether it asks first, and how it fails.',
   learn='All of this is read from each part’s own description, not written by hand for the page. That is the idea behind the parts: each one says what it does, so a design can be checked and explained.'),
- dict(title='Run its cases in the tab', status='Alpha', key=False,
-  do=['Pick <b>Support Triage</b>.', 'Under <b>Cases</b>, click <b>Run all cases (5)</b>.'],
+ dict(title='Run its cases in the tab', status='Alpha', key=False, studio='#run', cap='Run an app · Support Triage',
+  do=['Click <b>Support Triage</b>.', 'Under <b>Cases</b>, click <b>Run all cases (5)</b>.'],
   see='<b>All 5 cases pass.</b>',
   learn='The design is compiled in the tab and run in a sandboxed worker with no network and a time limit, with a scripted model. Designs with hand-written code are refused in the tab. The sandbox is a guard, not a proof of containment.'),
- dict(title='Take the project to the terminal', status='Alpha', key=False,
-  do=['In the Studio, click <b>Export the project (.bah)</b>.', ('In the terminal, stop the Studio with Ctrl+C (you will start it again in step 7), then look inside the project.', ['bah inspect ~/Downloads/support-triage.bah'])],
-  see='What the project is: its actions (<b>check</b>, <b>emails</b>), its settings (a folder, a provider, a key, a budget of 0.5), the folders it reads, where it can run, and <b>Cases: 5</b>. <code>inspect</code> runs nothing.',
-  learn='A <code>.bah</code> is one file holding the design, the cases and the settings. It never holds a key. If it did, loading it would be refused: every text file in it is scanned for key shapes. <a class="text-link" href="'+REPO+'/blob/main/docs/platform/project-format.md">The format</a>.'),
- dict(title='Run the same cases from the terminal', status='Alpha', key=False,
-  do=[('Run the project’s cases.', ['bah test ~/Downloads/support-triage.bah'])],
-  see='<b>pass</b> for each of the five cases, then <b>All 5 cases pass.</b>',
-  learn='This is the same code the Studio’s button ran. That is the promise of the portable project: the place that runs it changes, the behaviour does not.'),
- dict(title='Change the safety level and compare', status='Alpha', key=False,
-  do=[('Unpack the project into a folder and look at its files.', ['bah unpack ~/Downloads/support-triage.bah my-triage', 'ls my-triage']), 'Open <code>my-triage/project.json</code> in an editor and change <code>"safetyLevel": "ask_big"</code> to <code>"ask_first"</code>.', ('Pack it again and compare the two versions.', ['bah pack my-triage --out stricter.bah', 'bah compare ~/Downloads/support-triage.bah stricter.bah'])],
-  see='After unpacking: folders <b>cases</b> and <b>design</b>, and <b>project.json</b> and <b>settings.json</b>. After the compare: each case as <b>pass → pass</b>, and <b>5 cases: 0 newly failing, 0 newly passing, 5 unchanged</b>.',
-  learn='A safety level is only data in the project: it moves limits the design already has. Compare runs the first project’s cases against both versions with a scripted model, so a difference is the app’s, not chance. Run it after every change, and it tells you what you broke.'),
- dict(title='Open the design file in the Studio', status='Alpha', key=False,
-  do=[('Start the Studio again.', ['npm run dev']), 'Open it in your browser (with <code>#design</code> on the end) or click <b>Design an app</b>.', 'Click <b>Open</b> and choose <code>my-triage/design/support-triage.app.json</code>.', 'Type <i>approval</i> in <b>Filter parts</b>.'],
-  see='The design’s identity, model and settings in the middle, <b>NO PROBLEMS</b> on the right, and an export check that lists <b>langgraph, crewai, mastra and microsoft_agent_framework</b>. The filter shows the approval parts.',
-  learn='The design view edits the design file. Add a part and the checker tells you at once if the design no longer holds together. The canvas is a separate tool today; joining it to this view is not built yet.'),
- dict(title='Generate real code from a design', status='Available today', key=False,
+ dict(title='Export it, then open it in the design view', status='Alpha', key=False, studio='#run', cap='Run an app · Project',
+  do=['Click <b>Export the project (.bah)</b>.', 'Next to <b>Open a project</b>, choose the file you just downloaded.', 'Click <b>Open the design</b>.', 'On the right, click <b>Run the cases on this design (5)</b>.'],
+  see='The design view with <b>NO PROBLEMS</b>, an export check that lists <b>langgraph, crewai, mastra and microsoft_agent_framework</b>, and the five cases passing again.',
+  learn='A <code>.bah</code> is one file holding the design, the cases and the settings. It never holds a key: every text file in it is scanned for key shapes, and a match refuses the whole project. <a class="text-link" href="'+REPO+'/blob/main/docs/platform/project-format.md">The format</a>.'),
+ dict(title='Look through the parts', status='Alpha', key=False, studio='#design', cap='Design an app',
+  do=['In <b>Filter parts</b> on the left, type <i>approval</i>.', 'Look at the other filters: try <i>undo</i> and <i>spend</i>.', 'In the middle, look at the design’s identity, model and settings.'],
+  see='Only the matching parts are listed, each marked as a step, a helper or wiring. The checker keeps showing <b>NO PROBLEMS</b> while the design holds together.',
+  learn='The design is made of these parts, and the checker tells you at once if it no longer holds together. The canvas is a separate tool today; joining it to this view is not built yet.'),
+ dict(title='Generate real code from a design', status='Available today', key=False, pane='studio', studio='#design', cap='Design an app',
   do=['Follow the generator guide: write a design file, run the generator and get a standalone TypeScript project.', 'Run its tests.'],
   see='A project you can read, with its own tests, that runs on a scripted model with no network and no key.',
   learn='The generated project is plain code that you own. These packages are a public alpha (0.x), so pin a version: a minor release can change behaviour. <a class="text-link" href="/build#generate">Open the generator guide →</a>'),
- dict(title='Measure it with a real model', status='Alpha', key=True,
-  note='<b>This step uses a real model and costs money.</b> It stops at the limit you set. Use your own <code>claude</code> login, or a provider key in your environment.',
-  do=[('Run the cases several times with a real model, with a cost limit.', ['bah measure ~/Downloads/support-triage.bah --runs 3 --max-cost 0.50'])],
-  see='For each case: how often the model’s decisions and outcomes matched the recorded ones and each other, with an interval, the number of calls and the cost. With three runs the interval is wide, and the report says so.',
-  learn='A scripted test shows the app runs. A measurement shows how a real model behaves on it, and a few runs show little. Our own first measurement was 15 runs on this app and cost about two cents. It is a small sample on easy cases, not a reliability figure. Other providers: add <code>--backend</code>; see <a class="text-link" href="'+REPO+'/blob/main/docs/platform/bah.md">the bah guide</a>.'),
+ dict(title='Take it to your own machine with bah', status='Alpha', key=False, studio='#run', cap='Run an app · Project',
+  do=['The same project runs from a terminal with the <code>bah</code> program: inspect it, run its cases, change its safety level, compare versions, and measure it with a real model.', 'It is not published yet, so for now it is built from the repository. Open the box below for the commands, and run them in a terminal.'],
+  dev_title='Show the commands', 
+  dev=[('Get the code and build it.', GET+[BUILD]), ('Make a shortcut called <code>bah</code> for this terminal and check your machine. You should see a list of <b>ok</b> lines.', [ALIAS, 'bah doctor']), ('Look inside the project you exported, then run its cases. You should see <b>Cases: 5</b> and <b>All 5 cases pass.</b>', ['bah inspect ~/Downloads/support-triage.bah', 'bah test ~/Downloads/support-triage.bah']), ('Unpack it, change <code>"safetyLevel": "ask_big"</code> to <code>"ask_first"</code> in <code>my-triage/project.json</code>, pack it and compare. You should see <b>5 cases: 0 newly failing, 0 newly passing, 5 unchanged</b>.', ['bah unpack ~/Downloads/support-triage.bah my-triage', 'bah pack my-triage --out stricter.bah', 'bah compare ~/Downloads/support-triage.bah stricter.bah']), ('Optional, uses a real model and costs money (stops at your limit): run the cases several times and see how often it agrees with the recorded answers, with its uncertainty. Our first measurement was 15 runs and cost about two cents; it is a small sample, not a reliability figure.', ['bah measure ~/Downloads/support-triage.bah --runs 3 --max-cost 0.50'])],
+  see='', 
+  learn='This is the same code the Studio ran: the place that runs the project changes, the behaviour does not. A safety level is only data in the project, and compare shows what a change does to the cases. <a class="text-link" href="'+REPO+'/blob/main/docs/platform/bah.md">The bah guide</a>.'),
  dict(title='Run it always on', status='Coming',
   do='Run the app on a schedule or while your computer is off, with managed secrets.',
   learn='This is a hosted runtime. It will be the first paid part, and there is no price or date yet. Today you run the project yourself.'),
 ]
 path_page('design','Available today','Design an app <em>yourself.</em>',
- 'Choose the steps, tools and limits. You open a real app, run its tests, change a safety level, compare the results and measure it. All with the real tools, on your own machine.',
- SETUP_BOX(' Only the measure step needs a model.'), design_steps,
+ 'Choose the steps, tools and limits. You open a real app in the live Studio, run its tests, export it and read how it is built. Developers get the command-line path at the end.',
+ before_box(), design_steps,
  '<div class="cell-grid cols-3">'+
  choice('Draw your flows on the canvas','The canvas is a map of your app: place the steps, connect them, and compile them to LangGraph, CrewAI, Mastra or Microsoft Agent Framework. Support is partial; the canvas shows where.','/canvas','Open the canvas guide →','Available today')+
  choice('Use the parts in your code','Install the library and add approval, undo and a spending cap to what you already have, in five steps.','/build#build-it','Build one in five steps →','Available today')+
  choice('Put limits in front of an agent','Already have an agent? Put approval, a spending limit and an audit record in front of its tool calls.','/start/import','Start with Import →','Alpha')+
  '</div>',
  '<p class="fine" style="margin-top:22px;">All of this is a public alpha: the packages are 0.x and will change. <a class="text-link" href="/libraries">All libraries</a> · <a class="text-link" href="/parts">All parts</a></p>',
- 'Design an AI app yourself: run the Studio, test and export a real project, change its safety level, compare versions and measure it with a real model. For developers; runs from the repository.')
+ 'Design an AI app yourself in a live Studio beside the instructions: run its tests, export a project, open it in the design view and read how it is built. For developers.')
 
 # ----------------------------------------------------------------------------- IMPORT
 POL = '{ "default": "deny", "tools": { "read_file": "allow" }, "capUsd": 1 }'
 POL2 = '{ "default": "deny", "tools": { "read_file": "allow" }, "capUsd": 1, "callCostUsd": { "read_file": 0.4 }, "maxCalls": 2 }'
 CALL = 'curl -s -X POST http://127.0.0.1:8123/v1/tool-calls -H "Authorization: Bearer $TOKEN" -H "content-type: application/json" -d \'{"agent":"demo","tool":"%s","input":{}}\''
 import_steps = [
- dict(title='Get bah', status='Alpha', key=False,
-  do=[('Clone the repository, install, and build the parts <code>bah</code> uses (the last line is long; copy it as it is).', GET+[BUILD]), ('Make a shortcut called <code>bah</code> for this terminal window, then check your machine.', [ALIAS, 'bah doctor'])],
-  see='A list of <b>ok</b> lines. A <b>note</b> that no model key is set is fine: the gateway never calls a model.',
-  learn='The gateway is a small program on your machine that sits between an agent and its tools. It is not published or installable yet, so for now it runs from the repository.'),
- dict(title='Write the rules', status='Alpha', key=False,
-  do=[('Make a new folder for this exercise and go into it. Keep using the terminal from step 1.', ['mkdir ~/gateway-try && cd ~/gateway-try']), ('Write a policy: which tools are allowed, and a spending cap.', ["echo '"+POL+"' > policy.json"])],
-  see='A file called <b>policy.json</b>. Nothing runs yet.',
-  learn='The policy is plain data. <b>“default”: “deny”</b> means anything you did not list is refused. A tool can be <b>allow</b>, <b>deny</b> or <b>ask</b>; with <b>ask</b> the gateway waits for you at the terminal. Starting from deny is the safe way round.'),
- dict(title='Start the gateway', status='Alpha', key=False,
-  do=[('Start it. Leave this terminal open and running.', ['bah gateway --policy policy.json --audit audit.jsonl --port 8123']), 'Open a second terminal for the next steps.'],
-  see='<b>Gateway listening on http://127.0.0.1:8123</b> and a <b>Bearer token</b>, printed once. Copy the token.',
-  learn='It listens on your own machine only (127.0.0.1), and every request needs the token. The audit file will get one line for each call.'),
- dict(title='Ask it the way an agent would', status='Alpha', key=False,
-  do=[('In the second terminal, put the token in a variable. Replace the text after the equals sign with your token.', ['export TOKEN=paste-your-token-here']), ('Ask to read a file, which the policy allows.', [CALL % 'read_file']), ('Ask to run a shell command, which it does not.', [CALL % 'run_shell'])],
-  see='The first answer is <b>“decision”: “allow”</b> with the reason <i>the policy allows this tool</i>. The second is <b>“decision”: “deny”</b> with <i>the policy denies this tool</i>.',
+ dict(title='Write the rules', status='Alpha', key=False, pane='gw', cap='Practice gateway',
+  do=['In the practice gateway on the right, set <b>read_file</b> to <b>allow</b> and <b>run_shell</b> to <b>deny</b>.', 'Leave the <b>Default</b> on <b>deny</b>.'],
+  see='Two rules and a default. Nothing has run yet.',
+  learn='The policy is plain data. <b>Default: deny</b> means anything you did not list is refused. A tool can be <b>allow</b>, <b>deny</b> or <b>ask</b>; with <b>ask</b> the gateway waits for you. Starting from deny is the safe way round.'),
+ dict(title='Let an agent try', status='Alpha', key=False, pane='gw', cap='Practice gateway',
+  do=['Press <b>read_file</b>, then <b>run_shell</b>, then <b>write_file</b>, as if you were the agent.', 'Read the record at the bottom after each press.'],
+  see='<b>read_file</b> is allowed (<i>the policy allows this tool</i>). <b>run_shell</b> is denied (<i>the policy denies this tool</i>). <b>write_file</b> is denied too, because you did not list it and the default is deny.',
   learn='An agent, or a thin wrapper around its tools, asks before each tool call and does what the answer says. Nothing here depends on how the agent was built. The gateway only knows the question and the rules.'),
- dict(title='Read what happened', status='Alpha', key=False,
-  do=[('Read the audit file.', ['cat audit.jsonl']), 'Optional: in the Studio’s <b>Gateway audit</b> page, click <b>Open an audit file</b> and choose it.'],
-  see='Two lines, one for each call: the time, the agent, the tool, the verdict, the decision and the reason. The Studio page shows the totals and a table for each tool. The file is read in your tab and sent nowhere.',
-  learn='A record is what lets you trust an agent over time, not just on the first day. An input that looks like it holds a secret is left out of the record entirely.'),
- dict(title='Add a limit, and hit it', status='Alpha', key=False,
-  do=['Stop the gateway in the first terminal (Ctrl+C).', ('Write a new policy that gives each read an <b>assumed</b> cost and allows only two calls, then start the gateway again. It prints a new token.', ["echo '"+POL2+"' > policy.json", 'bah gateway --policy policy.json --audit audit.jsonl --port 8123']), ('In the second terminal set <code>TOKEN</code> to the new token and send the read three times (run the last line three times).', ['export TOKEN=paste-the-new-token-here', CALL % 'read_file'])],
-  see='The first two are <b>allow</b>. The third is <b>deny</b> with the reason <i>the limit of 2 calls is reached</i>, and the audit shows it.',
+ dict(title='Make it ask you', status='Alpha', key=False, pane='gw', cap='Practice gateway',
+  do=['Set <b>write_file</b> to <b>ask</b>.', 'Press <b>write_file</b>. A question appears.', 'Press <b>Deny</b>. Then press <b>write_file</b> again and press <b>Allow</b>.'],
+  see='The first time the record says <b>deny</b> with <i>declined by the person</i>. The second time <b>allow</b> with <i>you approved it</i>.',
+  learn='Approval is the middle path between always and never. The real gateway asks at your terminal. If it cannot ask (no terminal to ask on), the call is denied, never allowed by default.'),
+ dict(title='Add a limit, and hit it', status='Alpha', key=False, pane='gw', cap='Practice gateway',
+  do=['Set <b>Most calls allowed</b> to <b>2</b>.', 'Press <b>read_file</b> three times.'],
+  see='The first two are <b>allow</b>. The third is <b>deny</b> with <i>the limit of 2 calls is reached</i>. Try the cap too: set <b>Assumed cost</b> to 0.4 and watch the spend counter against the $1 cap.',
   learn='A tool call says nothing about money, so the cost here is <b>your estimate</b> for each call, not a measurement. The limit works anyway: once the total would pass the cap, or the number of calls is reached, the next call is refused before it runs.'),
- dict(title='Put it in front of a real agent', status='Alpha', key=False,
-  note='<b>This step needs an agent and a tool server of your own.</b> We tried it with Claude Code and a small MCP server of two tools, set up by its author. Whether a stranger can do it in under an hour is not yet measured.',
-  do=['Write a policy for the tools your MCP server has, with <b>ask</b> for any that change something.', ('In the agent’s MCP configuration, replace the server’s command with the gateway, and put the original command after <code>--</code>. The agent starts it, so give the full path to <code>bah</code> (in the repository folder, run <code>pwd</code> to see it):', ['node /full/path/to/buildaharness/packages/bah/dist/src/cli.js gateway mcp --policy policy.json --audit audit.jsonl -- npx your-mcp-server']), 'Run the agent and ask it to use a tool.'],
-  see='A call the policy denies never reaches your server, and the agent is told the gateway refused it. A call marked <b>ask</b> is put to you at the terminal. With no terminal to ask on, it is denied, never allowed by default. Every call is in the audit file.',
-  learn='It sits in the middle and passes the messages through unchanged, except tool calls, which it checks first. A gateway that cannot be reached <b>denies</b> the call, because here the gateway is the control. <b>What this is not:</b> it governs only the calls routed through it. It cannot see what the agent does some other way, and it cannot undo anything. Python wrapper and full details: <a class="text-link" href="'+REPO+'/blob/main/docs/platform/gateway.md">the gateway guide</a>.'),
+ dict(title='Read a real audit file', status='Alpha', key=False, studio='#audit', cap='Gateway audit',
+  do=['Download the sample audit file below. It was written by the real gateway.', 'In the Studio, click <b>Open an audit file</b> and choose it.'],
+  files=[('Sample audit file','/start/sample-audit.jsonl')],
+  see='<b>3 calls: 2 allowed, 1 denied.</b> A table for each tool, and every call with its reason, ending in <i>the limit of 2 calls is reached</i>.',
+  learn='A record is what lets you trust an agent over time, not just on the first day. The file is read in your tab and sent nowhere. An input that looks like it holds a secret is left out of the record entirely.'),
+ dict(title='Run the real gateway', status='Alpha', key=False, pane='gw', cap='Practice gateway',
+  note='<b>This step needs a terminal, and for the last part an agent and a tool server of your own.</b> We tried it with Claude Code and a small MCP server, set up by its author. Whether a stranger can do it in under an hour is not yet measured.',
+  do=['Everything you just did runs as a small program on your own computer, <code>bah gateway</code>. In front of an agent it puts the same rules, limits and record. It is not published yet, so it is built from the repository.', 'Open the box below for the commands.'],
+  dev_title='Show the commands',
+  dev=[('Get the code, build it and check your machine (see step 6 of the Design walkthrough for what you should see).', GET+[BUILD, ALIAS, 'bah doctor']), ('Write a policy and start the gateway. It prints a bearer token.', ["echo '"+POL+"' > policy.json", 'bah gateway --policy policy.json --audit audit.jsonl --port 8123']), ('In a second terminal, ask it like an agent: one allow, one deny.', ['export TOKEN=paste-your-token-here', CALL % 'read_file', CALL % 'run_shell']), ('Add the call limit from step 4 and read the record.', ["echo '"+POL2+"' > policy.json", 'cat audit.jsonl']), ('In front of an MCP server, so a real agent’s tool calls pass through. Put the full path to <code>bah</code> in the agent’s MCP configuration. A call the policy denies never reaches your server, and with no terminal to ask on, an “ask” is a deny.', ['node /full/path/to/buildaharness/packages/bah/dist/src/cli.js gateway mcp --policy policy.json --audit audit.jsonl -- npx your-mcp-server'])],
+  learn='<b>What this is not:</b> it governs only the calls routed through it. It cannot see what the agent does some other way, and it cannot undo anything. A gateway that cannot be reached denies the call, because here the gateway is the control. Python wrapper and full details: <a class="text-link" href="'+REPO+'/blob/main/docs/platform/gateway.md">the gateway guide</a>.'),
  dict(title='Import an agent from its code', status='Coming',
   do='Point the Studio at an existing agent, say which tools it uses, and have limits, a safety level and tests set up for it.',
   learn='Putting limits on an agent’s tools is more dependable than reading its code. The gateway above is that idea by hand. Doing it for you, from the agent itself, is being built, and it will stay narrow: we will govern tools, not instrument any agent’s code.'),
 ]
 path_page('import','Alpha','Import an agent <em>you already have.</em>',
- 'Put your approval, a spending limit and a record of every action in front of an agent you built somewhere else. You set up a real gateway and watch it allow, deny and record.',
- SETUP_BOX(' None of these steps needs a model key.'), import_steps,
+ 'Put your approval, a spending limit and a record of every action in front of an agent you built somewhere else. You set the rules, play the agent, and read the record, right on this page.',
+ '<div class="note-box wz-before"><b>How this works.</b> A practice gateway sits beside the steps and follows the same rules as the real one, so you can try it without installing anything. It sends nothing anywhere. The last steps show the real thing, which runs on your own computer.</div>', import_steps,
  '<div class="cell-grid cols-3">'+
  choice('Read the gateway guide','Policy, approval, limits, the MCP and Python forms, and what was tried.',REPO+'/blob/main/docs/platform/gateway.md','Read the guide ↗','Alpha')+
  choice('Build an app with the limits built in','Instead of limiting an agent from outside, design one that asks first from the start.','/start/build','Start with Build →','Alpha')+
  choice('Read the limits','The gateway governs the calls that pass through it. Nothing else.','/what-we-are-building#import','Read the plan →')+
  '</div>',
  '',
- 'Put approval, a spending limit and an audit record in front of an existing AI agent with the bah gateway: set up a real gateway, watch it allow, deny and record. Alpha; runs from the repository.')
+ 'Put approval, a spending limit and an audit record in front of an existing AI agent: set the rules, play the agent in a practice gateway on the page, and read the record. Alpha.', gw=True)
 
 
 # ============================================================ status pages (Studio, safety, telemetry, keys)
@@ -746,9 +829,9 @@ def info_page(path, eyebrow, h1, sub, lede, sections, desc, canonical_path):
 def rows(items):
     return ''.join(f'<tr><td><b>{a}</b></td><td>{b}</td></tr>' for a,b in items)
 
-info_page('studio.html','THE STUDIO · ALPHA','The <em>Studio.</em>',
+info_page('studio/about.html','THE STUDIO · ALPHA','The <em>Studio.</em>',
  'Describe, design, run, compare and keep an AI app, in your browser.',
- f'{st("Alpha")} It runs from the open-source repository on your own computer. It is not released, not hosted, and has no accounts. A hosted version is being built.',
+ f'{st("Alpha")} It opens in your browser, with no account and nothing to install. It is early and rough, and it is not a finished product. <a class="btn" style="margin-left:10px" href="/studio/">Open the Studio →</a>',
  f"""
 <section class="section" id="today">
   <div class="wrap">
@@ -779,7 +862,7 @@ info_page('studio.html','THE STUDIO · ALPHA','The <em>Studio.</em>',
     <div class="section-eyebrow">NOT BUILT YET</div>
     <h2>What it <em>cannot do yet.</em></h2>
     <ul class="plain-list">
-      <li><b>No hosted version and no accounts.</b> You start it yourself. Sharing and sync are not built.</li>
+      <li><b>No accounts, sharing or sync.</b> Projects live in your browser and in <code>.bah</code> files.</li>
       <li><b>No map view.</b> The canvas is a separate tool; the Studio shows an app as a list of parts. {st("Coming")}</li>
       <li><b>No chat view.</b> Chat-style apps’ cases run, but you cannot talk to one in the Studio, so there are no chat templates. {st("Coming")}</li>
       <li><b>Hand-written steps do not run in the tab.</b> The sandbox is a guard, not a proof of containment.</li>
@@ -789,7 +872,7 @@ info_page('studio.html','THE STUDIO · ALPHA','The <em>Studio.</em>',
     <p class="fine">The engineering page, with how each part was checked: <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/platform/README.md">docs/platform</a>.</p>
   </div>
 </section>""",
- 'The Build A Harness Studio: describe, design, run, compare and keep an AI app in your browser. Alpha: runs from the open-source repository; not released or hosted.','studio')
+ 'The Build A Harness Studio: describe, design, run, compare and keep an AI app in your browser. Alpha: opens in your browser, no account.','studio/about')
 
 info_page('safety.html','SAFETY LEVELS · ALPHA','Three safety <em>levels.</em>',
  'Choose how much the app may do without asking.',
@@ -832,7 +915,7 @@ info_page('telemetry.html','USAGE COUNTS · ALPHA','Usage counts: <em>off unless
 
 info_page('keys.html','SECURITY AND KEYS · ALPHA','Your model key, <em>and where it lives.</em>',
  'Where a key goes in the Studio and in bah, and where it never goes.',
- f'{st("Alpha")} This describes what the Studio and <code class="inline-code">bah</code> do today when you run them from the repository.',
+ f'{st("Alpha")} This describes what the Studio and <code class="inline-code">bah</code> do today when you use the Studio in your browser or run bah from the repository.',
  f"""
 <section class="section" id="keys">
   <div class="wrap">
