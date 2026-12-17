@@ -98,13 +98,14 @@ active_nav: libraries
 
 <section class="section" id="list">
   <div class="wrap">
+    <div class="group-cards" id="groups" role="list" aria-label="Areas"></div>
     <div class="parts-controls">
       <input type="search" id="q" placeholder="Search parts, descriptions and exports (for example: undo, mail, claim, approval)" aria-label="Search parts">
       <select id="g" aria-label="Area"><option value="">All areas</option></select>
       <label><input type="checkbox" id="rel"> Released only</label>
     </div>
     <div class="parts-count" id="count" aria-live="polite"></div>
-    <div id="out"></div>
+    <div id="out" class="part-cards"></div>
     <noscript><p class="empty-note">The catalogue needs JavaScript. The same list is in <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/packages/nodes/parts.json">parts.json</a>.</p></noscript>
 
     <div class="note-box" style="margin-top:44px;">
@@ -137,18 +138,31 @@ active_nav: libraries
 </script>
 <script>
 (function(){
-  var data=null,out=document.getElementById('out'),q=document.getElementById('q'),g=document.getElementById('g'),rel=document.getElementById('rel'),count=document.getElementById('count');
+  var data=null,out=document.getElementById('out'),q=document.getElementById('q'),g=document.getElementById('g'),rel=document.getElementById('rel'),count=document.getElementById('count'),gbox=document.getElementById('groups');
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   function chip(text,cls){return el('span','pchip'+(cls?' '+cls:''),text);}
-  function row(p){
-    var r=el('div','part-row');
-    r.appendChild(el('div','part-id',p.id));
-    var d=el('p','part-desc');var full=p.description,short=full.length>230?full.slice(0,full.lastIndexOf(' ',230))+'…':full;
+  var NS='http://www.w3.org/2000/svg';
+  function icon(path){var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('width','24');s.setAttribute('height','24');s.setAttribute('fill','none');s.setAttribute('stroke','currentColor');s.setAttribute('stroke-width','1.7');s.setAttribute('stroke-linecap','round');s.setAttribute('stroke-linejoin','round');s.setAttribute('aria-hidden','true');s.innerHTML=path;return s;}
+  var GROUPS={
+    'Approvals, undo and safety':{order:1,hue:150,label:'Approvals, undo and safety',blurb:'Hold an action until a person says yes, record changes so they can be put back, and stop spending at a limit.',eg:['approval','change_log','capped_client'],icon:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>'},
+    'Memory, records and storage':{order:2,hue:250,label:'Memory and records',blurb:'Remember facts, keep a record of what happened, and store settings and files.',eg:['fact_memory','activity_log','jsonl_log'],icon:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>'},
+    'Agent loop, plans and judgement':{order:3,hue:290,label:'The agent loop',blurb:'The thinking part: ask a model, plan steps, call tools, check the answer and decide what comes next.',eg:['ask_model','tool_loop','tool_gate'],icon:'<path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/>'},
+    'Writing and sources':{order:4,hue:60,label:'Writing and sources',blurb:'Draft and edit text, check claims against sources, and handle comments and suggested changes.',eg:['claim_check','answer_claim','comment_ops'],icon:'<path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14 7l3 3"/>'},
+    'Email':{order:5,hue:20,label:'Email',blurb:'Read, sort, draft and send mail with accounts, sign-in, junk handling and offline use.',eg:['mail_draft','mail_accounts','mail_junk'],icon:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'},
+    'Command line, app shell and setup':{order:6,hue:200,label:'Command line and setup',blurb:'What an app needs around the model: commands, first-run setup, file paths, sessions and the Claude command.',eg:['cli_args','cli_commands','app_paths'],icon:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2"/><path d="M12 15h5"/>'},
+    'Screens and view logic':{order:7,hue:330,label:'Screens',blurb:'The logic behind what you see: lists, panels, input boxes and layout.',eg:['list_view','view_state','input_editor'],icon:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M9 9v11"/>'}
+  };
+  var DEFAULT={order:99,hue:230,blurb:'',eg:[],icon:'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/>'};
+  function meta(k){var m=GROUPS[k]||DEFAULT;return {order:m.order,hue:m.hue,label:m.label||k,blurb:m.blurb,eg:m.eg,icon:m.icon};}
+  function tint(node,m){node.style.setProperty('--h',m.hue);}
+  function card(p){
+    var m=meta(p.group),r=el('article','part-card');tint(r,m);
+    var top=el('div','pc-top');var ic=el('span','pc-icon');ic.appendChild(icon(m.icon));top.appendChild(ic);top.appendChild(el('div','part-id',p.id));r.appendChild(top);
+    var d=el('p','part-desc');var full=p.description,short=full.length>150?full.slice(0,full.lastIndexOf(' ',150))+'…':full;
     var t=document.createElement('span');t.textContent=short;d.appendChild(t);
     if(short!==full){var b=el('button','more-btn','more');b.type='button';var open=false;b.addEventListener('click',function(){open=!open;t.textContent=open?full:short;b.textContent=open?'less':'more';});d.appendChild(b);}
-    if(p.exports&&p.exports.length)d.appendChild(el('div','part-exports',p.exports.join(' · ')));
     r.appendChild(d);
-    var m=el('div','part-meta');var cr=el('div','chip-row');
+    var cr=el('div','chip-row');
     if(p.effect==='irreversible')cr.appendChild(chip('irreversible','warn'));
     else if(p.effect==='reversible')cr.appendChild(chip('reversible'));
     else if(p.effect==='read')cr.appendChild(chip('read'));
@@ -156,30 +170,58 @@ active_nav: libraries
     else if(p.approval==='caller')cr.appendChild(chip('approval by caller'));
     if(p.modelCalls&&p.modelCalls!=='0')cr.appendChild(chip('uses a model'));
     if(!p.released)cr.appendChild(chip('unreleased','warn'));
-    m.appendChild(cr);m.appendChild(el('div','imp',p.import||''));r.appendChild(m);
+    r.appendChild(cr);
+    if(p.exports&&p.exports.length)r.appendChild(el('div','part-exports',p.exports.slice(0,6).join(' · ')));
+    r.appendChild(el('div','imp',p.import||''));
     return r;
   }
+  function buildGroups(){
+    var counts={};data.parts.forEach(function(p){counts[p.group]=(counts[p.group]||0)+1});
+    gbox.textContent='';
+    Object.keys(counts).sort(function(a,b){return meta(a).order-meta(b).order||a.localeCompare(b)}).forEach(function(k){
+      var m=meta(k),b=el('button','group-card');b.type='button';b.setAttribute('role','listitem');b.dataset.group=k;tint(b,m);
+      var ic=el('span','gc-icon');ic.appendChild(icon(m.icon));b.appendChild(ic);
+      var h=el('div','gc-title',m.label);h.appendChild(el('span','gc-count',counts[k]));b.appendChild(h);
+      if(m.blurb)b.appendChild(el('div','gc-blurb',m.blurb));
+      var ex=data.parts.length?m.eg.filter(function(id){return data.parts.some(function(p){return p.id===id})}):[];
+      if(ex.length){var row=el('div','gc-eg');ex.forEach(function(id){row.appendChild(el('code',null,id))});b.appendChild(row)}
+      b.appendChild(el('span','gc-go','Browse '+counts[k]+' parts →'));
+      b.addEventListener('click',function(){g.value=(g.value===k?'':k);render();if(g.value){document.getElementById('count').scrollIntoView({behavior:'smooth',block:'start'})}});
+      gbox.appendChild(b);
+    });
+  }
   function render(){
-    var term=q.value.trim().toLowerCase(),grp=g.value,only=rel.checked,n=0;
-    var by={};
+    var term=q.value.trim().toLowerCase(),grp=g.value,only=rel.checked,n=0,by={};
+    var browsing=!!(term||grp||only);
+    [].forEach.call(gbox.children,function(b){b.classList.toggle('on',b.dataset.group===grp)});
+    out.textContent='';
+    if(!browsing){count.textContent=data.count+' parts in '+gbox.children.length+' areas. Choose an area, or search.';
+      var all=el('button','btn show-all','Show all '+data.count+' parts');all.type='button';all.addEventListener('click',function(){rel.checked=false;g.value='';q.value='';browsing=true;renderList(true)});out.className='';out.appendChild(all);return;}
+    renderList(false);
+  }
+  function renderList(force){
+    var term=q.value.trim().toLowerCase(),grp=g.value,only=rel.checked,n=0,by={};
     data.parts.forEach(function(p){
       if(grp&&p.group!==grp)return; if(only&&!p.released)return;
       if(term&&(p.id+' '+p.description+' '+(p.exports||[]).join(' ')+' '+p.group).toLowerCase().indexOf(term)<0)return;
       (by[p.group]=by[p.group]||[]).push(p);n++;
     });
-    out.textContent='';
-    Object.keys(by).sort().forEach(function(k){
-      var s=el('div','parts-group');var h=el('h3',null,k);h.appendChild(el('span','gcount',by[k].length));s.appendChild(h);
-      by[k].forEach(function(p){s.appendChild(row(p));});out.appendChild(s);
+    out.textContent='';out.className='';
+    Object.keys(by).sort(function(a,b){return meta(a).order-meta(b).order||a.localeCompare(b)}).forEach(function(k){
+      var m=meta(k),s=el('div','parts-group');tint(s,m);var h=el('h3',null,m.label);h.appendChild(el('span','gcount',by[k].length));s.appendChild(h);
+      if(m.blurb)s.appendChild(el('p','gblurb',m.blurb));
+      var grid=el('div','part-cards');by[k].forEach(function(p){grid.appendChild(card(p));});s.appendChild(grid);out.appendChild(s);
     });
     if(!n)out.appendChild(el('p','empty-note','No part matches. Try a shorter search.'));
     count.textContent=n+' of '+data.count+' parts';
+    if(force)count.scrollIntoView({behavior:'smooth',block:'start'});
   }
   fetch('/parts-data.json').then(function(r){return r.json()}).then(function(d){
     data=d;
     var groups={};d.parts.forEach(function(p){groups[p.group]=(groups[p.group]||0)+1});
-    Object.keys(groups).sort().forEach(function(k){var o=el('option',null,k+' ('+groups[k]+')');o.value=k;g.appendChild(o);});
+    Object.keys(groups).sort().forEach(function(k){var o=el('option',null,meta(k).label+' ('+groups[k]+')');o.value=k;g.appendChild(o);});
     document.getElementById('parts-summary').textContent=d.count+' parts, '+d.released+' of them in the released runtime ('+d.runtimeVersion+'); the rest are in the repository and ship with the next release.';
+    buildGroups();
     var hash=location.hash.replace('#','');if(hash){q.value=decodeURIComponent(hash);}
     render();
     q.addEventListener('input',render);g.addEventListener('change',render);rel.addEventListener('change',render);

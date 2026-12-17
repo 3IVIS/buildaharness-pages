@@ -254,3 +254,28 @@ figure{margin:0}
 .wz-see p{margin:0;font-size:16px;color:var(--ink)}
 .wz-check{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;font-size:15px;color:var(--ink-2);cursor:pointer}
 .wz-check input{width:18px;height:18px}
+
+/* parts catalogue: area cards and part cards */
+.group-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:0 0 30px}
+.group-card{--h:230;text-align:left;font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px 18px 16px;cursor:pointer;display:flex;flex-direction:column;gap:10px;transition:border-color .15s,box-shadow .15s,transform .15s}
+.group-card:hover{border-color:oklch(.6 .12 var(--h));box-shadow:0 4px 16px oklch(.4 .1 var(--h) / .12);transform:translateY(-1px)}
+.group-card.on{border-color:oklch(.5 .14 var(--h));box-shadow:0 0 0 2px oklch(.85 .08 var(--h))}
+.group-card:focus-visible{outline:2px solid oklch(.5 .14 var(--h));outline-offset:2px}
+.gc-icon,.pc-icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;background:oklch(.94 .045 var(--h));color:oklch(.42 .13 var(--h))}
+.gc-title{font-size:19px;font-weight:500;letter-spacing:-.01em;color:var(--ink)}
+.gc-count{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-3);margin-left:8px;letter-spacing:.06em}
+.gc-blurb{font-size:14.5px;color:var(--ink-2);line-height:1.45}
+.gc-eg{display:flex;flex-wrap:wrap;gap:6px}
+.gc-eg code{font-family:"IBM Plex Mono",monospace;font-size:11px;padding:2px 7px;border-radius:3px;background:oklch(.96 .02 var(--h));color:oklch(.38 .1 var(--h))}
+.gc-go{margin-top:auto;font-family:"IBM Plex Mono",monospace;font-size:12px;color:oklch(.42 .13 var(--h))}
+.part-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:14px}
+.part-card{--h:230;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.pc-top{display:flex;align-items:center;gap:10px}
+.pc-icon{width:32px;height:32px;border-radius:8px;flex:none}
+.pc-icon svg{width:18px;height:18px}
+.part-card .part-desc{font-size:14px;line-height:1.5}
+.part-card .chip-row{display:flex;flex-wrap:wrap;gap:6px}
+.part-card .imp{margin-top:auto;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-3);word-break:break-all}
+.parts-group .gblurb{margin:2px 0 0;font-size:14.5px;color:var(--ink-2)}
+.parts-group h3{color:oklch(.35 .1 var(--h,230))}
+.show-all{margin-top:6px}
