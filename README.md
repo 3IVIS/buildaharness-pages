@@ -22,6 +22,10 @@ gets a screenshot or an install command. `today-vs-coming.html` is the single in
 there first, then the front page, `roadmap.html`, `what-we-are-building.html` and `llms.txt`. Counts (parts, node types,
 services) come from the product repo's `docs/stats.md` and `parts.json`, not from memory.
 
+## Generated pages
+
+The front page, `/start/*`, roadmap, today-vs-coming, what-we-are-building, studio, safety, telemetry and keys are generated: edit `tools/platform-pages/generate.py` and run it (see `tools/platform-pages/README.md`).
+
 ## What exists today
 
 See `today-vs-coming.html` for the full list with status. In short, available today:
