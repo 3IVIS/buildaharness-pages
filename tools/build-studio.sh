@@ -27,7 +27,7 @@ npx vite build --base /studio/ --outDir "$PAGES/studio" --emptyOutDir
 python3 - "$PAGES/studio/index.html" <<'PY'
 import sys
 p=sys.argv[1]; s=open(p).read()
-tag='<script>\n/* hosted Studio: the older canvas workspace needs a sign-in and is not part of this build, so keep every view inside the Studio */\n(function(){\n  var OK=/^#(run(\\/.*)?|build|design|compare|audit)$/;\n  function guard(){ if(!OK.test(location.hash)) location.replace(location.pathname+\'#run\'); }\n  guard(); addEventListener(\'hashchange\',guard);\n  function hide(){ [].forEach.call(document.querySelectorAll(\'a[href="#"]\'),function(a){a.hidden=true;a.style.display=\'none\'}); }\n  new MutationObserver(hide).observe(document.documentElement,{childList:true,subtree:true}); hide();\n})();\n</script>'
+tag='<script>\n/* hosted Studio: the older canvas workspace needs a sign-in and is not part of this build, so keep every view inside the Studio */\n(function(){\n  var OK=/^#(start|run(\\/.*)?|build|design|compare|audit)$/;\n  function guard(){ if(!OK.test(location.hash)) location.replace(location.pathname+\'#run\'); }\n  guard(); addEventListener(\'hashchange\',guard);\n  function hide(){ [].forEach.call(document.querySelectorAll(\'a[href="#"]\'),function(a){a.hidden=true;a.style.display=\'none\'}); }\n  new MutationObserver(hide).observe(document.documentElement,{childList:true,subtree:true}); hide();\n})();\n</script>'
 assert '<head>' in s
 open(p,'w').write(s.replace('<head>','<head>\n    '+tag,1))
 PY
