@@ -4,7 +4,7 @@
     <script>
 /* hosted Studio: the older canvas workspace needs a sign-in and is not part of this build, so keep every view inside the Studio */
 (function(){
-  var OK=/^#(start|run(\/.*)?|build|design|compare|audit)$/;
+  var OK=/^#(start|run(\/.*)?|build|design|compare|audit|canvas)$/;
   function guard(){ if(!OK.test(location.hash)) location.replace(location.pathname+'#run'); }
   guard(); addEventListener('hashchange',guard);
   function hide(){ [].forEach.call(document.querySelectorAll('a[href="#"]'),function(a){a.hidden=true;a.style.display='none'}); }
