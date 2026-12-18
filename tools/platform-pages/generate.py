@@ -872,7 +872,7 @@ info_page('studio/about.html','THE STUDIO · ALPHA','The <em>Studio.</em>',
     <h2>What it <em>cannot do yet.</em></h2>
     <ul class="plain-list">
       <li><b>No accounts, sharing or sync.</b> Projects live in your browser and in <code>.bah</code> files.</li>
-      <li><b>The canvas is joined to a design one action at a time.</b> You can open one action’s flow on the canvas panel and put the edit back; a flow opened any other way does not change a design. Running an app (the ready-made apps page) is still a separate page. Running a flow needs a server and is not part of the Studio. {st("Coming")}</li>
+      <li><b>The canvas is joined to a design one action at a time.</b> You can open one action’s flow on the canvas panel and put the edit back; a flow opened any other way does not change a design. Running a flow needs a server and is not part of the Studio. {st("Coming")}</li>
       <li><b>No chat view.</b> Chat-style apps’ cases run, but you cannot talk to one in the Studio, so there are no chat templates. {st("Coming")}</li>
       <li><b>Hand-written steps do not run in the tab.</b> The sandbox is a guard, not a proof of containment.</li>
       <li><b>Not tried by hand in Safari</b>, and only Anthropic’s path has been tried live. OpenAI, OpenRouter and DeepSeek are built and tested with fake clients only.</li>
