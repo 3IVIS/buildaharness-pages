@@ -313,7 +313,9 @@ figure{margin:0}
 .gw-table th,.gw-table td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .gw-table th{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);position:sticky;top:0;background:#fff}
 .gw-ok{color:#1f6b3a;font-weight:600}.gw-no{color:#9a3412;font-weight:600}
+.wz-phone-note{display:none}
 @media (max-width:1000px){
+  .wz-phone-note{display:block;margin:0 0 16px;padding:10px 14px;border:1px solid var(--line);border-radius:6px;background:var(--paper);font-size:14px;color:var(--ink-2)}
   .wz-layout{grid-template-columns:1fr}
   .wz-pane{position:static}
   .wz-pane-in iframe{height:620px}

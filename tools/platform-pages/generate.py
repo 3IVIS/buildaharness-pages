@@ -73,7 +73,7 @@ active_nav: {active}
 <meta name="theme-color" content="#4F46E5">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/site-base.css?v=20261209">
-<link rel="stylesheet" href="/assets/library.css?v=20261217">
+<link rel="stylesheet" href="/assets/library.css?v=20261218">
 <link rel="stylesheet" href="/assets/site-nav.css">
 {jsonld}
 </head>
@@ -643,6 +643,7 @@ def path_page(slug, label, title, intro, before, steps, choices_html, aside, des
   <div class="wrap wz-wide">
     {before}
     <div class="wz-top"><span id="wz-label">{n} steps</span><div class="wz-track"><div id="wz-bar" class="wz-fill" style="width:0"></div></div></div>
+    <p class="wz-phone-note">On a narrow screen the Studio opens below the steps. Where a step says "on the right", scroll down to it.</p>
     <div class="wz-layout" id="wz-layout">
       <div class="wz-left">
         <div class="wz-steps">{st_html}
