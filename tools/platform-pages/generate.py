@@ -303,7 +303,7 @@ wwab = f"""
     <h2>Build, Design, Import. <em>One project underneath.</em></h2>
     <div class="cell-grid cols-3">
       <div class="cell"><div class="lane-top">{st('Alpha')}</div><h3>Build</h3><p>Describe the app in your own words. You get a design you can read, with what it can do, what it asks first and what leaves your machine. Needs your own model key.</p></div>
-      <div class="cell"><div class="lane-top">{st('Available today')}</div><h3>Design</h3><p>Choose the steps, tools and limits yourself: the Studio's design view, a design file plus the generator, and the canvas. The canvas can edit one action’s flow from the design view; one place that joins the canvas and the generator is not built yet.</p></div>
+      <div class="cell"><div class="lane-top">{st('Available today')}</div><h3>Design</h3><p>Choose the steps, tools and limits yourself: the Studio's design view, a design file plus the generator, and the canvas. The canvas opens as a panel over the design and can edit one action’s flow; one place that joins the canvas and the generator is not built yet.</p></div>
       <div class="cell"><div class="lane-top">{st('Alpha')}</div><h3>Import</h3><p>Bring an agent you already have and put your approval, a spending limit and an audit record in front of its tool calls. It is narrow on purpose: it governs only the calls that pass through it, and it cannot see anything else the agent does.</p></div>
     </div>
   </div>
@@ -432,10 +432,9 @@ T = [
  ('Gateway for an existing agent','Import entry point: <code>bah gateway</code>','Alpha','Approval, a spending limit, a call limit and an audit file in front of tool calls, over HTTP or in front of an MCP server. Tried with one agent (Claude Code). It governs only calls routed through it.'),
  ('<a class="text-link" href="/telemetry">Usage counts</a>','Optional counters, kept on your device','Alpha','Off unless you tick a box in the Studio. Nothing is sent anywhere. Sending counts to us is not built.'),
  ('<a class="text-link" href="/keys">Key handling</a>','Session only in the browser; environment in <code>bah</code>','Alpha','No remember-on-this-device option, no keychain, no proxy option yet.'),
- ('The canvas in the Studio','Open, edit, check and save flows in the browser','Alpha','Click Canvas next to Design form on the Studio’s first page or in Design. No account and no server; your work is kept in this browser and you save flows as files. It is joined to an app’s design one action at a time (see the next row), and running a flow needs a server and is not part of it.'),
+ ('The canvas in the Studio','Open, edit, check and save flows in the browser','Alpha','Click Canvas next to Design form on the Studio’s first page or in Design. It opens as a wide panel over your design. No account and no server; your work is kept in this browser and you save flows as files. It is joined to an app’s design one action at a time (see the next row), and running a flow needs a server and is not part of it.'),
  ('App map in the design view','Each action drawn as boxes, with the controls where they act','Alpha','Shows where an app reads, asks a model and waits for your approval, and its spending cap. Click a box for the controls that act there.'),
  ('Edit one action’s flow on the canvas','Design view to canvas and back, one action at a time','Alpha','In the Design view, pick an action and choose “Edit this action’s flow on the canvas”. Its flow opens as boxes, and “Put it back in the design” writes the edit into that action only. A flow opened any other way does not change a design.'),
- ('The canvas as a panel of the same workspace','Canvas and design side by side','Coming','Not built. Today the canvas opens as its own view, not beside the design.'),
  ('Template gallery','Starting apps in the Studio','Coming','Three templates ship in the Studio. There is no gallery.'),
  ('Talk to a chat app in the Studio','A chat view for chat-style apps','Coming','Not built. Chat apps’ cases run, but you cannot talk to one in the Studio.'),
  ('Import an agent from its code or description','Beyond the gateway','Coming','Not built. The gateway governs tool calls only.'),
@@ -741,7 +740,7 @@ design_steps = [
  dict(title='Look through the parts', status='Alpha', key=False, studio='#design', cap='Design',
   do=['In <b>Filter parts</b> on the left, type <i>approval</i>.', 'Look at the other filters: try <i>undo</i> and <i>spend</i>.', 'In the middle, look at the design’s identity, model and settings.'],
   see='Only the matching parts are listed, each marked as a step, a helper or wiring. The checker keeps showing <b>NO PROBLEMS</b> while the design holds together.',
-  learn='The design is made of these parts, and the checker tells you at once if it no longer holds together. The canvas, in the next step, opens as its own view; it can edit one action of a design at a time, and it is not yet a panel beside the design.'),
+  learn='The design is made of these parts, and the checker tells you at once if it no longer holds together. The canvas, in the next step, opens as a panel over this design and can edit one action of it at a time.'),
  dict(title='Open a flow on the canvas', status='Alpha', key=False, studio='#canvas', cap='Design · Canvas',
   do=['Download the sample flow below. It is a content-moderation flow that sends high-risk items to a person.', 'In the Studio, click <b>Open a flow file</b>, choose the file and click <b>Load flow</b>.', 'Click <b>Check</b>. Then drag a box to move it, or drag a box from the list on the left onto the canvas.', 'Click <b>Save as a file</b> to keep your version.'],
   files=[('Sample flow','/start/sample-flow.json')],
@@ -873,7 +872,7 @@ info_page('studio/about.html','THE STUDIO · ALPHA','The <em>Studio.</em>',
     <h2>What it <em>cannot do yet.</em></h2>
     <ul class="plain-list">
       <li><b>No accounts, sharing or sync.</b> Projects live in your browser and in <code>.bah</code> files.</li>
-      <li><b>The canvas is joined to a design one action at a time, not as a panel beside it.</b> You can open one action’s flow on the canvas and put the edit back; a flow opened any other way does not change a design. Running a flow needs a server and is not part of the Studio. {st("Coming")}</li>
+      <li><b>The canvas is joined to a design one action at a time.</b> You can open one action’s flow on the canvas panel and put the edit back; a flow opened any other way does not change a design. Running an app (the ready-made apps page) is still a separate page. Running a flow needs a server and is not part of the Studio. {st("Coming")}</li>
       <li><b>No chat view.</b> Chat-style apps’ cases run, but you cannot talk to one in the Studio, so there are no chat templates. {st("Coming")}</li>
       <li><b>Hand-written steps do not run in the tab.</b> The sandbox is a guard, not a proof of containment.</li>
       <li><b>Not tried by hand in Safari</b>, and only Anthropic’s path has been tried live. OpenAI, OpenRouter and DeepSeek are built and tested with fake clients only.</li>
