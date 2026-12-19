@@ -4,7 +4,7 @@
     <script>
 /* hosted Studio: the older canvas workspace needs a sign-in and is not part of this build, so keep every view inside the Studio */
 (function(){
-  var OK=/^#(start|import|run(\/.*)?|build|design|compare|audit|canvas)$/;
+  var OK=/^#(start|apps|import|run(\/.*)?|build|design|compare|audit|canvas)$/;
   function guard(){ if(!OK.test(location.hash)) location.replace(location.pathname+'#start'); }
   guard(); addEventListener('hashchange',guard);
   function hide(){ [].forEach.call(document.querySelectorAll('a[href="#"]'),function(a){a.hidden=true;a.style.display='none'}); }
@@ -16,8 +16,8 @@
     <title>buildaharness</title>
     <link rel="preload" href="/studio/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/studio/fonts/fonts.css" />
-    <script type="module" crossorigin src="/studio/assets/index-DLS60q1o.js"></script>
-    <link rel="stylesheet" crossorigin href="/studio/assets/index-DoEYinxV.css">
+    <script type="module" crossorigin src="/studio/assets/index-D6TymSu4.js"></script>
+    <link rel="stylesheet" crossorigin href="/studio/assets/index-D96B0NB1.css">
   </head>
   <body>
     <div id="root"></div>

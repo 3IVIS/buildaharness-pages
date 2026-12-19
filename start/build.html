@@ -102,21 +102,21 @@ active_nav: home
     <div class="wz-layout" id="wz-layout">
       <div class="wz-left">
         <div class="wz-steps">
-      <div class="wz-step" id="step1" data-pane="studio" data-studio="#run/doc-triage" data-cap="Ready-made apps · Document Intelligence">
+      <div class="wz-step" id="step1" data-pane="studio" data-studio="#run/doc-triage" data-cap="Set up and run · Document Intelligence">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
         <h2><span class="wz-num">1</span> Meet a finished app first</h2>
         
-        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>In the Studio on the right, the <b>Ready-made apps</b> window is open with <b>Document Intelligence</b> (or click <b>Open</b> on its card at the top).</li><li>Read <b>What this app does</b>. Find the lists called <b>It can</b>, <b>It asks you first</b>, <b>What leaves this machine</b> and <b>It never</b>.</li></ol></div>
+        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>In the Studio on the right, the <b>Set up and run Document Intelligence</b> window is open (to pick another app, use the app name at the top, then <b>Sample apps…</b>).</li><li>Read <b>What this app does</b>. Find the lists called <b>It can</b>, <b>It asks you first</b>, <b>What leaves this machine</b> and <b>It never</b>.</li></ol></div>
         <div class="wz-see"><div class="wz-h">You should see</div><p>Under <b>It asks you first</b>: <b>move</b> and <b>undo</b>, the two actions that change your files. Under <b>It never</b>: change a file without showing you first, and spend more than the cap you set.</p></div>
         <div class="wz-learn"><div class="wz-h">What just happened</div><p>Before an app does anything, it tells you what it can do, what it will ask you about, and what leaves your machine. The things it asks about are exactly the things that change something. Reading is free; changing waits for your yes.</p></div>
         
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step2" data-pane="studio" data-studio="#run/support-triage" data-cap="Ready-made apps · Support Triage">
+      <div class="wz-step" id="step2" data-pane="studio" data-studio="#run/support-triage" data-cap="Set up and run · Support Triage">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
         <h2><span class="wz-num">2</span> Run its tests, with no key</h2>
         
-        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>At the top of the Studio, click <b>Open</b> on the <b>Support Triage</b> card.</li><li>Scroll down to <b>Cases</b> and click <b>Run all cases (5)</b>.</li></ol></div>
+        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>The <b>Set up and run Support Triage</b> window is open on the right.</li><li>Scroll down to <b>Cases</b> and click <b>Run all cases (5)</b>.</li></ol></div>
         <div class="wz-see"><div class="wz-h">You should see</div><p><b>All 5 cases pass</b>, with a line for each case, such as <i>passes: 02-empty-folder.json</i>.</p></div>
         <div class="wz-learn"><div class="wz-h">What just happened</div><p>A case is a short, scripted run of the app with a <b>pretend model</b>, so it costs nothing and needs no key. It checks that the app does what its design says. It cannot tell you whether a real model gives good answers. That comes later.</p></div>
         
@@ -152,17 +152,17 @@ active_nav: home
         
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step6" data-pane="studio" data-studio="#run/support-triage" data-cap="Ready-made apps · Support Triage">
+      <div class="wz-step" id="step6" data-pane="studio" data-studio="#run/support-triage" data-cap="Set up and run · Support Triage">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag wz-tag-key">Uses your model key</span></div>
         <h2><span class="wz-num">6</span> Run it, and approve what it changes</h2>
         <div class="wz-note"><b>This step uses your key.</b> The Studio stops at the spending cap you set (the default is $0.50). The app changes only the Studio’s copy of your files, never a folder on your computer.</div>
-        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>Click <b>Open</b> on the <b>Support Triage</b> card.</li><li>Paste your key under <b>Model</b> and click <b>Use for this tab</b>. Check the <b>Spending cap</b>.</li><li>Under <b>Documents</b>, add a few <code>.txt</code> files, for example short pretend customer emails.</li><li>Under <b>Run</b>, click <b>check</b>.</li></ol></div>
+        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>The <b>Set up and run Support Triage</b> window is open on the right.</li><li>Paste your key under <b>Model</b> and click <b>Use for this tab</b>. Check the <b>Spending cap</b>.</li><li>Under <b>Documents</b>, add a few <code>.txt</code> files, for example short pretend customer emails.</li><li>Under <b>Run</b>, click <b>check</b>.</li></ol></div>
         <div class="wz-see"><div class="wz-h">You should see</div><p>The app reads your files, calls the model, and shows the result with a trace of what happened, how much it spent against your cap, and any question it asks you first. Where it asks, it shows exactly what it would change and waits for yes or no.</p></div>
         <div class="wz-learn"><div class="wz-h">What just happened</div><p>The “ask first” list you read in step 1 is not a promise on a web page. It is how the app behaves. The Studio also keeps the trace, so you can check afterwards what happened and what it cost.</p></div>
         
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step7" data-pane="studio" data-studio="#run/support-triage" data-cap="Ready-made apps · Project">
+      <div class="wz-step" id="step7" data-pane="studio" data-studio="#run/support-triage" data-cap="Set up and run · Project">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
         <h2><span class="wz-num">7</span> Keep it</h2>
         
@@ -172,11 +172,11 @@ active_nav: home
         
         <label class="wz-check"><input type="checkbox"> I did this</label>
       </div>
-      <div class="wz-step" id="step8" data-pane="studio" data-studio="#run/support-triage" data-cap="Ready-made apps → The app on the canvas">
+      <div class="wz-step" id="step8" data-pane="studio" data-studio="#run/support-triage" data-cap="Set up and run → The app on the canvas">
         <div class="wz-chip"><span class="st st-alpha">Alpha</span> <span class="wz-tag">No key needed</span></div>
         <h2><span class="wz-num">8</span> See your app as a map</h2>
         
-        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>Click <b>Open</b> on the <b>Support Triage</b> card, scroll to <b>Project</b> and click <b>Open the design</b>.</li><li>Close the window if it is still open. The canvas behind it is your app. Click one of the boxes, for example <b>Judge</b>.</li></ol></div>
+        <div class="wz-do"><div class="wz-h">Do this</div><ol class="wz-list"><li>In the <b>Set up and run Support Triage</b> window, scroll to <b>Project</b> and click <b>Open the design</b>.</li><li>Close the window if it is still open. The canvas behind it is your app. Click one of the boxes, for example <b>Judge</b>.</li></ol></div>
         <div class="wz-see"><div class="wz-h">You should see</div><p>One row for each thing the app can do, drawn as boxes: <b>Start</b>, the steps, <b>Finish</b>. Marks on the boxes say <b>Reads folder</b>, <b>Asks a model</b> or <b>Waits for your approval</b>, and above the rows: the <b>Spending cap</b> and the <b>Model providers</b>. Clicking a box opens a <b>Step</b> window with <b>About this step</b>, the controls that act there.</p></div>
         <div class="wz-learn"><div class="wz-h">What just happened</div><p>This is the app as a map: where it reads, where it asks a model, and where it stops to ask you, with the safety controls drawn where they act. It is a first version in the design view. Pick an action and the flow canvas can open on that action’s flow, and put your edit back.</p></div>
         
