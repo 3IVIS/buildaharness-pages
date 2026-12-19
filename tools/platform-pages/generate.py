@@ -432,9 +432,9 @@ T = [
  ('Gateway for an existing agent','Import entry point: <code>bah gateway</code>','Alpha','Approval, a spending limit, a call limit and an audit file in front of tool calls, over HTTP or in front of an MCP server. Tried with one agent (Claude Code). It governs only calls routed through it.'),
  ('<a class="text-link" href="/telemetry">Usage counts</a>','Optional counters, kept on your device','Alpha','Off unless you tick a box in the Studio. Nothing is sent anywhere. Sending counts to us is not built.'),
  ('<a class="text-link" href="/keys">Key handling</a>','Session only in the browser; environment in <code>bah</code>','Alpha','No remember-on-this-device option, no keychain, no proxy option yet.'),
- ('The canvas in the Studio','Open, edit, check and save flows in the browser','Alpha','Click Canvas next to Design form on the Studio’s first page or in Design. It opens as a wide panel over your design. No account and no server; your work is kept in this browser and you save flows as files. It is joined to an app’s design one action at a time (see the next row), and running a flow needs a server and is not part of it.'),
+ ('The flow editor in the Studio','Open, edit, check and save one flow at a time, in the browser','Alpha','In the app menu choose “Open the flow editor…”. It opens as a wide panel over the app. No account and no server; your work is kept in this browser and you save flows as files. It is joined to an app’s design one action at a time (see the next row), and running a flow needs a server and is not part of it.'),
  ('The app on the canvas','The Studio opens on your app, one lane of boxes for each action','Alpha','Shows where an app reads, asks a model and waits for your approval, and its spending cap. Click a box for the controls that act there. You cannot yet drag or connect boxes on it; everything else (Build, Cases, Compare, Import, Settings, ready-made apps) opens as a window over it.'),
- ('Edit one action’s flow on the canvas','Settings to canvas and back, one action at a time','Alpha','In Settings, pick an action and choose “Edit this action’s flow on the canvas”. Its flow opens as boxes, and “Put it back in the design” writes the edit into that action only. A flow opened any other way does not change a design.'),
+ ('Edit one action’s flow in the flow editor','Settings to the flow editor and back, one action at a time','Alpha','In Settings, pick an action and choose “Edit this action’s flow in the flow editor”. Its flow opens as boxes, and “Put it back in the design” writes the edit into that action only. A flow opened any other way does not change a design.'),
  ('Template gallery','Starting apps in the Studio','Coming','Three templates ship in the Studio. There is no gallery.'),
  ('Talk to a chat app in the Studio','A chat view for chat-style apps','Coming','Not built. Chat apps’ cases run, but you cannot talk to one in the Studio.'),
  ('Import an agent from its code or description','Beyond the gateway','Coming','Not built. The gateway governs tool calls only.'),
@@ -745,11 +745,11 @@ design_steps = [
   do=['Under <b>Action</b> at the top, choose <b>list</b>.', 'In the <b>Parts</b> list on the left, press <b>judgeBatch</b>. (You can also drag a part onto a lane.)', 'Read the line under the canvas, then click <b>Check</b> at the top.', 'On the problem click <b>Open this step</b>. Under <b>Setting: judgement</b> choose <b>needs_action</b>.'],
   see='A new step at the end of the <b>list</b> action, and a line such as <i>Added judge_batch (judgeBatch) to the end of “list”</i>. The <b>Check</b> button now reads <b>Check (1)</b>, and the <b>Check</b> window says in plain words what is missing: a judgement. After you choose it, the button goes back to plain <b>Check</b>, which means no problems. In the step window, <b>It takes</b> shows where the step gets its input; the part you added was connected for you.',
   learn='The design is a line of steps for each action. Adding a step changes the design, and the checker runs again at once, so you see straight away when a change breaks something. Nothing here is saved until you save it from the app menu.'),
- dict(title='Open a flow on the canvas', status='Alpha', key=False, studio='#canvas', cap='Design · Canvas',
+ dict(title='Open a flow in the flow editor', status='Alpha', key=False, studio='#canvas', cap='Design · Flow editor',
   do=['Download the sample flow below. It is a content-moderation flow that sends high-risk items to a person.', 'In the Studio, click <b>Open a flow file</b>, choose the file and click <b>Load flow</b>.', 'Click <b>Check</b>. Then drag a box to move it, or drag a box from the list on the left onto the canvas.', 'Click <b>Save as a file</b> to keep your version.'],
   files=[('Sample flow','/start/sample-flow.json')],
   see='A map of six boxes joined by arrows: incoming content, classify severity, route by severity, a <b>Human review</b> box for high severity, a generated response for low and medium, and the result. After <b>Check</b>: <b>No problems</b>.',
-  learn='The canvas is the visual way to design: one box for each step, arrows for the order. The <b>Human review</b> box is where the flow stops to ask a person. It edits flows in the browser and keeps your work here; running a flow needs a server and is not part of the Studio. A flow opened this way does not change a design. To edit a design’s action, pick the action in Settings and choose <b>Edit this action’s flow on the canvas</b>.'),
+  learn='The flow editor is the visual way to design one flow: one box for each step, arrows for the order. The <b>Human review</b> box is where the flow stops to ask a person. It edits flows in the browser and keeps your work here; running a flow needs a server and is not part of the Studio. A flow opened this way does not change a design. To edit a design’s action, pick the action in Settings and choose <b>Edit this action’s flow in the flow editor</b>.'),
  dict(title='Generate real code from a design', status='Available today', key=False, pane='studio', studio='#design', cap='Design',
   do=['Follow the generator guide: write a design file, run the generator and get a standalone TypeScript project.', 'Run its tests.'],
   see='A project you can read, with its own tests, that runs on a scripted model with no network and no key.',
@@ -870,13 +870,38 @@ info_page('studio/about.html','THE STUDIO · ALPHA','The <em>Studio.</em>',
   </div>
 </section>
 
+<section class="section" id="canvases">
+  <div class="wrap">
+    <div class="section-eyebrow">TWO CANVASES</div>
+    <h2>Two canvases, and <em>which one to use.</em></h2>
+    <p class="lede">The Studio has two views that draw boxes, and there is a third, bigger canvas app that is not on this site. They do different jobs.</p>
+    <div class="table-wrap"><table class="plain-table">
+      <thead><tr><th>View</th><th>What it is</th></tr></thead>
+      <tbody>{rows([
+       ('The app view {st("Alpha")}','The Studio’s home screen. One app with several actions, each drawn as a lane of steps. Steps come from parts, and an action is a line of steps that can branch (if / else). It has limits, approvals and test cases, and it runs in your browser tab. It edits an app design file.'),
+       ('The flow editor {st("Alpha")}','Open it from the app menu with “Open the flow editor…”. It edits one flow at a time, as a file. It cannot run or deploy here, because that needs a server. It is joined to the app view one action at a time: in Settings choose “Edit this action’s flow in the flow editor”, then “Put it back in the design”.'),
+       ('The full canvas app {st("Available today")}','Has Run, Deploy and the rest, and needs a server. It is not on this website: it runs from the repository on your machine with Docker. <a class="text-link" href="/canvas">About the canvas</a>.'),
+      ])}</tbody>
+    </table></div>
+    <h3 style="margin-top:28px">Which one do I use?</h3>
+    <div class="table-wrap"><table class="plain-table">
+      <thead><tr><th>You want to</th><th>Use</th></tr></thead>
+      <tbody>{rows([
+       ('Build or run a small app, with limits, approvals and cases','The app view'),
+       ('Draw or edit one flow as a file','The flow editor'),
+       ('Run or deploy a flow','The full canvas app'),
+      ])}</tbody>
+    </table></div>
+  </div>
+</section>
+
 <section class="section alt" id="notyet">
   <div class="wrap">
     <div class="section-eyebrow">NOT BUILT YET</div>
     <h2>What it <em>cannot do yet.</em></h2>
     <ul class="plain-list">
       <li><b>No accounts, sharing or sync.</b> Projects live in your browser and in <code>.bah</code> files.</li>
-      <li><b>The canvas is joined to a design one action at a time.</b> You can open one action’s flow on the canvas panel and put the edit back; a flow opened any other way does not change a design. Running a flow needs a server and is not part of the Studio. {st("Coming")}</li>
+      <li><b>The flow editor is joined to a design one action at a time.</b> You can open one action’s flow in the flow editor and put the edit back; a flow opened any other way does not change a design. Running a flow needs a server and is not part of the Studio. {st("Coming")}</li>
       <li><b>No chat view.</b> Chat-style apps’ cases run, but you cannot talk to one in the Studio, so there are no chat templates. {st("Coming")}</li>
       <li><b>Hand-written steps do not run in the tab.</b> The sandbox is a guard, not a proof of containment.</li>
       <li><b>Not tried by hand in Safari</b>, and only Anthropic’s path has been tried live. OpenAI, OpenRouter and DeepSeek are built and tested with fake clients only.</li>

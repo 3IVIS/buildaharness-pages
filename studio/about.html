@@ -108,13 +108,30 @@ active_nav: building
   </div>
 </section>
 
+<section class="section" id="canvases">
+  <div class="wrap">
+    <div class="section-eyebrow">TWO CANVASES</div>
+    <h2>Two canvases, and <em>which one to use.</em></h2>
+    <p class="lede">The Studio has two views that draw boxes, and there is a third, bigger canvas app that is not on this site. They do different jobs.</p>
+    <div class="table-wrap"><table class="plain-table">
+      <thead><tr><th>View</th><th>What it is</th></tr></thead>
+      <tbody><tr><td><b>The app view {st("Alpha")}</b></td><td>The Studio’s home screen. One app with several actions, each drawn as a lane of steps. Steps come from parts, and an action is a line of steps that can branch (if / else). It has limits, approvals and test cases, and it runs in your browser tab. It edits an app design file.</td></tr><tr><td><b>The flow editor {st("Alpha")}</b></td><td>Open it from the app menu with “Open the flow editor…”. It edits one flow at a time, as a file. It cannot run or deploy here, because that needs a server. It is joined to the app view one action at a time: in Settings choose “Edit this action’s flow in the flow editor”, then “Put it back in the design”.</td></tr><tr><td><b>The full canvas app {st("Available today")}</b></td><td>Has Run, Deploy and the rest, and needs a server. It is not on this website: it runs from the repository on your machine with Docker. <a class="text-link" href="/canvas">About the canvas</a>.</td></tr></tbody>
+    </table></div>
+    <h3 style="margin-top:28px">Which one do I use?</h3>
+    <div class="table-wrap"><table class="plain-table">
+      <thead><tr><th>You want to</th><th>Use</th></tr></thead>
+      <tbody><tr><td><b>Build or run a small app, with limits, approvals and cases</b></td><td>The app view</td></tr><tr><td><b>Draw or edit one flow as a file</b></td><td>The flow editor</td></tr><tr><td><b>Run or deploy a flow</b></td><td>The full canvas app</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
 <section class="section alt" id="notyet">
   <div class="wrap">
     <div class="section-eyebrow">NOT BUILT YET</div>
     <h2>What it <em>cannot do yet.</em></h2>
     <ul class="plain-list">
       <li><b>No accounts, sharing or sync.</b> Projects live in your browser and in <code>.bah</code> files.</li>
-      <li><b>The canvas is joined to a design one action at a time.</b> You can open one action’s flow on the canvas panel and put the edit back; a flow opened any other way does not change a design. Running a flow needs a server and is not part of the Studio. <span class="st st-soon">Coming</span></li>
+      <li><b>The flow editor is joined to a design one action at a time.</b> You can open one action’s flow in the flow editor and put the edit back; a flow opened any other way does not change a design. Running a flow needs a server and is not part of the Studio. <span class="st st-soon">Coming</span></li>
       <li><b>No chat view.</b> Chat-style apps’ cases run, but you cannot talk to one in the Studio, so there are no chat templates. <span class="st st-soon">Coming</span></li>
       <li><b>Hand-written steps do not run in the tab.</b> The sandbox is a guard, not a proof of containment.</li>
       <li><b>Not tried by hand in Safari</b>, and only Anthropic’s path has been tried live. OpenAI, OpenRouter and DeepSeek are built and tested with fake clients only.</li>
