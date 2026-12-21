@@ -1041,15 +1041,34 @@ pre{
   <div class="wrap">
     <div class="eyebrow">THE CANVAS · OPEN SOURCE · PUBLIC ALPHA</div>
     <h1>Draw your harness,<br><em>compile it to code.</em></h1>
-    <p class="lede">A visual editor for agent flows. Place the steps, add the checks around them, and compile the same drawing to the framework you use. The full version, with running and deploying flows, runs on your own machine. A lighter version, for drawing, checking and saving flows, is in <a class="text-link" href="/studio/#canvas">the Studio</a> in your browser. Neither is joined to the app generator yet; the Studio will bring them together.</p>
+    <p class="lede">A visual editor for agent flows. Place the steps, add the checks around them, and compile the same drawing to the framework you use. It comes in two versions: a <b>flow editor in the Studio</b>, in your browser with nothing to install, and the <b>full canvas app</b> on your own machine, which can also run and deploy flows.</p>
     <div class="cta-row">
-      <a class="btn" href="#run">Run it locally ↓</a>
+      <a class="btn" href="/studio/#canvas">Open the flow editor in your browser →</a>
+      <a class="btn" href="#run" style="background:transparent;color:var(--ink);border-color:var(--line);">Run the full app locally ↓</a>
       <a class="btn" href="https://github.com/3IVIS/buildaharness" style="background:transparent;color:var(--ink);border-color:var(--line);">GitHub ↗</a>
     </div>
     <figure class="shot">
       <img src="/assets/img/canvas-harness.webp" width="1800" height="1012" alt="The canvas with a harness flow: gather evidence, update beliefs, check control state, run the task, verify, review, recover and ask a person to approve">
       <figcaption>A task with a harness around it: evidence, control state, verification, review, recovery and a person's approval.</figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-eyebrow">TWO VERSIONS</div>
+    <h2>In your browser, <em>or on your machine.</em></h2>
+    <div class="cell-grid cols-2">
+      <div class="cell"><h3>Flow editor in the Studio <span class="pchip warn">alpha</span></h3>
+        <p><b>Where:</b> in your browser, at <a class="text-link" href="/studio/#canvas">buildaharness.com/studio</a>. No account, nothing to install.</p>
+        <p><b>What you can do:</b> open, draw, check and save one flow as a file. Edit one action of a Studio app and put it back.</p>
+        <p><b>Use it to</b> draw or edit a flow, or change an app's action.</p></div>
+      <div class="cell"><h3>Full canvas app <span class="pchip ok">available</span></h3>
+        <p><b>Where:</b> on your machine, with Docker. Not hosted on this site.</p>
+        <p><b>What you can do:</b> run, deploy and the rest, which need a server.</p>
+        <p><b>Use it to</b> run or deploy a flow.</p></div>
+    </div>
+    <p class="fine">The Studio's home screen, the app view, is a different view again: one app with several actions. <a class="text-link" href="/studio/about#canvases">Which one to use</a>.</p>
   </div>
 </section>
 
