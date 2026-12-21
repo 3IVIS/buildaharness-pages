@@ -126,3 +126,12 @@ footer{
   color:var(--ink-3);
   font-style:italic;
 }
+
+.full-nav-menu .nav-h{padding:10px 18px 4px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.55}
+.full-nav-menu .nav-group{border-top:1px solid var(--line,rgba(128,128,128,.25));margin-top:6px}
+.full-nav-menu .nav-group>summary{cursor:pointer;padding:9px 18px;opacity:.8;list-style:none}
+.full-nav-menu .nav-group>summary::after{content:" +"}
+.full-nav-menu .nav-group[open]>summary::after{content:" \2212"}
+.full-nav-menu .nav-group>summary::-webkit-details-marker{display:none}
+.full-nav-menu .nav-group a{display:block;padding-left:28px}
+.full-nav-menu{max-height:calc(100vh - 80px);overflow-y:auto}

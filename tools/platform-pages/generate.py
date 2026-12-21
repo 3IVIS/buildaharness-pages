@@ -3,7 +3,7 @@
 Run from anywhere:  python3 tools/platform-pages/generate.py
 
 It WRITES (overwrites) these pages, so edit the text here, not in the HTML:
-  index.html, what-we-are-building.html, roadmap.html, today-vs-coming.html,
+  index.html,
   studio/about.html, safety.html, telemetry.html, keys.html, start/build.html,
   start/design.html, start/import.html
 The consent/analytics head block is copied from build.html. Steps in the /start walkthroughs
@@ -245,7 +245,7 @@ home_body = f"""
         <a class="btn" href="/start/import">Start with Import →</a>
       </div>
     </div>
-    <p class="fine opt-note">Each path is a walkthrough where you do each step, with the live Studio beside the instructions. Build and Import are in alpha. <a class="text-link" href="/today-vs-coming">What exists today</a></p>
+    <p class="fine opt-note">Each path is a walkthrough where you do each step, with the live Studio beside the instructions. Build and Import are in alpha. <a class="text-link" href="/studio/about">About the Studio</a></p>
   </div>
 </section>
 
@@ -269,243 +269,6 @@ page('index.html',
      'Build A Harness: build AI apps you can trust',
      'Describe what you want, decide what it may do, and see how it behaves. Open-source parts for approval, undo, spending caps and untrusted-content handling, a generator, a flow canvas and three apps built from them. Public alpha.',
      'https://buildaharness.com/', 'home', home_body, jsonld=JSONLD)
-
-# ============================================================ what we are building
-wwab = f"""
-<section class="hero page-hero">
-  <div class="wrap">
-    <div class="eyebrow">THE DIRECTION · PARTLY BUILT</div>
-    <h1>What we are <em>building.</em></h1>
-    <p class="hero-sub">One place where anyone can make an AI app they can trust, and developers can go as deep as they like.</p>
-    <p class="lede">Each place below has one label. <b>Available today</b> and <b>Alpha</b> can be used now; <b>Coming</b> cannot. The Studio runs in your browser, and <code class="inline-code">bah</code> runs from the open-source repository; neither is a finished product. There are no dates.</p>
-  </div>
-</section>
-
-<section class="section" id="build">
-  <div class="wrap">
-    <div class="section-eyebrow">BUILD · {st('Alpha')}</div>
-    <h2>Building an app, <em>step by step.</em></h2>
-    <p class="section-lede">You say what you want. You decide what the app may do. You try it. Four ideas matter along the way, and the <a class="text-link" href="/start/build">Build walkthrough</a> has you try each one.</p>
-    <figure class="ask-card" style="margin:0 0 28px;" aria-label="Illustration of an approval step">
-      <div class="ask-head"><span class="ask-dot"></span> Needs your approval</div>
-      <div class="ask-body">
-        <div class="ask-line"><b>Wants to:</b> send an email</div>
-        <div class="ask-line"><b>To:</b> a.example@example.com</div>
-        <div class="ask-line ask-warn">This cannot be undone once sent.</div>
-        <div class="ask-actions"><span class="ask-btn ask-yes">Send</span><span class="ask-btn">Don’t send</span></div>
-      </div>
-      <figcaption>An example of the approval step. The content is made up.</figcaption>
-    </figure>
-    <div class="cell-grid cols-2">
-      <div class="cell"><h3>Approval</h3><p>The app shows you exactly what it is about to do and waits for your yes. If the details change after you looked, it asks again.</p></div>
-      <div class="cell"><h3>Undo</h3><p>Changes are recorded so you can take them back. Some things, such as a sent email, cannot be taken back, so the app tells you before it does them.</p></div>
-      <div class="cell"><h3>Spending cap</h3><p>You set the most the app may spend on model calls. When it reaches that, it stops.</p></div>
-      <div class="cell"><h3>Outside text is data</h3><p>An email or a web page may contain instructions meant to trick an AI. The app treats such text as something to read, not something to obey. This lowers the risk. It does not remove it.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section alt" id="studio">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <div class="section-eyebrow">THE STUDIO · {st('Alpha')}</div>
-        <h2 style="font-size:32px;">A web app to <em>make and try apps.</em></h2>
-      </div>
-      <div>
-        <p>Describe an app in your own words, or pick a small template. Read what it can do, what it asks first and what leaves your machine. Choose how careful it is. Try it in your browser with your own model key, and take the project with you as one file.</p>
-        <p>You can open it now at <a class="text-link" href="/studio/">buildaharness.com/studio</a>: there is no account and nothing to install, and it is an early alpha. The key is kept only for the tab. The canvas is in the Studio too (under Design), but it does not yet show your app as a map. <a class="text-link" href="/studio/about">What the Studio can do today</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="bah">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <div class="section-eyebrow">THE COMMAND LINE · {st('Alpha')}</div>
-        <h2 style="font-size:32px;"><code class="inline-code" style="font-size:28px;">bah</code>, <em>on your own machine.</em></h2>
-      </div>
-      <div>
-        <p>A program for your own machine, for apps that need your files, long jobs or other things a browser tab should not do. The same project opens in the Studio and in <code class="inline-code">bah</code>. Today it can inspect, test, run, compare, measure and pack a project, and put a gateway in front of an agent.</p>
-        <p>It runs from the repository. There is no installer, no desktop app and no update check yet, so it is not on npm. An assistant that installs and updates properly already exists: <a class="text-link" href="https://myaielia.com/install">Aielia</a>. {st('Available today')}</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section alt" id="import">
-  <div class="wrap">
-    <div class="section-eyebrow">THREE ENTRY POINTS</div>
-    <h2>Build, Design, Import. <em>One project underneath.</em></h2>
-    <div class="cell-grid cols-3">
-      <div class="cell"><div class="lane-top">{st('Alpha')}</div><h3>Build</h3><p>Describe the app in your own words. You get a design you can read, with what it can do, what it asks first and what leaves your machine. Needs your own model key.</p></div>
-      <div class="cell"><div class="lane-top">{st('Available today')}</div><h3>Design</h3><p>Choose the steps, tools and limits yourself: the Studio's design view, a design file plus the generator, and the canvas. The canvas opens as a panel over the design and can edit one action’s flow; one place that joins the canvas and the generator is not built yet.</p></div>
-      <div class="cell"><div class="lane-top">{st('Alpha')}</div><h3>Import</h3><p>Bring an agent you already have and put your approval, a spending limit and an audit record in front of its tool calls. It is narrow on purpose: it governs only the calls that pass through it, and it cannot see anything else the agent does.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="levels">
-  <div class="wrap">
-    <div class="section-eyebrow">SAFETY LEVELS · {st('Alpha')}</div>
-    <h2>Three levels, <em>and what is under each.</em></h2>
-    <p class="section-lede">You pick a level in the Studio, and it is saved in the project. A level only moves limits the app already has. <a class="text-link" href="/safety">The exact values</a>.</p>
-    <div class="table-wrap"><table class="plain-table">
-      <thead><tr><th>Level</th><th>What it means</th></tr></thead>
-      <tbody>
-        <tr><td><b>Ask me first</b></td><td>The app asks before it changes anything, holds what it sends for a short moment, handles only a few things at once, and stops early if it is spending money.</td></tr>
-        <tr><td><b>Ask for big things</b> (default)</td><td>The app asks before anything big or hard to undo, and stops when it has spent the amount you set.</td></tr>
-        <tr><td><b>Ask only when it’s risky</b></td><td>The app does small, easy-to-undo things on its own and asks only when something could cause real trouble. You turn this on yourself, and the risks are shown first.</td></tr>
-      </tbody>
-    </table></div>
-  </div>
-</section>
-
-<section class="section alt" id="improve">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <div class="section-eyebrow">SEEING HOW IT BEHAVES</div>
-        <h2 style="font-size:32px;">Try it on realistic cases, <em>then compare.</em></h2>
-      </div>
-      <div>
-        <p>Scripted cases that need no model and no key, in the Studio and with <code class="inline-code">bah test</code>: {st('Alpha')} Comparing two versions of an app on the same cases, and having a model suggest more cases: {st('Alpha')}</p>
-        <p>Running the cases several times with a real model and reading how often it agrees with the recorded answers, with its uncertainty: {st('Alpha')} It is a small sample on easy cases, not a reliability figure, and the report says so. Reports for people who do not use a terminal are not built yet.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="open">
-  <div class="wrap">
-    <div class="section-eyebrow">OPEN AND PAID</div>
-    <h2>What is open, <em>and what costs money.</em></h2>
-    <p class="section-lede">The libraries, the Studio and the local runtime are open source. Today “open” means the existing Apache 2.0 repository, where the code for the Studio and <code class="inline-code">bah</code> lives. The licence for what is released later is not yet decided. You always pay your own model provider, and we do not sell model calls.</p>
-    <p class="section-lede">What we plan to charge for first is a hosted runtime, for apps that must keep running while your computer is off, with scheduling and managed secrets. Team features come after that, then governance for larger organisations. There is no hosted product, no price and no date. Anything that runs on your machine and is open stays open.</p>
-  </div>
-</section>
-
-<section class="section alt" id="honest">
-  <div class="wrap">
-    <div class="note-box"><b>An honest note.</b> In our own tests, most of the extra checks we built did not change whether a capable model got the answer right. What we can show is control: approval tied to what you were shown, undo, spending caps, outside text treated as data, and a record of what happened. We do not claim better answers.</div>
-  </div>
-</section>
-
-<section class="section" id="today">
-  <div class="wrap">
-    <div class="section-eyebrow">WHAT YOU CAN USE TODAY</div>
-    <h2>Four things <em>that already work.</em></h2>
-    <div class="cell-grid cols-2">
-      <div class="cell"><h3><a href="/libraries">The libraries</a></h3><p>Open-source parts on npm: approval, undo, spending caps, untrusted-content handling and more. Public alpha, 0.x.</p></div>
-      <div class="cell"><h3><a href="/build#generate">The generator and exporter</a></h3><p>Write an app as a design file and generate a standalone project. Export to four frameworks, partly.</p></div>
-      <div class="cell"><h3><a href="/canvas">The canvas</a></h3><p>Draw flows and compile them. It runs on your machine.</p></div>
-      <div class="cell"><h3><a href="https://myaielia.com">Aielia</a></h3><p>An assistant that asks before it acts, built from the parts.</p></div>
-    </div>
-    <p class="home-more"><a class="text-link" href="/today-vs-coming">The full list, with status →</a></p>
-  </div>
-</section>
-"""
-page('what-we-are-building.html',
-     'What we are building | Build A Harness',
-     'The Studio, the bah command line, three entry points (Build, Design, Import), three safety levels and what is open and paid. Most of it is not built yet; each item says so.',
-     'https://buildaharness.com/what-we-are-building', 'building', wwab)
-
-# ============================================================ roadmap
-steps = [
- ('Libraries, generator, exporter, canvas','Add approval, undo and spending caps; generate an app from a design file; compile flows to four frameworks.','Available today','public alpha, 0.x'),
- ('Aielia Chat, Write, Email','Use an assistant that asks before it acts.',None,'Chat available, Write alpha, Email in development'),
- ('1. The Studio and portable projects','Pick a template, add a key, run it in the browser, see what it did, export the project as one file.','Alpha','open it in your browser; early alpha'),
- ('2. The program for your machine','Run the same project on your own files, from the command line.','Alpha','bah runs from the repository; no installer or desktop app yet'),
- ('3. Guided building','Describe an app in your own words; choose a safety level; see what it will and will not do on its own.','Alpha','in the Studio; chat apps cannot be talked to there yet'),
- ('4. Seeing how it behaves','Test cases, compare two versions, run them with a real model and read how uncertain the result is.','Alpha','small samples only'),
- ('5. Bring an existing agent','Put approval and spending limits in front of an agent you did not build here.','Alpha','a gateway for tool calls; one agent tried'),
- ('6. Hosting and teams','Run apps always on; share projects; team controls.','Coming','the first paid part'),
-]
-rows=''
-for name,what,label,note in steps:
-    lab = st(label) if label else f'{st("Available today")} {st("Alpha")} {st("In development")}'
-    rows += f'<tr><td><b>{esc(name)}</b></td><td>{esc(what)}</td><td>{lab}{"<br><span class=fine>"+esc(note)+"</span>" if note else ""}</td></tr>'
-roadmap = f"""
-<section class="hero page-hero">
-  <div class="wrap">
-    <div class="eyebrow">NO DATES · IN ORDER</div>
-    <h1>The <em>roadmap.</em></h1>
-    <p class="hero-sub">What is available, what is in alpha, and what comes next.</p>
-    <p class="lede">We do not give dates. Steps 1, 3 and most of 4 can be tried in your browser today; steps 2 and 5 run from the repository on your own computer. A step is finished when it is released and easy to use, not when it is announced. The order can change, and this page changes with it.</p>
-  </div>
-</section>
-<section class="section" id="steps">
-  <div class="wrap">
-    <div class="table-wrap"><table class="plain-table">
-      <thead><tr><th>Step</th><th>What a person can do</th><th>State</th></tr></thead>
-      <tbody>{rows}</tbody>
-    </table></div>
-    <div class="note-box"><b>How to follow along.</b> Work happens in the open at <a class="text-link" href="https://github.com/3IVIS/buildaharness">github.com/3IVIS/buildaharness</a>, and questions go to <a class="text-link" href="https://github.com/3IVIS/buildaharness/discussions">Discussions</a>. For what each step means, read <a class="text-link" href="/what-we-are-building">what we are building</a>. For exactly what works now, see <a class="text-link" href="/today-vs-coming">today vs coming</a>.</div>
-  </div>
-</section>
-"""
-page('roadmap.html','Roadmap | Build A Harness',
-     'What is available now and what comes next for Build A Harness, in order, without dates: libraries and apps today; the Studio, the command line, guided building, testing, import and hosting to come.',
-     'https://buildaharness.com/roadmap','roadmap',roadmap)
-
-# ============================================================ today vs coming
-T = [
- ('Parts you install','@buildaharness/runtime 0.5.0 and other libraries','Available today','On npm, Apache 2.0, all 0.x (a minor release can change behaviour). Approval, undo, spending cap, untrusted-content handling, memory rules, tool loop, test kit.'),
- ('Parts catalogue','296 parts, all in the released runtime','Available today','Counted from the catalogue on 16 December 2026. See <a class="text-link" href="/parts">all parts</a>.'),
- ('App design file and generator','@buildaharness/app-generator 0.2.0','Available today','Writes a standalone Node command-line TypeScript project, with tests on a scripted model. It does not produce a browser app.'),
- ('Exporter','@buildaharness/app-exporter 0.2.0','Available today','LangGraph, CrewAI, Microsoft Agent Framework and Mastra. Support is partial for every target; designs that use tools, loops or memory sections are refused.'),
- ('Flow canvas','29 node types (16 execution, 13 harness)','Available today','Runs on your machine with Docker, or as an embeddable React component. Harness nodes are graded partial on all four targets. No hosted canvas.'),
- ('Scripted test runner','Runtime test kit and generated tests','Available today','Runs without a network or a key.'),
- ('Aielia Chat','CLI, browser build, desktop app','Available today','Version 0.3.15 on npm; desktop 0.1.14. Desktop installers are not signed.'),
- ('Aielia Write','Browser and desktop','Alpha',''),
- ('Aielia Email','Desktop app','In development','Not available. No timing is promised.'),
- ('<a class="text-link" href="/studio/">The Studio</a>','Describe, design, run, compare and export a project in the browser','Alpha','Open it at <a class="text-link" href="/studio/">buildaharness.com/studio</a>. It runs in your browser tab, with no account and nothing to install, and is an early alpha. Three templates. Chat apps cannot be talked to in it yet. Tried in Chromium, Firefox and WebKit by script; not hands-on in Safari.'),
- ('Describe an app','Build entry point, in the Studio','Alpha','A model drafts a design from your words, a checker vets it, and nothing is applied until you say so. Needs your own model key.'),
- ('<code class="inline-code">bah</code>','Inspect, test, run, compare, measure, pack and gateway','Alpha','Runs from the repository. Not published: no installer, no update check, no desktop app, no keychain (it reads keys from the environment).'),
- ('Project file (.bah)','One portable project, a folder or a single file','Alpha','Holds the design, cases and settings, never a key or your documents. Opens in the Studio and in <code>bah</code>. See <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/platform/project-format.md">the format</a>.'),
- ('<a class="text-link" href="/safety">Safety levels</a>','Ask me first, Ask for big things, Ask only when it’s risky','Alpha','Chosen in the Studio, saved in the project. They move limits the app already has.'),
- ('Comparing versions, suggested cases, measuring','Seeing how it behaves','Alpha','Compare two versions of one app on its cases with a pretend model; a model can suggest cases; <code>bah measure</code> runs cases with a real model and reports how often it agrees, with intervals. Small samples. No reliability claim.'),
- ('Gateway for an existing agent','Import entry point: <code>bah gateway</code>','Alpha','Approval, a spending limit, a call limit and an audit file in front of tool calls, over HTTP or in front of an MCP server. Tried with one agent (Claude Code). It governs only calls routed through it.'),
- ('<a class="text-link" href="/telemetry">Usage counts</a>','Optional counters, kept on your device','Alpha','Off unless you tick a box in the Studio. Nothing is sent anywhere. Sending counts to us is not built.'),
- ('<a class="text-link" href="/keys">Key handling</a>','Session only in the browser; environment in <code>bah</code>','Alpha','No remember-on-this-device option, no keychain, no proxy option yet.'),
- ('The flow editor in the Studio','Open, edit, check and save one flow at a time, in the browser','Alpha','In the app menu choose “Open the flow editor…”. It opens as a wide panel over the app. No account and no server; your work is kept in this browser and you save flows as files. It is joined to an app’s design one action at a time (see the next row), and running a flow needs a server and is not part of it.'),
- ('The app on the canvas','The Studio opens on your app, one lane of boxes for each action','Alpha','Shows where an app reads, asks a model and waits for your approval, and its spending cap. Click a box for the controls that act there. You cannot yet drag or connect boxes on it; everything else (Build, Cases, Compare, Import, Settings, ready-made apps) opens as a window over it.'),
- ('Edit one action’s flow in the flow editor','Settings to the flow editor and back, one action at a time','Alpha','In Settings, pick an action and choose “Edit this action’s flow in the flow editor”. Its flow opens as boxes, and “Put it back in the design” writes the edit into that action only. A flow opened any other way does not change a design.'),
- ('Template gallery','Starting apps in the Studio','Coming','Three templates ship in the Studio. There is no gallery.'),
- ('Talk to a chat app in the Studio','A chat view for chat-style apps','Coming','Not built. Chat apps’ cases run, but you cannot talk to one in the Studio.'),
- ('Import an agent from its code or description','Beyond the gateway','Coming','Not built. The gateway governs tool calls only.'),
- ('Accounts, sharing and sync','Beyond one browser','Coming','Not built. The Studio stays account-free for now.'),
- ('Hosted runtime and teams','Always-on apps, scheduling, managed secrets','Coming','Not built. It will be the first paid part. No price, no date.'),
-]
-rows=''
-for a,b,l,n in T:
-    rows += f'<tr><td><b>{a}</b><br><span class="fine">{b}</span></td><td>{st(l)}</td><td>{n}</td></tr>'
-tvc = f"""
-<section class="hero page-hero">
-  <div class="wrap">
-    <div class="eyebrow">CHECKED 17 DECEMBER 2026</div>
-    <h1>Today <em>vs coming.</em></h1>
-    <p class="hero-sub">What works now, and what does not exist yet.</p>
-    <p class="lede">One label for each item. Alpha means it runs and you can try it, but it is early and rough. The Studio opens in your browser; the rest run from the open-source repository. If it says Coming, it is not built, and nothing on this site shows a screenshot or a command for it.</p>
-  </div>
-</section>
-<section class="section" id="inventory">
-  <div class="wrap">
-    <div class="legend">{st('Available today')} runs now &nbsp; {st('Alpha')} runs, expect rough edges &nbsp; {st('In development')} being built, not available &nbsp; {st('Coming')} planned, not built</div>
-    <div class="table-wrap"><table class="plain-table inv">
-      <thead><tr><th>Item</th><th>Status</th><th>Notes</th></tr></thead>
-      <tbody>{rows}</tbody>
-    </table></div>
-    <div class="note-box"><b>Limits to know about.</b> Public alpha: the packages are 0.x and will change. A key kept in a browser is exposed to anything that runs in that page. Marking outside text as data lowers the risk of a hijacked app and does not remove it. Exports to other frameworks are partial. The details are in the <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/threat-model.md">threat model</a>.</div>
-  </div>
-</section>
-"""
-page('today-vs-coming.html','Today vs coming | Build A Harness',
-     'What exists today: libraries, generator, exporter, canvas and the Aielia apps are available; the Studio (in your browser), bah, safety levels, comparing and the gateway run in alpha; accounts, a map view and hosting are still coming.',
-     'https://buildaharness.com/today-vs-coming','status',tvc)
-
 
 # ============================================================ guided paths (do-it wizards)
 import os
@@ -855,7 +618,7 @@ path_page('import','Alpha','Import an agent <em>you already have.</em>',
  '<div class="cell-grid cols-3">'+
  choice('Read the gateway guide','Policy, approval, limits, the MCP and Python forms, and what was tried.',REPO+'/blob/main/docs/platform/gateway.md','Read the guide ↗','Alpha')+
  choice('Build an app with the limits built in','Instead of limiting an agent from outside, design one that asks first from the start.','/start/build','Start with Build →','Alpha')+
- choice('Read the limits','The gateway governs the calls that pass through it. Nothing else.','/what-we-are-building#import','Read the plan →')+
+ choice('Read the limits','The gateway governs the calls that pass through it. Nothing else.','https://github.com/3IVIS/buildaharness/blob/main/docs/threat-model.md','Read the threat model ↗')+
  '</div>',
  '',
  'Put approval, a spending limit and an audit record in front of an existing AI agent: set the rules, play the agent in a practice gateway on the page, and read the record. Alpha.', gw=True)
@@ -870,7 +633,7 @@ def info_page(path, eyebrow, h1, sub, lede, sections, desc, canonical_path):
     <h1>{h1}</h1>
     <p class="hero-sub">{sub}</p>
     <p class="lede">{lede}</p>
-    <p class="crumb"><a class="text-link" href="/roadmap">Roadmap</a> · <a class="text-link" href="/today-vs-coming">Today vs coming</a></p>
+    <p class="crumb"><a class="text-link" href="/studio/about">About the Studio</a> · <a class="text-link" href="/safety">Safety levels</a> · <a class="text-link" href="/keys">Keys</a></p>
   </div>
 </section>
 {sections}

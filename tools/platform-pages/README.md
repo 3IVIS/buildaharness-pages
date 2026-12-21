@@ -1,7 +1,6 @@
 # Platform pages generator
 
-`generate.py` writes the front page, the three `/start/*` walkthroughs, the roadmap, "Today vs coming",
-"What we are building" and the Studio, safety, telemetry and keys pages. Edit the text in the script and run
+`generate.py` writes the front page, the three `/start/*` walkthroughs, and the Studio, safety, telemetry and keys pages. Edit the text in the script and run
 
     python3 tools/platform-pages/generate.py
 

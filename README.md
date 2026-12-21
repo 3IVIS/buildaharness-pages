@@ -18,19 +18,19 @@ the observatory indexes. Apache 2.0.
 ## Pages to keep in step
 
 Every capability carries one label: **Available today**, **Alpha**, **In development** or **Coming**. Nothing that is not built
-gets a screenshot or an install command. `today-vs-coming.html` is the single inventory: when something ships, change its row
-there first, then the front page, `roadmap.html`, `what-we-are-building.html` and `llms.txt`. Counts (parts, node types,
+gets a screenshot or an install command. `studio/about` (generated) holds the Studio inventory: when something ships, change its row
+there first, then the front page and `llms.txt`. Counts (parts, node types,
 services) come from the product repo's `docs/stats.md` and `parts.json`, not from memory.
 
 ## Generated pages
 
 `studio/` is the built Studio (a static app from the product repo), not hand-written. Rebuild it with `tools/build-studio.sh` whenever the Studio changes, review `git diff --stat studio/`, and commit. The wizards in `/start/*` embed it in a frame.
 
-The front page, `/start/*`, roadmap, today-vs-coming, what-we-are-building, studio, safety, telemetry and keys are generated: edit `tools/platform-pages/generate.py` and run it (see `tools/platform-pages/README.md`).
+The front page, `/start/*`, studio, safety, telemetry and keys are generated: edit `tools/platform-pages/generate.py` and run it (see `tools/platform-pages/README.md`).
 
 ## What exists today
 
-See `today-vs-coming.html` for the full list with status. In short, available today:
+In short, available today (the roadmap, "What we are building" and "Today vs coming" pages were removed; status is now on each page):
 
 - **Libraries** on npm (`@buildaharness/runtime`, `harness`, `app-node`, `flow-spec`, `app-generator`, `app-exporter`, plus `react` and `canvas`): approval, undo, spending caps, untrusted-content handling, memory rules, the tool loop and a test kit. 296 parts.
 - **App design file, generator and exporter**: a design file becomes a standalone TypeScript project; exports to LangGraph, CrewAI, Mastra and Microsoft Agent Framework are partial.
