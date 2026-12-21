@@ -211,6 +211,12 @@ home_body = f"""
   </div>
 </section>
 
+<section class="section" id="why" style="padding-top:0;padding-bottom:8px">
+  <div class="wrap">
+    <p style="max-width:62ch;margin:0;font-size:17px;line-height:1.55"><b>Why this exists.</b> An app that can act on your files or your mail needs approval before it changes anything, a way to undo, and a spending cap. Build A Harness gives you those as shared, open-source parts, and a Studio where you can try a small app in your browser without an account. It is for people who want to try a small AI app safely, and for developers who want approval, undo and spending limits in their own code. It is an early alpha.</p>
+  </div>
+</section>
+
 <section class="section" id="keystrip" style="padding-top:0;padding-bottom:8px">
   <div class="wrap">
     <div class="note-box" style="margin:0"><b>Already have a model key?</b> <a class="text-link" href="/studio/#key">Add your key</a>. {KEY_NOTE_ALPHA} No key yet: get one from <a class="text-link" href="/get-a-key/openrouter">OpenRouter</a>, <a class="text-link" href="/get-a-key/anthropic">Anthropic</a>, <a class="text-link" href="/get-a-key/openai">OpenAI</a> or <a class="text-link" href="/get-a-key/deepseek">DeepSeek</a>. Running the ready-made apps’ cases needs no key.</div>
@@ -693,6 +699,15 @@ info_page('studio/about.html','THE STUDIO · ALPHA','The <em>Studio.</em>',
        ('Run or deploy a flow','The full canvas app'),
       ])}</tbody>
     </table></div>
+  </div>
+</section>
+
+<section class="section" id="for-developers">
+  <div class="wrap">
+    <div class="section-eyebrow">FOR DEVELOPERS</div>
+    <h2>The same parts, <em>in your own code.</em></h2>
+    <p class="lede" style="max-width:62ch">The Studio is built from open-source parts for approval, undo and spending limits. Use them directly in your own project.</p>
+    <div class="cta-row"><a class="btn" href="/build">Developer guide →</a><a class="btn btn-ghost" href="/libraries">Libraries</a><a class="btn btn-ghost" href="/parts">All parts</a><a class="btn btn-ghost" href="https://github.com/3IVIS/buildaharness/tree/main/docs">Documentation ↗</a></div>
   </div>
 </section>
 
