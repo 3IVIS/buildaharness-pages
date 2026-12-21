@@ -73,7 +73,7 @@ active_nav: {active}
 <meta name="theme-color" content="#4F46E5">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/site-base.css?v=20261209">
-<link rel="stylesheet" href="/assets/library.css?v=20261218">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
 <link rel="stylesheet" href="/assets/site-nav.css">
 {jsonld}
 </head>
@@ -91,6 +91,7 @@ active_nav: {active}
 </body>
 </html>
 """
+    os.makedirs(os.path.dirname(SITE + path), exist_ok=True)
     open(SITE + path, 'w').write(out)
 
 def install(cmd):
@@ -171,11 +172,48 @@ def card(kind_label, title, body_html, foot=''):
         {foot}
       </div>"""
 
+
+# ---- model-key guides: wording from packages/runtime/src/provider-guides.ts in the product repo (shared with Aielia)
+KEY_GUIDES = [
+ dict(slug='openrouter', name='OpenRouter', blurb='Best if you’re new to this: one account for many AI models, prepaid credits, and spending limits you control.',
+  url='https://openrouter.ai/keys', label='openrouter.ai/keys', prefix='sk-or-',
+  steps=['Go to <a class="text-link" href="https://openrouter.ai">openrouter.ai</a> and sign up (Google, GitHub or email all work).',
+   'Add a few dollars of credit at <a class="text-link" href="https://openrouter.ai/settings/credits">openrouter.ai/settings/credits</a>. $5 goes a long way. Credits are prepaid, so you can’t spend more than you add. Leave “auto top-up” off unless you want it.',
+   'Open <a class="text-link" href="https://openrouter.ai/keys">openrouter.ai/keys</a>, click “+ New key”, name it “Buildaharness”, choose an expiration, and copy the key right away.'],
+  safety=dict(title='Set a spending limit (recommended, 2 minutes)', url='https://openrouter.ai/workspaces/default/guardrails', label='openrouter.ai/workspaces/default/guardrails',
+   steps=['Open the Guardrails page and click “New Guardrail”.',
+    'Set a spending cap in dollars, for example $5 per month. Requests are refused once it is reached, so a runaway task can’t surprise you.',
+    'Optional: under model or provider allowlists, pick only the models you’re happy to use (leave empty to allow all).',
+    'Save it, then assign it to the key you just created.'])),
+ dict(slug='anthropic', name='Anthropic (Claude)', blurb='Direct from the makers of Claude. Pay-as-you-go with prepaid credit.',
+  url='https://console.anthropic.com/settings/keys', label='console.anthropic.com/settings/keys', prefix='sk-ant-',
+  steps=['Go to <a class="text-link" href="https://console.anthropic.com">console.anthropic.com</a> and sign up or sign in.',
+   'Add a few dollars of credit under Billing (the API is billed separately from a Claude chat subscription).',
+   'Open <a class="text-link" href="https://console.anthropic.com/settings/keys">console.anthropic.com/settings/keys</a>, click “Create Key”, and copy it right away.']),
+ dict(slug='openai', name='OpenAI (ChatGPT models)', blurb='Pay-as-you-go. Needs billing enabled on your OpenAI account.',
+  url='https://platform.openai.com/api-keys', label='platform.openai.com/api-keys', prefix='sk-',
+  steps=['Go to <a class="text-link" href="https://platform.openai.com">platform.openai.com</a> and sign up or sign in.',
+   'Add a few dollars of credit under Billing (the API is billed separately from a ChatGPT subscription).',
+   'Open <a class="text-link" href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a>, click “Create new secret key”, and copy it right away.']),
+ dict(slug='deepseek', name='DeepSeek', blurb='DeepSeek’s own API: very low prices and a long context. Pay-as-you-go with prepaid balance.',
+  url='https://platform.deepseek.com/api_keys', label='platform.deepseek.com/api_keys', prefix='sk-',
+  steps=['Go to <a class="text-link" href="https://platform.deepseek.com">platform.deepseek.com</a> and sign up or sign in.',
+   'Top up a few dollars of balance under Top up (usage is deducted from it).',
+   'Open <a class="text-link" href="https://platform.deepseek.com/api_keys">platform.deepseek.com/api_keys</a>, click “Create new API key”, and copy it right away.']),
+]
+KEY_NOTE_ALPHA = 'In the Studio the key is held in memory for the tab only. It is never written to storage or put in the address, and it goes only to the provider you choose.'
+
 home_body = f"""
 <section class="hero page-hero">
   <div class="wrap">
     <h1>Build AI apps<br><em>you can trust.</em></h1>
     <p class="hero-sub">Apps that ask before they act, and that you control. Choose how you want to start.</p>
+  </div>
+</section>
+
+<section class="section" id="keystrip" style="padding-top:0;padding-bottom:8px">
+  <div class="wrap">
+    <div class="note-box" style="margin:0"><b>Already have a model key?</b> <a class="text-link" href="/studio/#key">Add your key</a>. {KEY_NOTE_ALPHA} No key yet: get one from <a class="text-link" href="/get-a-key/openrouter">OpenRouter</a>, <a class="text-link" href="/get-a-key/anthropic">Anthropic</a>, <a class="text-link" href="/get-a-key/openai">OpenAI</a> or <a class="text-link" href="/get-a-key/deepseek">DeepSeek</a>. Running the ready-made apps’ cases needs no key.</div>
   </div>
 </section>
 
@@ -552,7 +590,7 @@ GW_JS = r"""<script>
 def render_step(k, d):
     wip = d['status']=='Coming'
     chip = st(d['status'])
-    if d.get('key') is True: tag = '<span class="wz-tag wz-tag-key">Uses your model key</span>'
+    if d.get('key') is True: tag = '<span class="wz-tag wz-tag-key">Uses your model key</span> <a class="wz-keylink" href="/studio/#key" target="_blank" rel="noopener">Add it</a> · <a class="wz-keylink" href="/get-a-key/openrouter" target="_blank" rel="noopener">How to get one</a>'
     elif d.get('key') is False: tag = '<span class="wz-tag">No key needed</span>'
     else: tag = ''
     attrs = f' data-pane="{d.get("pane","studio")}"' + (f' data-studio="{d["studio"]}"' if d.get('studio') else '') + (f' data-cap="{esc(d["cap"])}"' if d.get('cap') else '')
@@ -686,7 +724,7 @@ build_steps = [
   see='<b>All 5 cases pass</b>, with a line for each case, such as <i>passes: 02-empty-folder.json</i>.',
   learn='A case is a short, scripted run of the app with a <b>pretend model</b>, so it costs nothing and needs no key. It checks that the app does what its design says. It cannot tell you whether a real model gives good answers. That comes later.'),
  dict(title='Say what you want', status='Alpha', key=True, studio='#build', cap='Build · Describe an app',
-  note='<b>This step calls a model with your key</b>, up to three calls for one draft. Your key is kept in the Studio tab until you close it and is sent only to the provider you pick.',
+  note='<b>This step calls a model with your key</b>, up to three calls for one draft. Your key is held in memory for the Studio tab, not stored, and is sent only to the provider you pick. <a class="text-link" href="/keys">How keys are handled</a>.',
   do=['In the Studio, choose your provider, paste your key and click <b>Use for this tab</b>.', 'Under <b>What should it do?</b> type something concrete, for example: <i>Read the support emails in a folder and tell me which are urgent, with a one-line reason.</i>', 'Click <b>Draft a design</b>.'],
   see='A draft design with a plain-language summary: what the app can do, what it asks you first, and what leaves your machine. If the model had to leave a part out, it lists it. Nothing has been applied or run.',
   learn='A model drafts the design from ready-made parts, then a checker tests it and a repair loop fixes what it can. You review the result before anything is kept. The more concrete you are about what the app reads and what it may change, the better the draft.'),
@@ -960,7 +998,7 @@ info_page('keys.html','SECURITY AND KEYS · ALPHA','Your model key, <em>and wher
     <div class="table-wrap"><table class="plain-table">
       <thead><tr><th>Where</th><th>What happens to your key</th></tr></thead>
       <tbody>{rows([
-       ('In the Studio','Held in the tab until you close it, and sent only to the model provider you chose. It is not stored.'),
+       ('In the Studio','Held in memory for the tab until you close it, and sent only to the model provider you chose. It is not stored, and it is never put in the address. The Studio’s “Model key” link opens a window to add it.'),
        ('In <code>bah</code>','Read from your environment (<code>ANTHROPIC_API_KEY</code> and the like). Never printed or written. If one is missing, the command says which variable, never a value. <code>bah measure</code> can also use the <code>claude</code> command and your own login, with no key at all.'),
        ('In a project (<code>.bah</code>)','Never. The project holds a model name and a spending cap, not a key. Every text file in it is scanned for key shapes, and a match refuses the whole project and names the file and the kind of secret, never the secret.'),
        ('In the gateway’s audit file','An input that looks like it holds a secret is left out entirely.'),
@@ -970,8 +1008,40 @@ info_page('keys.html','SECURITY AND KEYS · ALPHA','Your model key, <em>and wher
     <div class="note-box"><b>Honest limits.</b> A key held in a browser tab is exposed to anything that runs in that page. That is why it is held for the tab only. Marking outside text as data lowers the risk of a hijacked app and does not remove it. The full list is in the <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/threat-model.md">threat model</a>.</div>
     <p class="fine">To report a security problem, see <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/SECURITY.md">SECURITY.md</a>. Your prompts go to the model provider whose key you use, under their terms.</p>
   </div>
-</section>""",
+</section>
+<section class="section alt" id="get-a-key">
+  <div class="wrap">
+    <div class="section-eyebrow">GET A KEY</div>
+    <h2>Step-by-step guides, <em>by provider.</em></h2>
+    <div class="cell-grid cols-2">{''.join(f'<div class="cell"><h3><a href="/get-a-key/{g["slug"]}">{g["name"]}</a></h3><p>{g["blurb"]}</p></div>' for g in KEY_GUIDES)}</div>
+    <p class="fine">Already have one? <a class="text-link" href="/studio/#key">Add your key in the Studio</a>.</p>
+  </div>
+</section>
+""",
  'How the Build A Harness Studio and bah handle your model key today: held for the tab only in the Studio, read from the environment in bah, never inside a project. Alpha.','keys')
+
+for g in KEY_GUIDES:
+    li=''.join(f'<li>{x}</li>' for x in g['steps'])
+    safe=''
+    if g.get('safety'):
+        sf=g['safety']; safe=f'<h3 style="margin-top:28px">{sf["title"]}</h3><ol class="plain-list">'+''.join(f'<li>{x}</li>' for x in sf['steps'])+f'</ol><p class="fine"><a class="text-link" href="{sf["url"]}" rel="noopener">{sf["label"]} ↗</a></p>'
+    else:
+        safe='<h3 style="margin-top:28px">Keep spending in check</h3><p>Add only a few dollars of credit at a time: usage comes out of what you added. The Studio also stops at the spending cap you set in its model window (the default is $0.50).</p>'
+    others=' · '.join(f'<a class="text-link" href="/get-a-key/{o["slug"]}">{o["name"]}</a>' for o in KEY_GUIDES if o['slug']!=g['slug'])
+    info_page(f'get-a-key/{g["slug"]}.html','GET A KEY · '+g['name'].upper(),f'Get a {g["name"]} <em>key.</em>',g['blurb'],
+     'Four short steps, from no account to a key you can paste into the Studio.',
+     f"""
+<section class="section" id="steps">
+  <div class="wrap">
+    <h3>Steps</h3>
+    <ol class="plain-list">{li}<li>Open the Studio’s <a class="text-link" href="/studio/#key">Model key</a> window, choose {g["name"]}, paste the key and click <b>Use for this tab</b>. A {g["name"]} key starts with <code>{g["prefix"]}</code>.</li></ol>
+    <p class="fine"><a class="btn" href="{g["url"]}" rel="noopener">Open {g["label"]} ↗</a> <a class="btn btn-ghost" href="/studio/#key">Add your key in the Studio →</a></p>
+    {safe}
+    <div class="note-box"><b>Where your key goes.</b> {KEY_NOTE_ALPHA} <a class="text-link" href="/keys">The full story</a>.</div>
+    <p class="fine">Other providers: {others}</p>
+  </div>
+</section>""",
+     f'How to get a {g["name"]} API key and paste it into the Build A Harness Studio, step by step, with spending limits.',f'get-a-key/{g["slug"]}')
 
 # ============================================================ install bah (coming soon until a release exists)
 # Flip to True only when the Buildaharness session says the first release is out (bah/install.sh and bah/latest.json exist).

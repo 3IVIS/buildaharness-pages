@@ -77,7 +77,7 @@ active_nav: building
 <meta name="theme-color" content="#4F46E5">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/site-base.css?v=20261209">
-<link rel="stylesheet" href="/assets/library.css?v=20261218">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
 <link rel="stylesheet" href="/assets/site-nav.css">
 
 </head>
@@ -100,13 +100,22 @@ active_nav: building
   <div class="wrap">
     <div class="table-wrap"><table class="plain-table">
       <thead><tr><th>Where</th><th>What happens to your key</th></tr></thead>
-      <tbody><tr><td><b>In the Studio</b></td><td>Held in the tab until you close it, and sent only to the model provider you chose. It is not stored.</td></tr><tr><td><b>In <code>bah</code></b></td><td>Read from your environment (<code>ANTHROPIC_API_KEY</code> and the like). Never printed or written. If one is missing, the command says which variable, never a value. <code>bah measure</code> can also use the <code>claude</code> command and your own login, with no key at all.</td></tr><tr><td><b>In a project (<code>.bah</code>)</b></td><td>Never. The project holds a model name and a spending cap, not a key. Every text file in it is scanned for key shapes, and a match refuses the whole project and names the file and the kind of secret, never the secret.</td></tr><tr><td><b>In the gateway’s audit file</b></td><td>An input that looks like it holds a secret is left out entirely.</td></tr></tbody>
+      <tbody><tr><td><b>In the Studio</b></td><td>Held in memory for the tab until you close it, and sent only to the model provider you chose. It is not stored, and it is never put in the address. The Studio’s “Model key” link opens a window to add it.</td></tr><tr><td><b>In <code>bah</code></b></td><td>Read from your environment (<code>ANTHROPIC_API_KEY</code> and the like). Never printed or written. If one is missing, the command says which variable, never a value. <code>bah measure</code> can also use the <code>claude</code> command and your own login, with no key at all.</td></tr><tr><td><b>In a project (<code>.bah</code>)</b></td><td>Never. The project holds a model name and a spending cap, not a key. Every text file in it is scanned for key shapes, and a match refuses the whole project and names the file and the kind of secret, never the secret.</td></tr><tr><td><b>In the gateway’s audit file</b></td><td>An input that looks like it holds a secret is left out entirely.</td></tr></tbody>
     </table></div>
     <div class="note-box"><b>Not built yet.</b> <span class="st st-soon">Coming</span> Remembering a key on your device (opt-in, with a plain warning), keeping it in your operating system’s keychain, and pointing the Studio at a proxy you run so the key never reaches the browser.</div>
     <div class="note-box"><b>Honest limits.</b> A key held in a browser tab is exposed to anything that runs in that page. That is why it is held for the tab only. Marking outside text as data lowers the risk of a hijacked app and does not remove it. The full list is in the <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/threat-model.md">threat model</a>.</div>
     <p class="fine">To report a security problem, see <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/SECURITY.md">SECURITY.md</a>. Your prompts go to the model provider whose key you use, under their terms.</p>
   </div>
 </section>
+<section class="section alt" id="get-a-key">
+  <div class="wrap">
+    <div class="section-eyebrow">GET A KEY</div>
+    <h2>Step-by-step guides, <em>by provider.</em></h2>
+    <div class="cell-grid cols-2"><div class="cell"><h3><a href="/get-a-key/openrouter">OpenRouter</a></h3><p>Best if you’re new to this: one account for many AI models, prepaid credits, and spending limits you control.</p></div><div class="cell"><h3><a href="/get-a-key/anthropic">Anthropic (Claude)</a></h3><p>Direct from the makers of Claude. Pay-as-you-go with prepaid credit.</p></div><div class="cell"><h3><a href="/get-a-key/openai">OpenAI (ChatGPT models)</a></h3><p>Pay-as-you-go. Needs billing enabled on your OpenAI account.</p></div><div class="cell"><h3><a href="/get-a-key/deepseek">DeepSeek</a></h3><p>DeepSeek’s own API: very low prices and a long context. Pay-as-you-go with prepaid balance.</p></div></div>
+    <p class="fine">Already have one? <a class="text-link" href="/studio/#key">Add your key in the Studio</a>.</p>
+  </div>
+</section>
+
 
 
 {% include footer.html %}
