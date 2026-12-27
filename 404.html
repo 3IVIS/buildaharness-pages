@@ -6,10 +6,10 @@
 <title>Not found — Build A Harness</title>
 <meta name="robots" content="noindex">
 <script>
-// Pages moved to myaielia.com: forward any old deep link (e.g. /harness-evaluation/<feature>/...) to the same path there.
+// Pages moved to myaielia.com: forward any old deep link (e.g. /harness-architecture) to the same path there.
 (function(){
   var p = location.pathname;
-  if (/^\/harness-(evaluation|architecture|comparison)(\/|\.html$|$)/.test(p)) {
+  if (/^\/harness-(architecture|comparison)(\/|\.html$|$)/.test(p)) {
     location.replace('https://myaielia.com' + p.replace(/\.html$/, '') + location.search + location.hash);
   }
 })();
