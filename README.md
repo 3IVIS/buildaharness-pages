@@ -5,7 +5,7 @@ Static site for **Build A Harness**: build AI apps you can trust. It describes w
 product repository (the Studio in the browser, the `bah` command line, safety levels, the gateway) and what is still
 coming (accounts, the canvas joined to an app's design, hosting), with one status label on every
 capability. The three `/start/*` pages are walkthroughs where the reader does each step; their
-commands were run from a fresh clone, so re-run them when the product's setup changes. It also holds the developer guide, the architecture, comparison and evaluation pages and
+commands were run from a fresh clone, so re-run them when the product's setup changes. It also holds the developer guide, the architecture and comparison pages and
 the observatory indexes. Apache 2.0.
 
 **Live site:** https://buildaharness.com
