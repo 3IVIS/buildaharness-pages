@@ -109,7 +109,7 @@ JSONLD = """<script type="application/ld+json">
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "AI app libraries",
       "operatingSystem": "Node.js, browsers; the canvas runs locally with Docker",
-      "releaseNotes": "Public alpha: open-source TypeScript parts on npm, a generator, a flow canvas and three apps built from them. The Studio opens in the browser at buildaharness.com/studio (alpha); the bah command line runs from the repository and is not released; the hosted runtime does not exist yet.",
+      "releaseNotes": "Public alpha: open-source TypeScript parts on npm, a generator, a flow canvas and five apps built from them. The Studio opens in the browser at buildaharness.com/studio (alpha); the bah command line runs from the repository and is not released; the hosted runtime does not exist yet.",
       "image": "https://buildaharness.com/og-image.png",
       "url": "https://buildaharness.com/",
       "downloadUrl": "https://github.com/3IVIS/buildaharness",
@@ -265,7 +265,7 @@ home_body = f"""
       <div>
         <p><b>Aielia</b> is an assistant built from these parts. It asks before it sends email, changes files or runs commands. It is free and open source, and you use your own model key. {st('Available today')}</p>
         <div class="cta-row"><a class="btn" href="https://myaielia.com">Try Aielia ↗</a></div>
-        <p class="fine" style="margin-top:14px;">Aielia Chat {st('Available today')} · Write {st('Alpha')} · Email {st('In development')} · <a class="text-link" href="/apps">About the apps</a></p>
+        <p class="fine" style="margin-top:14px;">Aielia Chat {st('Available today')} · Write {st('Alpha')} · Plan {st('Alpha')} · Routines {st('Alpha')} · Email {st('In development')} · <a class="text-link" href="/apps">About the apps</a></p>
       </div>
     </div>
   </div>
@@ -273,7 +273,7 @@ home_body = f"""
 """
 page('index.html',
      'Build A Harness: build AI apps you can trust',
-     'Describe what you want, decide what it may do, and see how it behaves. Open-source parts for approval, undo, spending caps and untrusted-content handling, a generator, a flow canvas and three apps built from them. Public alpha.',
+     'Describe what you want, decide what it may do, and see how it behaves. Open-source parts for approval, undo, spending caps and untrusted-content handling, a generator, a flow canvas and five apps built from them. Public alpha.',
      'https://buildaharness.com/', 'home', home_body, jsonld=JSONLD)
 
 # ============================================================ guided paths (do-it wizards)
@@ -806,7 +806,7 @@ for g in KEY_GUIDES:
     else:
         safe='<h3 style="margin-top:28px">Keep spending in check</h3><p>Add only a few dollars of credit at a time: usage comes out of what you added. The Studio also stops at the spending cap you set in its model window (the default is $0.50).</p>'
     others=' · '.join(f'<a class="text-link" href="/get-a-key/{o["slug"]}">{o["name"]}</a>' for o in KEY_GUIDES if o['slug']!=g['slug'])
-    info_page(f'get-a-key/{g["slug"]}.html','GET A KEY · '+g['name'].upper(),f'Get a {g["name"]} <em>key.</em>',g['blurb'],
+    info_page(f'get-a-key/{g["slug"]}.html','GET A KEY · '+g['name'].upper(),f'Get {"an" if g["name"][0] in "AEIO" else "a"} {g["name"]} <em>key.</em>',g['blurb'],
      'Four short steps, from no account to a key you can paste into the Studio.',
      f"""
 <section class="section" id="steps">
