@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-27T07:56:04.969Z",
+  "fetchedAt": "2026-12-28T08:58:00.357Z",
   "count": 44,
   "partial": true,
-  "partialReason": "Rate limited at 2026-12-27T07:56:04.717Z — remaining repos deferred to next run",
+  "partialReason": "Rate limited at 2026-12-28T08:58:00.106Z — remaining repos deferred to next run",
   "items": [
     {
       "name": "deepagents",
       "fullName": "langchain-ai/deepagents",
       "description": "The batteries-included agent harness.",
       "url": "https://github.com/langchain-ai/deepagents",
-      "stars": 32265,
-      "forks": 4594,
-      "openIssues": 267,
-      "watchers": 32265,
+      "stars": 32282,
+      "forks": 4598,
+      "openIssues": 260,
+      "watchers": 32282,
       "language": "Python",
       "license": "MIT",
       "manualTags": [
@@ -42,11 +42,11 @@
         "harness",
         "harness-engineering"
       ],
-      "updatedAt": "2026-12-27T06:54:51Z",
-      "pushedAt": "2026-12-27T07:54:07Z",
+      "updatedAt": "2026-12-28T08:30:19Z",
+      "pushedAt": "2026-12-28T04:29:47Z",
       "archived": false,
       "homepage": "https://docs.langchain.com/deepagents",
-      "lastFetchedAt": "2026-12-27T07:56:02.296Z"
+      "lastFetchedAt": "2026-12-28T08:57:57.778Z"
     },
     {
       "name": "deepagentsjs",
@@ -54,8 +54,8 @@
       "description": "The batteries included agent harness.",
       "url": "https://github.com/langchain-ai/deepagentsjs",
       "stars": 1674,
-      "forks": 323,
-      "openIssues": 180,
+      "forks": 324,
+      "openIssues": 181,
       "watchers": 1674,
       "language": "TypeScript",
       "license": "MIT",
@@ -83,17 +83,17 @@
       "pushedAt": "2026-12-25T22:40:48Z",
       "archived": false,
       "homepage": "https://docs.langchain.com/oss/javascript/deepagents/overview",
-      "lastFetchedAt": "2026-12-27T07:56:03.139Z"
+      "lastFetchedAt": "2026-12-28T08:57:58.506Z"
     },
     {
       "name": "harness-sdk",
       "fullName": "strands-agents/harness-sdk",
       "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
       "url": "https://github.com/strands-agents/harness-sdk",
-      "stars": 9570,
-      "forks": 1725,
-      "openIssues": 1275,
-      "watchers": 9570,
+      "stars": 9577,
+      "forks": 1732,
+      "openIssues": 1285,
+      "watchers": 9577,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "manualTags": [
@@ -146,21 +146,21 @@
         "typescript",
         "harness"
       ],
-      "updatedAt": "2026-12-27T02:24:31Z",
-      "pushedAt": "2026-12-25T08:00:33Z",
+      "updatedAt": "2026-12-28T07:34:20Z",
+      "pushedAt": "2026-12-28T07:56:29Z",
       "archived": false,
       "homepage": "http://strandsagents.com/",
-      "lastFetchedAt": "2026-12-27T07:56:03.957Z"
+      "lastFetchedAt": "2026-12-28T08:57:59.440Z"
     },
     {
       "name": "trueforge",
       "fullName": "truefoundry/trueforge",
       "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
       "url": "https://github.com/truefoundry/trueforge",
-      "stars": 7369,
-      "forks": 637,
-      "openIssues": 201,
-      "watchers": 7369,
+      "stars": 7372,
+      "forks": 639,
+      "openIssues": 204,
+      "watchers": 7372,
       "language": "TypeScript",
       "license": "MIT",
       "manualTags": [
@@ -176,11 +176,11 @@
         "sandbox",
         "mcp"
       ],
-      "updatedAt": "2026-12-26T22:23:32Z",
-      "pushedAt": "2026-12-25T00:47:49Z",
+      "updatedAt": "2026-12-28T07:17:56Z",
+      "pushedAt": "2026-12-28T08:47:18Z",
       "archived": false,
       "homepage": "https://trueforge.dev",
-      "lastFetchedAt": "2026-12-27T07:56:04.718Z"
+      "lastFetchedAt": "2026-12-28T08:58:00.106Z"
     },
     {
       "name": "deepseek-harness",
@@ -2079,202 +2079,202 @@
   "fetchErrors": [
     {
       "slug": "deepseek-ai/deepseek-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "bytedance/deer-flow",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "aden-hive/hive",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "ruvnet/ruflo",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "micro/go-micro",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "exoharness/exo",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "thClaws/thClaws",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "HKUDS/OpenHarness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "tinyhumansai/openhuman",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "zhayujie/CowAgent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "microsoft/Agensh",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "osaurus-ai/osaurus",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "AgnesAI-Labs/agnes-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "xai-org/grok-build",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "zai-org/ZCode",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "HKUDS/DeepCode",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "mindfold-ai/Trellis",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "code-yeongyu/lazycodex",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "Waishnav/devspace",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "maxritter/qualitylayer",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "first-fluke/oh-my-agent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "teaql/teaql-agent-kit",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "QoderAI/better-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "Prism-Shadow/penguin-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "1jehuang/jcode",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "microsoft/FreeHand",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "loopx-project/loopx",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "FailproofAI/failproofai",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "OrchestratorInc/agent-orchestrator",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "HarnessMD/munder-difflin",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "onecli/onecli",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "Infisical/agent-vault",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "omnigent-ai/omnigent",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "HarnessRouter/harnessrouter",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "yc-software/qm",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "visa/visa-vulnerability-agentic-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "stanford-iris-lab/meta-harness",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "NVlabs/SoL-Pi",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "shareAI-lab/learn-claude-code",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     },
     {
       "slug": "ai-boost/awesome-harness-engineering",
-      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-27T07:56:04.717Z)",
+      "reason": "Skipped — rate limited before this repo was reached (limit hit at 2026-12-28T08:58:00.106Z)",
       "status": "skipped-rate-limit"
     }
   ]
