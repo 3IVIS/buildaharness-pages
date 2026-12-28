@@ -1139,7 +1139,7 @@ same one again:    refused unknown</code></pre></div>
     </div>
     <div class="step" id="step-cap">
       <div class="step-n">3</div>
-      <div class="step-text" style="grid-column:2 / -1"><h3>Cap what it can spend</h3><p>Wrap your model client once, and no call starts after the limit is reached. The runtime’s own clients report what each call used. A client of your own must call <code class="inline-code">options.onUsage</code> with its token counts, as the stand-in below does: without that its calls are not counted and the cap never stops it. Name the model in the call as well as in the meter, so the price is for the model you call.</p></div>
+      <div class="step-text" style="grid-column:2 / -1"><h3>Cap what it can spend</h3><p>Wrap your model client once, and no call starts after the limit is reached. The runtime’s own clients report what each call used. A client of your own should call <code class="inline-code">options.onUsage</code> with its token counts, as the stand-in below does: without that, the cost is only estimated from the size of the request and reply (from runtime 0.5.2; earlier versions do not count those calls at all). Name the model in the call as well as in the meter, so the price is for the model you call.</p></div>
     </div>
     <div class="step" id="step-approve">
       <div class="step-n">4</div>
