@@ -110,7 +110,7 @@ active_nav: libraries
   <div class="wrap">
     <div class="section-eyebrow">TWO THAT RUN TODAY</div>
     <h2>Approve what was shown. <em>Undo what was done.</em></h2>
-    <p class="section-lede">Both examples run as written against the published runtime {{ site.data.versions["runtime"] }}. The first is an approval that cannot be redirected after it was given. The second is an undo that refuses to overwrite later work.</p>
+    <p class="section-lede">Both examples run as written against the published runtime {{ site.data.versions["runtime"] }}: save each as a <code class="inline-code">.mts</code> file and run it with <code class="inline-code">npx tsx</code>, no key needed. The first is an approval that cannot be redirected after it was given. The second is an undo that refuses to overwrite later work.</p>
 
     <div class="split">
       <div>
@@ -118,8 +118,11 @@ active_nav: libraries
         <p>An approval record carries a fingerprint of the exact action and the state it was previewed against. Approving with any other fingerprint applies nothing, and a record that was applied is gone.</p>
         <p>This is the difference between "the person approved something" and "the person approved this".</p>
       </div>
-      <div class="code-card"><div class="code-bar">approval.ts</div><pre><code>import { createApprovals, memoryStore }
-  from &#x27;@buildaharness/runtime/approval&#x27;
+      <div class="code-card"><div class="code-bar">approval.mts</div><pre><code>import { createApprovals, memoryStore }
+  from '@buildaharness/runtime/approval'
+
+// your code (a stub here)
+const sendTheEmail = async (p: unknown) =&gt; console.log('sending', p)
 
 const approvals = createApprovals({
   store: memoryStore(),
@@ -134,20 +137,26 @@ const approvals = createApprovals({
         },
         basis: null,
       }),
-      apply: async (p) =&gt; sendTheEmail(p),  // your code
+      apply: async (p) =&gt; sendTheEmail(p),
     },
   },
 })
 
-const pending = await approvals.stage(&#x27;send_email&#x27;,
-  { to: &#x27;a@example.com&#x27;, body: &#x27;Hello&#x27; })
+const pending = await approvals.stage('send_email',
+  { to: 'a@example.com', body: 'Hello' })
 
-// Show pending.shown to the person, then:
-await approvals.approve(pending.id, pending.fingerprint)
-// { status: &#x27;applied&#x27; }
-// Approve again:   { status: &#x27;refused&#x27;, reason: &#x27;unknown&#x27; }
-// Wrong fingerprint (not what was shown):
-//                  { status: &#x27;refused&#x27;, reason: &#x27;changed&#x27; }</code></pre></div>
+// Show pending.shown to the person. A fingerprint
+// of something else than what was shown:
+console.log(await approvals.approve(pending.id, 'something-else'))
+// { status: 'refused', reason: 'changed', ... }
+
+// their yes to what was shown:
+console.log(await approvals.approve(pending.id, pending.fingerprint))
+// { status: 'applied', ... }
+
+// the same yes again:
+console.log(await approvals.approve(pending.id, pending.fingerprint))
+// { status: 'refused', reason: 'unknown' }</code></pre></div>
     </div>
 
     <div class="split">
@@ -156,13 +165,14 @@ await approvals.approve(pending.id, pending.fingerprint)
         <p>Describe what you can read and restore, and the log does the rest: it previews, writes the record before the change, applies, and undoes. Undo checks that nothing changed since, per item.</p>
         <p>Where something cannot be restored (a sent email), say so: the log carries a <code class="inline-code">notUndoable</code> list instead of promising an undo.</p>
       </div>
-      <div class="code-card"><div class="code-bar">undo.ts</div><pre><code>import { InMemoryAdapter } from &#x27;@buildaharness/runtime&#x27;
-import { createChangeLog, adapterLogStore }
-  from &#x27;@buildaharness/runtime/changes&#x27;
+      <div class="code-card"><div class="code-bar">undo.mts</div><pre><code>import { InMemoryAdapter } from '@buildaharness/runtime'
+import { createChangeLog, adapterLogStore, type Subject }
+  from '@buildaharness/runtime/changes'
 
 // A subject is anything you can read and restore:
-// files, mail folders, records.
-const subject = {
+// files, mail folders, records. Here, a Map.
+const files = new Map([['notes.md', 'first draft']])
+const subject: Subject&lt;string&gt; = {
   read: async (id) =&gt; files.get(id) ?? null,
   write: async (changes) =&gt; changes.map(({ id, to }) =&gt; {
     to === null ? files.delete(id) : files.set(id, to)
@@ -171,21 +181,29 @@ const subject = {
   same: (a, b) =&gt; a === b,
 }
 const log = createChangeLog({
-  kind: &#x27;edit&#x27;,
+  kind: 'edit',
   subject,
   store: adapterLogStore(new InMemoryAdapter(),
-    { prefix: &#x27;changes&#x27;, retain: 50 }),
+    { prefix: 'changes', retain: 50 }),
 })
+const agentEdit = async () =&gt; {
+  const preview = await log.preview(
+    [{ id: 'notes.md', next: () =&gt; 'rewritten by the agent' }])
+  // logged first, then written
+  const result = await log.apply(preview, { label: 'agent edit' })
+  if (!('record' in result)) throw new Error(result.status)
+  return result.record
+}
 
-const preview = await log.preview(
-  [{ id: &#x27;notes.md&#x27;, next: () =&gt; &#x27;rewritten by the agent&#x27; }])
-const result = await log.apply(preview, { label: &#x27;agent edit&#x27; })
-// logged first, then written
+await log.undo((await agentEdit()).actionId)
+console.log(files.get('notes.md')) // first draft
 
-await log.undo(result.record.actionId)  // back to the first draft
-// If the file was edited after the agent&#x27;s change, undo refuses:
-// { restored: [], conflicts:
-//   [{ id: &#x27;notes.md&#x27;, reason: &#x27;changed_since&#x27; }] }</code></pre></div>
+// Edited after the agent's change: undo refuses
+const record = await agentEdit()
+files.set('notes.md', 'my own later edit')
+const undone = await log.undo(record.actionId)
+console.log(undone.restored, undone.conflicts)
+// [] [ { id: 'notes.md', reason: 'changed_since' } ]</code></pre></div>
     </div>
   </div>
 </section>
@@ -262,8 +280,8 @@ await log.undo(result.record.actionId)  // back to the first draft
       </div>
       <div class="cell">
         <h3>Untrusted content</h3>
-        <p>Marks outside text as data for a model: tags around it, look-alike tags inside it neutralised, and a warning in front of text that is flagged.</p>
-        <div class="part-exports">wrapUntrusted · defangUntrustedTags</div>
+        <p>Marks outside text as data for a model: tags around it, look-alike tags inside it neutralised, and, with a detector that asks your model, a warning in front of text that is flagged.</p>
+        <div class="part-exports">wrapUntrusted · defangUntrustedTags · detectInjectionEscalated · withInjectionWarning</div>
         <div class="part-exports">from @buildaharness/runtime</div>
       </div>
       <div class="cell">
@@ -302,7 +320,7 @@ await log.undo(result.record.actionId)  // back to the first draft
     <div class="section-eyebrow">HOW THEY FIT TOGETHER</div>
     <h2>One reference architecture, <em>if you want the whole thing.</em></h2>
     <p class="section-lede">The parts grew out of an 11-layer harness: world model, control state, verification, recovery and a reviewer pass around an agent. You can use that engine through <code class="inline-code">@buildaharness/harness</code>, read how Aielia runs it on every turn, or take only the parts and ignore the layers.</p>
-    <p><a class="text-link" href="/harness-engineering">What harness engineering is →</a> &nbsp;·&nbsp; <a class="text-link" href="https://myaielia.com/harness-architecture">The 11 layers in Aielia →</a> &nbsp;·&nbsp; <a class="text-link" href="/#generate">Design an app from parts →</a></p>
+    <p><a class="text-link" href="/harness-engineering">What harness engineering is →</a> &nbsp;·&nbsp; <a class="text-link" href="https://myaielia.com/harness-architecture">The 11 layers in Aielia →</a> &nbsp;·&nbsp; <a class="text-link" href="/build#generate">Design an app from parts →</a></p>
     <div class="note-box"><b>Public alpha.</b> The packages are 0.x and will change. Exports from a design file to LangGraph, CrewAI, Microsoft Agent Framework and Mastra are partial for every target. Individual parts have tests, but they have mostly been used in Aielia so far, so expect rough edges when you use them elsewhere, and tell us where.</div>
   </div>
 </section>
