@@ -272,7 +272,7 @@ LangGraph is the production standard for stateful agents. CrewAI has the largest
 Yes. Apache 2.0. Canvas, adapters, FlowSpec, and all harness phases.
 
 **Does it require a cloud account?**
-No. Everything runs locally via Docker.
+No. The canvas and adapters run locally via Docker, and the Studio runs in your browser with no account.
 
 ## Legal
 
