@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T10:37:40.311Z",
+  "fetchedAt": "2027-01-01T10:53:33.756Z",
   "count": 28,
   "frameworks": [
     {
@@ -8,16 +8,16 @@
       "fullName": "mem0ai/mem0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "url": "https://github.com/mem0ai/mem0",
-      "stars": 71209,
-      "forks": 8548,
-      "openIssues": 1342,
-      "watchers": 71209,
+      "stars": 71253,
+      "forks": 8550,
+      "openIssues": 1345,
+      "watchers": 71253,
       "language": "Python",
       "license": "Apache-2.0",
       "homepage": "https://mem0.ai",
       "archived": false,
-      "updatedAt": "2026-12-31T10:18:57Z",
-      "pushedAt": "2026-12-30T11:55:40Z",
+      "updatedAt": "2027-01-01T10:31:51Z",
+      "pushedAt": "2027-01-01T09:46:47Z",
       "layer": "Framework",
       "memoryClass": "Personalization + some institutional",
       "architecture": "Vector + Graph",
@@ -38,7 +38,7 @@
         "agentic-memory",
         "agentic-memory-system"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:16.933Z"
+      "lastFetchedAt": "2027-01-01T10:53:10.329Z"
     },
     {
       "slug": "hindsightai/hindsight",
@@ -46,16 +46,16 @@
       "fullName": "hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "url": "https://github.com/hindsightai/hindsight",
-      "stars": 77339,
-      "forks": 9334,
-      "openIssues": 339,
-      "watchers": 77339,
+      "stars": 78557,
+      "forks": 9514,
+      "openIssues": 344,
+      "watchers": 78557,
       "language": "Python",
       "license": "MIT",
       "homepage": "https://hindsight.ai/oss",
       "archived": false,
-      "updatedAt": "2026-12-31T10:31:01Z",
-      "pushedAt": "2026-12-30T22:20:46Z",
+      "updatedAt": "2027-01-01T10:51:33Z",
+      "pushedAt": "2026-12-31T21:23:56Z",
       "layer": "Framework",
       "memoryClass": "Both (strong institutional)",
       "architecture": "Multi-strategy hybrid",
@@ -66,7 +66,7 @@
         "agents",
         "ai-memory"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:17.776Z"
+      "lastFetchedAt": "2027-01-01T10:53:11.200Z"
     },
     {
       "slug": "letta-ai/letta",
@@ -74,15 +74,15 @@
       "fullName": "letta-ai/letta",
       "description": "Build stateful agents: AI that can learn and self-improve over time.",
       "url": "https://github.com/letta-ai/letta",
-      "stars": 25877,
-      "forks": 2703,
+      "stars": 25879,
+      "forks": 2702,
       "openIssues": 0,
-      "watchers": 25877,
+      "watchers": 25879,
       "language": "Unknown",
       "license": "Apache-2.0",
       "homepage": "",
       "archived": false,
-      "updatedAt": "2026-12-31T10:20:41Z",
+      "updatedAt": "2026-12-31T17:29:42Z",
       "pushedAt": "2026-10-18T22:28:04Z",
       "layer": "Framework",
       "memoryClass": "Both",
@@ -94,7 +94,7 @@
         "ai",
         "ai-agents"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:18.713Z"
+      "lastFetchedAt": "2027-01-01T10:53:11.998Z"
     },
     {
       "slug": "getzep/zep",
@@ -122,7 +122,7 @@
         "ai",
         "knowledge-graphs"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:19.565Z"
+      "lastFetchedAt": "2027-01-01T10:53:12.941Z"
     },
     {
       "slug": "getzep/graphiti",
@@ -130,16 +130,16 @@
       "fullName": "getzep/graphiti",
       "description": "Build Real-Time Knowledge Graphs for AI Agents",
       "url": "https://github.com/getzep/graphiti",
-      "stars": 34079,
-      "forks": 3553,
-      "openIssues": 620,
-      "watchers": 34079,
+      "stars": 34092,
+      "forks": 3555,
+      "openIssues": 625,
+      "watchers": 34092,
       "language": "Python",
       "license": "Apache-2.0",
       "homepage": "https://help.getzep.com/graphiti",
       "archived": false,
-      "updatedAt": "2026-12-31T09:45:41Z",
-      "pushedAt": "2026-12-31T08:58:30Z",
+      "updatedAt": "2027-01-01T10:03:20Z",
+      "pushedAt": "2027-01-01T09:35:38Z",
       "layer": "Framework",
       "memoryClass": "Both (temporal focus)",
       "architecture": "Temporal knowledge graph",
@@ -150,7 +150,7 @@
         "llms",
         "rag"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:20.430Z"
+      "lastFetchedAt": "2027-01-01T10:53:13.789Z"
     },
     {
       "slug": "topoteretes/cognee",
@@ -158,15 +158,15 @@
       "fullName": "topoteretes/cognee",
       "description": "Cognee: AI Memory for Agents",
       "url": "https://github.com/topoteretes/cognee",
-      "stars": 34345,
-      "forks": 3677,
-      "openIssues": 622,
-      "watchers": 34345,
+      "stars": 34354,
+      "forks": 3678,
+      "openIssues": 617,
+      "watchers": 34354,
       "language": "Python",
       "license": "Apache-2.0",
       "homepage": "https://www.cognee.ai",
       "archived": false,
-      "updatedAt": "2026-12-31T08:52:57Z",
+      "updatedAt": "2027-01-01T09:00:42Z",
       "pushedAt": "2026-12-30T14:28:22Z",
       "layer": "Framework",
       "memoryClass": "Institutional",
@@ -193,7 +193,7 @@
         "agent-skills",
         "memory-management"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:21.310Z"
+      "lastFetchedAt": "2027-01-01T10:53:14.668Z"
     },
     {
       "slug": "supermemoryai/supermemory",
@@ -201,16 +201,16 @@
       "fullName": "supermemoryai/supermemory",
       "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
       "url": "https://github.com/supermemoryai/supermemory",
-      "stars": 32392,
-      "forks": 2854,
-      "openIssues": 104,
-      "watchers": 32392,
+      "stars": 32395,
+      "forks": 2858,
+      "openIssues": 113,
+      "watchers": 32395,
       "language": "TypeScript",
       "license": "MIT",
       "homepage": "https://supermemory.ai/docs",
       "archived": false,
-      "updatedAt": "2026-12-31T10:34:50Z",
-      "pushedAt": "2026-12-31T01:31:33Z",
+      "updatedAt": "2027-01-01T10:04:51Z",
+      "pushedAt": "2027-01-01T00:36:36Z",
       "layer": "Framework",
       "memoryClass": "Personalization + some institutional",
       "architecture": "Memory + RAG hybrid",
@@ -229,7 +229,7 @@
         "ai-memory",
         "memory"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:22.185Z"
+      "lastFetchedAt": "2027-01-01T10:53:15.524Z"
     },
     {
       "slug": "langchain-ai/langmem",
@@ -252,7 +252,7 @@
       "architecture": "Key-value + vector",
       "maturity": "Production",
       "topics": [],
-      "lastFetchedAt": "2026-12-31T10:37:23.003Z"
+      "lastFetchedAt": "2027-01-01T10:53:16.929Z"
     },
     {
       "slug": "run-llama/llama_index",
@@ -260,15 +260,15 @@
       "fullName": "run-llama/llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
       "url": "https://github.com/run-llama/llama_index",
-      "stars": 53423,
-      "forks": 8966,
-      "openIssues": 1965,
-      "watchers": 53423,
+      "stars": 53426,
+      "forks": 8976,
+      "openIssues": 1976,
+      "watchers": 53426,
       "language": "Python",
       "license": "MIT",
       "homepage": "https://developers.llamaindex.ai",
       "archived": false,
-      "updatedAt": "2026-12-31T10:04:18Z",
+      "updatedAt": "2027-01-01T10:08:39Z",
       "pushedAt": "2026-12-30T00:48:31Z",
       "layer": "Framework",
       "memoryClass": "Personalization",
@@ -286,7 +286,7 @@
         "vector-database",
         "multi-agents"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:23.823Z"
+      "lastFetchedAt": "2027-01-01T10:53:17.764Z"
     },
     {
       "slug": "deepset-ai/haystack",
@@ -294,16 +294,16 @@
       "fullName": "deepset-ai/haystack",
       "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
       "url": "https://github.com/deepset-ai/haystack",
-      "stars": 27352,
-      "forks": 3687,
-      "openIssues": 250,
-      "watchers": 27352,
+      "stars": 27360,
+      "forks": 3692,
+      "openIssues": 257,
+      "watchers": 27360,
       "language": "Python",
       "license": "Apache-2.0",
       "homepage": "https://haystack.deepset.ai",
       "archived": false,
-      "updatedAt": "2026-12-30T20:32:49Z",
-      "pushedAt": "2026-12-30T18:49:18Z",
+      "updatedAt": "2027-01-01T10:35:06Z",
+      "pushedAt": "2026-12-31T14:22:41Z",
       "layer": "Framework",
       "memoryClass": "Institutional",
       "architecture": "RAG pipeline-based",
@@ -330,7 +330,7 @@
         "mcp",
         "multi-agent"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:24.680Z"
+      "lastFetchedAt": "2027-01-01T10:53:18.582Z"
     },
     {
       "slug": "rohitg00/agentmemory",
@@ -338,16 +338,16 @@
       "fullName": "rohitg00/agentmemory",
       "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 31209,
-      "forks": 2808,
-      "openIssues": 287,
-      "watchers": 31209,
+      "stars": 31228,
+      "forks": 2809,
+      "openIssues": 276,
+      "watchers": 31228,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "homepage": "https://www.agent-memory.dev",
       "archived": false,
-      "updatedAt": "2026-12-31T10:36:35Z",
-      "pushedAt": "2026-12-31T10:04:14Z",
+      "updatedAt": "2027-01-01T09:15:02Z",
+      "pushedAt": "2026-12-31T22:45:58Z",
       "layer": "Framework",
       "memoryClass": "Coding agents",
       "architecture": "Hybrid (KG + vector + lifecycle)",
@@ -373,7 +373,7 @@
         "orca-plugin",
         "rex-plugin"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:25.505Z"
+      "lastFetchedAt": "2027-01-01T10:53:19.433Z"
     },
     {
       "slug": "MemPalace/mempalace",
@@ -381,16 +381,16 @@
       "fullName": "MemPalace/mempalace",
       "description": "The best-benchmarked open-source AI memory system. And it's free.",
       "url": "https://github.com/MemPalace/mempalace",
-      "stars": 61215,
-      "forks": 7725,
-      "openIssues": 606,
-      "watchers": 61215,
+      "stars": 61232,
+      "forks": 7724,
+      "openIssues": 604,
+      "watchers": 61232,
       "language": "Python",
       "license": "MIT",
       "homepage": "http://mempalaceofficial.com/",
       "archived": false,
-      "updatedAt": "2026-12-31T10:22:05Z",
-      "pushedAt": "2026-12-31T05:08:57Z",
+      "updatedAt": "2027-01-01T09:59:37Z",
+      "pushedAt": "2027-01-01T08:22:35Z",
       "layer": "Framework",
       "memoryClass": "Personalization (verbatim-heavy)",
       "architecture": "Structured + vector (verbatim)",
@@ -403,7 +403,7 @@
         "memory",
         "python"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:26.359Z"
+      "lastFetchedAt": "2027-01-01T10:53:20.240Z"
     },
     {
       "slug": "matrixorigin/Memoria",
@@ -413,7 +413,7 @@
       "url": "https://github.com/matrixorigin/memoria",
       "stars": 640,
       "forks": 82,
-      "openIssues": 53,
+      "openIssues": 76,
       "watchers": 640,
       "language": "Rust",
       "license": "Apache-2.0",
@@ -433,7 +433,7 @@
         "storage",
         "agent"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:27.205Z"
+      "lastFetchedAt": "2027-01-01T10:53:21.104Z"
     },
     {
       "slug": "MemTensor/MemOS",
@@ -441,16 +441,16 @@
       "fullName": "MemTensor/MemOS",
       "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
       "url": "https://github.com/MemTensor/MemOS",
-      "stars": 12737,
+      "stars": 12741,
       "forks": 1159,
       "openIssues": 196,
-      "watchers": 12737,
+      "watchers": 12741,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "homepage": "https://memos.openmem.net",
       "archived": false,
-      "updatedAt": "2026-12-31T09:42:54Z",
-      "pushedAt": "2026-12-31T10:07:11Z",
+      "updatedAt": "2027-01-01T10:16:05Z",
+      "pushedAt": "2026-12-31T15:47:52Z",
       "layer": "Infra",
       "memoryClass": "Both (shared systems)",
       "architecture": "OS-style unified memory",
@@ -476,7 +476,7 @@
         "deepseek-harness",
         "dsh-plugin"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:28.042Z"
+      "lastFetchedAt": "2027-01-01T10:53:21.928Z"
     },
     {
       "slug": "chroma-core/chroma",
@@ -484,15 +484,15 @@
       "fullName": "chroma-core/chroma",
       "description": "Search infrastructure for AI",
       "url": "https://github.com/chroma-core/chroma",
-      "stars": 29984,
-      "forks": 2717,
-      "openIssues": 1120,
-      "watchers": 29984,
+      "stars": 29989,
+      "forks": 2715,
+      "openIssues": 1117,
+      "watchers": 29989,
       "language": "Rust",
       "license": "Apache-2.0",
       "homepage": "https://www.trychroma.com/",
       "archived": false,
-      "updatedAt": "2026-12-31T09:56:02Z",
+      "updatedAt": "2027-01-01T08:48:30Z",
       "pushedAt": "2026-12-25T21:08:18Z",
       "layer": "Infra",
       "memoryClass": "None (storage layer)",
@@ -506,7 +506,7 @@
         "agents",
         "ai-agents"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:28.964Z"
+      "lastFetchedAt": "2027-01-01T10:53:22.761Z"
     },
     {
       "slug": "dolthub/dolt",
@@ -514,16 +514,16 @@
       "fullName": "dolthub/dolt",
       "description": "Dolt – Git for Data",
       "url": "https://github.com/dolthub/dolt",
-      "stars": 25249,
-      "forks": 964,
-      "openIssues": 701,
-      "watchers": 25249,
+      "stars": 25256,
+      "forks": 965,
+      "openIssues": 711,
+      "watchers": 25256,
       "language": "Go",
       "license": "Apache-2.0",
       "homepage": "https://www.dolthub.com",
       "archived": false,
-      "updatedAt": "2026-12-31T09:56:17Z",
-      "pushedAt": "2026-12-30T22:22:24Z",
+      "updatedAt": "2027-01-01T09:22:44Z",
+      "pushedAt": "2026-12-31T23:40:56Z",
       "layer": "Infra",
       "memoryClass": "Both",
       "architecture": "Version-controlled relational DB",
@@ -550,7 +550,7 @@
         "ai-agents",
         "ai-database"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:29.807Z"
+      "lastFetchedAt": "2027-01-01T10:53:23.628Z"
     },
     {
       "slug": "EverMind-AI/EverOS",
@@ -558,16 +558,16 @@
       "fullName": "EverMind-AI/EverOS",
       "description": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.",
       "url": "https://github.com/EverMind-AI/EverOS",
-      "stars": 14243,
-      "forks": 1031,
-      "openIssues": 132,
-      "watchers": 14243,
+      "stars": 14251,
+      "forks": 1033,
+      "openIssues": 136,
+      "watchers": 14251,
       "language": "Python",
       "license": "Apache-2.0",
       "homepage": "https://evermind.ai/everos",
       "archived": false,
-      "updatedAt": "2026-12-31T07:21:02Z",
-      "pushedAt": "2026-12-31T09:42:44Z",
+      "updatedAt": "2027-01-01T09:23:57Z",
+      "pushedAt": "2026-12-31T10:48:22Z",
       "layer": "Framework",
       "memoryClass": "Multi-type taxonomy",
       "architecture": "MongoDB + ES + Milvus + Redis",
@@ -594,7 +594,7 @@
         "dsh",
         "nemo-relay"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:30.611Z"
+      "lastFetchedAt": "2027-01-01T10:53:24.457Z"
     },
     {
       "slug": "volcengine/OpenViking",
@@ -602,16 +602,16 @@
       "fullName": "volcengine/OpenViking",
       "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
       "url": "https://github.com/volcengine/OpenViking",
-      "stars": 44333,
-      "forks": 3823,
-      "openIssues": 2142,
-      "watchers": 44333,
+      "stars": 44349,
+      "forks": 3827,
+      "openIssues": 2152,
+      "watchers": 44349,
       "language": "Python",
       "license": "AGPL-3.0",
       "homepage": "https://openviking.ai",
       "archived": false,
-      "updatedAt": "2026-12-31T10:37:00Z",
-      "pushedAt": "2026-12-31T10:30:44Z",
+      "updatedAt": "2027-01-01T10:19:54Z",
+      "pushedAt": "2027-01-01T09:38:53Z",
       "layer": "Infra",
       "memoryClass": "Both",
       "architecture": "Context database (memory + RAG + skills)",
@@ -630,7 +630,7 @@
         "vector-database",
         "magpie-plugin"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:31.452Z"
+      "lastFetchedAt": "2027-01-01T10:53:25.308Z"
     },
     {
       "slug": "TencentCloud/TencentDB-Agent-Memory",
@@ -638,16 +638,16 @@
       "fullName": "TencentCloud/TencentDB-Agent-Memory",
       "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31761,
-      "forks": 3149,
-      "openIssues": 726,
-      "watchers": 31761,
+      "stars": 31778,
+      "forks": 3151,
+      "openIssues": 734,
+      "watchers": 31778,
       "language": "TypeScript",
       "license": "Custom",
       "homepage": "https://tencentdb-agent-memory.com/",
       "archived": false,
-      "updatedAt": "2026-12-31T10:24:15Z",
-      "pushedAt": "2026-12-31T02:11:02Z",
+      "updatedAt": "2027-01-01T09:53:32Z",
+      "pushedAt": "2027-01-01T02:10:49Z",
       "layer": "Infra",
       "memoryClass": "Institutional (team-level)",
       "architecture": "Shared hub: chat, skill, wiki, code-graph",
@@ -663,7 +663,7 @@
         "long-term-memory",
         "vector-search"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:32.345Z"
+      "lastFetchedAt": "2027-01-01T10:53:26.170Z"
     },
     {
       "slug": "MemoriLabs/Memori",
@@ -671,15 +671,15 @@
       "fullName": "MemoriLabs/Memori",
       "description": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises.",
       "url": "https://github.com/MemoriLabs/Memori",
-      "stars": 19373,
-      "forks": 5080,
-      "openIssues": 85,
-      "watchers": 19373,
+      "stars": 19426,
+      "forks": 5110,
+      "openIssues": 86,
+      "watchers": 19426,
       "language": "Python",
       "license": "Custom",
       "homepage": "https://memorilabs.ai",
       "archived": false,
-      "updatedAt": "2026-12-31T10:33:55Z",
+      "updatedAt": "2027-01-01T10:51:38Z",
       "pushedAt": "2026-10-03T01:33:14Z",
       "layer": "Infra",
       "memoryClass": "Institutional",
@@ -705,7 +705,7 @@
         "hermes",
         "openclaw"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:33.223Z"
+      "lastFetchedAt": "2027-01-01T10:53:27.021Z"
     },
     {
       "slug": "plastic-labs/honcho",
@@ -713,15 +713,15 @@
       "fullName": "plastic-labs/honcho",
       "description": " Memory library for building stateful agents",
       "url": "https://github.com/plastic-labs/honcho",
-      "stars": 8654,
-      "forks": 1039,
-      "openIssues": 163,
-      "watchers": 8654,
+      "stars": 8664,
+      "forks": 1038,
+      "openIssues": 164,
+      "watchers": 8664,
       "language": "Python",
       "license": "AGPL-3.0",
       "homepage": "https://honcho.dev/docs",
       "archived": false,
-      "updatedAt": "2026-12-31T09:29:19Z",
+      "updatedAt": "2027-01-01T06:00:56Z",
       "pushedAt": "2026-12-30T22:07:55Z",
       "layer": "Framework",
       "memoryClass": "Personalization",
@@ -739,7 +739,7 @@
         "agentic-rag",
         "dsh-plugin"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:34.046Z"
+      "lastFetchedAt": "2027-01-01T10:53:27.802Z"
     },
     {
       "slug": "thedotmack/claude-mem",
@@ -747,16 +747,16 @@
       "fullName": "thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": 124736,
-      "forks": 11073,
-      "openIssues": 136,
-      "watchers": 124736,
+      "stars": 124831,
+      "forks": 11091,
+      "openIssues": 247,
+      "watchers": 124831,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "homepage": "https://claude-mem.ai",
       "archived": false,
-      "updatedAt": "2026-12-31T10:36:13Z",
-      "pushedAt": "2026-12-31T10:33:22Z",
+      "updatedAt": "2027-01-01T10:49:08Z",
+      "pushedAt": "2027-01-01T06:52:05Z",
       "layer": "Framework",
       "memoryClass": "Coding agents",
       "architecture": "Session capture + compression + re-injection",
@@ -783,7 +783,7 @@
         "memory-engine",
         "rag"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:34.872Z"
+      "lastFetchedAt": "2027-01-01T10:53:28.583Z"
     },
     {
       "slug": "zilliztech/memsearch",
@@ -791,15 +791,15 @@
       "fullName": "zilliztech/memsearch",
       "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
       "url": "https://github.com/zilliztech/memsearch",
-      "stars": 3137,
-      "forks": 348,
-      "openIssues": 299,
-      "watchers": 3137,
+      "stars": 3140,
+      "forks": 350,
+      "openIssues": 304,
+      "watchers": 3140,
       "language": "Python",
       "license": "MIT",
       "homepage": "https://zilliztech.github.io/memsearch/",
       "archived": false,
-      "updatedAt": "2026-12-31T02:11:56Z",
+      "updatedAt": "2027-01-01T07:50:10Z",
       "pushedAt": "2026-12-31T09:50:06Z",
       "layer": "Framework",
       "memoryClass": "Coding agents",
@@ -826,7 +826,7 @@
         "antigravity",
         "pi-agent"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:35.719Z"
+      "lastFetchedAt": "2027-01-01T10:53:29.421Z"
     },
     {
       "slug": "memvid/memvid",
@@ -834,15 +834,15 @@
       "fullName": "memvid/memvid",
       "description": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
       "url": "https://github.com/memvid/memvid",
-      "stars": 17584,
-      "forks": 1465,
+      "stars": 17585,
+      "forks": 1464,
       "openIssues": 48,
-      "watchers": 17584,
+      "watchers": 17585,
       "language": "Rust",
       "license": "Apache-2.0",
       "homepage": "https://www.memvid.com",
       "archived": false,
-      "updatedAt": "2026-12-31T07:57:36Z",
+      "updatedAt": "2027-01-01T04:33:08Z",
       "pushedAt": "2026-07-14T14:39:07Z",
       "layer": "Framework",
       "memoryClass": "Both",
@@ -870,7 +870,7 @@
         "memvid",
         "mv2"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:36.663Z"
+      "lastFetchedAt": "2027-01-01T10:53:30.192Z"
     },
     {
       "slug": "basicmachines-co/basic-memory",
@@ -878,15 +878,15 @@
       "fullName": "basicmachines-co/basic-memory",
       "description": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
       "url": "https://github.com/basicmachines-co/basic-memory",
-      "stars": 5163,
-      "forks": 431,
-      "openIssues": 34,
-      "watchers": 5163,
+      "stars": 5173,
+      "forks": 433,
+      "openIssues": 38,
+      "watchers": 5173,
       "language": "Python",
       "license": "AGPL-3.0",
       "homepage": "https://basicmemory.com",
       "archived": false,
-      "updatedAt": "2026-12-31T04:17:51Z",
+      "updatedAt": "2027-01-01T09:32:05Z",
       "pushedAt": "2026-12-30T20:44:09Z",
       "layer": "Framework",
       "memoryClass": "Personalization",
@@ -909,7 +909,7 @@
         "privacy-first-ai",
         "productivity"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:37.461Z"
+      "lastFetchedAt": "2027-01-01T10:53:31.091Z"
     },
     {
       "slug": "Mirix-AI/MIRIX",
@@ -918,7 +918,7 @@
       "description": "Mirix is a multi-agent personal assistant designed to track on-screen activities and answer user questions intelligently. By capturing real-time visual data and consolidating it into structured memories, Mirix transforms raw inputs into a rich knowledge base that adapts to your digital experiences.",
       "url": "https://github.com/Mirix-AI/MIRIX",
       "stars": 3542,
-      "forks": 274,
+      "forks": 273,
       "openIssues": 46,
       "watchers": 3542,
       "language": "Python",
@@ -937,7 +937,7 @@
         "memory-agents",
         "personal-assistant"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:38.300Z"
+      "lastFetchedAt": "2027-01-01T10:53:31.915Z"
     },
     {
       "slug": "doobidoo/mcp-memory-service",
@@ -945,16 +945,16 @@
       "fullName": "doobidoo/mcp-memory-service",
       "description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
       "url": "https://github.com/doobidoo/mcp-memory-service",
-      "stars": 2251,
-      "forks": 493,
-      "openIssues": 29,
-      "watchers": 2251,
+      "stars": 2256,
+      "forks": 499,
+      "openIssues": 21,
+      "watchers": 2256,
       "language": "Python",
       "license": "Apache-2.0",
       "homepage": "https://mcpmemory.services",
       "archived": false,
-      "updatedAt": "2026-12-31T09:33:05Z",
-      "pushedAt": "2026-12-31T10:33:20Z",
+      "updatedAt": "2027-01-01T10:22:48Z",
+      "pushedAt": "2027-01-01T10:52:32Z",
       "layer": "Framework",
       "memoryClass": "Both",
       "architecture": "REST + knowledge graph + consolidation",
@@ -981,7 +981,7 @@
         "open-source",
         "rag"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:39.184Z"
+      "lastFetchedAt": "2027-01-01T10:53:32.659Z"
     },
     {
       "slug": "BAI-LAB/MemoryOS",
@@ -1013,7 +1013,7 @@
         "rag",
         "retrieval-augmented-generation"
       ],
-      "lastFetchedAt": "2026-12-31T10:37:40.060Z"
+      "lastFetchedAt": "2027-01-01T10:53:33.506Z"
     }
   ]
 }
