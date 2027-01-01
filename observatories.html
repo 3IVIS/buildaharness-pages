@@ -1,0 +1,188 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Observatories — Build A Harness</title>
+<meta name="description" content="Six searchable indexes of open-source AI agent projects: frameworks, memory, agents, harnesses, MCP servers and skills, with GitHub figures.">
+<link rel="canonical" href="https://buildaharness.com/observatories">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/observatories">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Observatories — Build A Harness">
+<meta property="og:description" content="Six searchable indexes of open-source AI agent projects: frameworks, memory, agents, harnesses, MCP servers and skills, with GitHub figures.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Observatories — Build A Harness">
+<meta name="twitter:description" content="Six searchable indexes of open-source AI agent projects: frameworks, memory, agents, harnesses, MCP servers and skills, with GitHub figures.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Observatories",
+  "url": "https://buildaharness.com/observatories",
+  "description": "Six searchable indexes of open-source AI agent projects: frameworks, memory, agents, harnesses, MCP servers and skills, with GitHub figures.",
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Agent frameworks", "url": "https://buildaharness.com/ai_agent_frameworks.html"},
+        {"@type": "ListItem", "position": 2, "name": "Memory frameworks", "url": "https://buildaharness.com/ai_agent_memory_frameworks.html"},
+        {"@type": "ListItem", "position": 3, "name": "AI agents", "url": "https://buildaharness.com/ai_agents.html"},
+        {"@type": "ListItem", "position": 4, "name": "Agent harnesses", "url": "https://buildaharness.com/agent_harnesses.html"},
+        {"@type": "ListItem", "position": 5, "name": "MCP servers", "url": "https://buildaharness.com/mcp_servers.html"},
+        {"@type": "ListItem", "position": 6, "name": "Agent skills", "url": "https://buildaharness.com/agent_skills.html"}
+    ]
+  }
+}
+</script>
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/observatory.css?v=20260921">
+<style>
+.obs-grid{max-width:var(--max);margin:0 auto;padding:2.5rem 2rem 3.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.obs-card{display:flex;flex-direction:column;gap:.75rem;padding:1.5rem;border:1px solid var(--border);border-radius:var(--r);background:var(--bg-card);color:var(--text);transition:border-color .18s}
+.obs-card:hover,.obs-card:focus-visible{opacity:1;border-color:var(--amber)}
+.obs-card h2{font-size:1.35rem;color:var(--text)}
+.obs-card p{font-size:.9rem;line-height:1.65}
+.obs-figures{margin-top:auto;font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.obs-open{font-family:var(--mono);font-size:.78rem;color:var(--amber)}
+@media (max-width:900px){.obs-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.obs-grid{grid-template-columns:1fr;padding:1.5rem 1.25rem 2.5rem}}
+</style>
+</head>
+<body>
+
+{% include observatory-nav.html %}
+
+<header>
+  <div class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Open Source · Curated · GitHub data</p>
+      <h1>Observatories —<br><em>the open-source agent ecosystem, indexed</em></h1>
+      <p class="hero-sub">Six searchable indexes, one for each part of the field. The projects are picked by hand; their GitHub figures are collected by a scheduled job.</p>
+    </div>
+  </div>
+</header>
+
+<main class="obs-grid">
+      <a class="obs-card" href="ai_agent_frameworks.html" data-file="data.json" data-key="frameworks">
+        <h2>Agent frameworks</h2>
+        <p>Libraries for building agents: orchestration, multi-agent, retrieval and no-code tools, ranked with live GitHub figures.</p>
+        <span class="obs-figures">&nbsp;</span>
+        <span class="obs-open">Open the index →</span>
+      </a>
+      <a class="obs-card" href="ai_agent_memory_frameworks.html" data-file="memory-data.json" data-key="frameworks">
+        <h2>Memory frameworks</h2>
+        <p>What gives an agent memory beyond its context window, classified by layer, kind of memory, architecture and maturity.</p>
+        <span class="obs-figures">&nbsp;</span>
+        <span class="obs-open">Open the index →</span>
+      </a>
+      <a class="obs-card" href="ai_agents.html" data-file="agents-data.json" data-key="items">
+        <h2>AI agents</h2>
+        <p>Agents you can run: coding, browser and computer use, research and personal assistants.</p>
+        <span class="obs-figures">&nbsp;</span>
+        <span class="obs-open">Open the index →</span>
+      </a>
+      <a class="obs-card" href="agent_harnesses.html" data-file="harness-data.json" data-key="items">
+        <h2>Agent harnesses</h2>
+        <p>The layer around the model: runtimes, coding-agent harnesses and control planes.</p>
+        <span class="obs-figures">&nbsp;</span>
+        <span class="obs-open">Open the index →</span>
+      </a>
+      <a class="obs-card" href="mcp_servers.html" data-file="mcp-data.json" data-key="items">
+        <h2>MCP servers</h2>
+        <p>Servers, SDKs, frameworks, gateways and directories for the Model Context Protocol.</p>
+        <span class="obs-figures">&nbsp;</span>
+        <span class="obs-open">Open the index →</span>
+      </a>
+      <a class="obs-card" href="agent_skills.html" data-file="skills-data.json" data-key="items">
+        <h2>Agent skills</h2>
+        <p>Libraries and collections of SKILL.md folders for Claude Code, Codex and other agents.</p>
+        <span class="obs-figures">&nbsp;</span>
+        <span class="obs-open">Open the index →</span>
+      </a>
+</main>
+
+{% include observatory-footer.html %}
+
+<script src="assets/observatory.js?v=20260921"></script>
+<script>
+// Counts and stars from the same files the indexes read. A card without them still links.
+(function () {
+  var newest = '';
+  var big = function (n) { return n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : Math.round(n / 1e3) + 'k'; };
+  Promise.all([].map.call(document.querySelectorAll('.obs-card'), function (card) {
+    return fetch(card.dataset.file).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); }).then(function (d) {
+      var rows = d[card.dataset.key] || [];
+      var stars = rows.reduce(function (n, x) { return n + (x.stars || 0); }, 0);
+      card.querySelector('.obs-figures').textContent = rows.length + ' projects · ★ ' + big(stars);
+      if (d.fetchedAt && d.fetchedAt > newest) newest = d.fetchedAt;
+    }).catch(function () {});
+  })).then(function () {
+    var dot = document.getElementById('pulse-dot'), text = document.getElementById('freshness-text');
+    if (!newest) return;
+    var days = Math.floor((Date.now() - new Date(newest)) / 864e5);
+    dot.className = days < 2 ? 'pulse-dot' : 'pulse-dot stale';
+    text.textContent = 'data from ' + newest.slice(0, 10);
+  });
+})();
+</script>
+</body>
+</html>
