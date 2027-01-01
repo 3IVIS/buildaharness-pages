@@ -1,0 +1,160 @@
+---
+active_nav: libraries
+---
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Approval for LangGraph.js: refuse when the facts change | Build A Harness</title>
+<meta name="description" content="Add human approval to LangGraph.js that is refused if the state behind the request changed while the person was deciding. Open-source TypeScript, runnable example, no API key.">
+<link rel="canonical" href="https://buildaharness.com/integrations/langgraph">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/integrations/langgraph">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Approval for LangGraph.js: refuse when the facts change | Build A Harness">
+<meta property="og:description" content="Add human approval to LangGraph.js that is refused if the state behind the request changed while the person was deciding. Open-source TypeScript, runnable example, no API key.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Approval for LangGraph.js: refuse when the facts change | Build A Harness">
+<meta name="twitter:description" content="Add human approval to LangGraph.js that is refused if the state behind the request changed while the person was deciding. Open-source TypeScript, runnable example, no API key.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">INTEGRATION GUIDE</div>
+    <h1>Approval for <em>LangGraph.js.</em></h1>
+    <p class="hero-sub">Pause with interrupt(), and apply the change only if the record is still the one that was shown.</p>
+    <p class="lede"><span class="st st-ok">Available today</span> Public alpha, Apache 2.0. The example runs without an API key.</p>
+    <p class="crumb">Other guides: <a class="text-link" href="/integrations/ai-sdk">Vercel AI SDK</a> · <a class="text-link" href="/integrations/mastra">Mastra</a> · <a class="text-link" href="/integrations/mcp">MCP servers</a></p>
+  </div>
+</section>
+<section class="section" id="why">
+  <div class="wrap">
+    <h2>What it <em>adds.</em></h2>
+    <p>LangGraph.js can pause a graph with <code class="inline-code">interrupt()</code> and resume it with an answer. What the record looked like at the time is up to you: if it changes while the graph waits, the approved write still runs.</p>
+    <p>Here one node holds the action and its preview, and the next waits. On a yes, the action runs once if nothing behind it changed. If something did, the graph pauses again with a new preview. The change also goes through a log, so it can be undone.</p>
+  </div>
+</section>
+<section class="section alt" id="use">
+  <div class="wrap">
+    <h2>How to <em>use it.</em></h2>
+    <div class="code-card" style="min-width:0;margin-top:14px"><div class="code-bar">run the example</div><pre><code>{% raw %}git clone https://github.com/3IVIS/buildaharness
+cd buildaharness/examples/approval/langgraph
+npm install &amp;&amp; npm start{% endraw %}</code></pre></div>
+    <div class="code-card" style="min-width:0;margin-top:14px"><div class="code-bar">what it prints</div><pre><code>{% raw %}1. Action held
+   shown: c1: email old@example.com -&gt; new@example.com
+   email still: old@example.com
+2. Approval applies it once
+   result: applied | email now: new@example.com
+   same approval again: refused unknown
+3. Undo the applied change
+   restored: c1 | email now: old@example.com | plan kept: free
+4. A changed state is refused
+   shown: c2: email second@example.com -&gt; third@example.com
+   meanwhile plan -&gt; enterprise (the summary would read the same)
+   result: refused changed | email still: second@example.com
+   the graph is paused again with a new fingerprint: true
+   person says no: rejected{% endraw %}</code></pre></div>
+    <p class="fine">Full source: <a class="text-link" href="https://github.com/3IVIS/buildaharness/tree/main/examples/approval/langgraph">examples/approval/langgraph</a>.</p>
+  </div>
+</section>
+<section class="section" id="limits">
+  <div class="wrap">
+    <h2>What it does not <em>protect against.</em></h2>
+    <ul class="plain-list"><li>Whoever can resume the thread can approve. Do not let a model build the resume value.</li><li>With a durable checkpointer you also need a durable approval store, or a resumed thread finds nothing and is refused.</li><li>Undo does not overwrite an item that changed after the action: it reports a conflict and leaves it.</li>
+      <li>Nothing checks who is approving. Authentication and authorisation are yours.</li>
+      <li>There is a gap between the last check and the write. If others can write too, make the write itself conditional, for example on a version column.</li>
+      <li>The examples keep everything in memory, so held actions are gone after a restart.</li>
+    </ul>
+    <p>Questions or a problem: <a class="text-link" href="https://github.com/3IVIS/buildaharness/issues">open an issue</a>.</p>
+  </div>
+</section>
+
+{% include footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

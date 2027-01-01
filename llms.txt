@@ -20,8 +20,9 @@ Build A Harness is a set of **open-source libraries** (public alpha) with **five
 - **Developer guide** (five steps to a small harness, with the parts chart): https://buildaharness.com/build
 - **Libraries page** (install, two runnable examples, featured parts): https://buildaharness.com/libraries
 - **Parts catalogue** (every part, what it does, where to import it; updated daily): https://buildaharness.com/parts — data: https://buildaharness.com/parts-data.json
+- **Integration guides** (approval that is refused when the state behind it changed): https://buildaharness.com/integrations/ai-sdk, /integrations/langgraph, /integrations/mastra, /integrations/mcp
 - **Apps page** (what the five apps are built from): https://buildaharness.com/apps
-- Subpath exports of `@buildaharness/runtime`: `/approval`, `/changes`, `/web`, `/mail`, `/tool-server`, `/app`, `/testkit`.
+- Subpath exports of `@buildaharness/runtime`: `/approval`, `/changes`, `/web`, `/mail`, `/tool-server`, `/app`, `/testkit`, and from 0.6.2 `/ai-sdk`.
 
 ## Observatories (overview)
 

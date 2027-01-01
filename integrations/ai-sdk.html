@@ -1,0 +1,205 @@
+---
+active_nav: libraries
+---
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Approval for the Vercel AI SDK: refuse when the facts change | Build A Harness</title>
+<meta name="description" content="Add human approval to the Vercel AI SDK that is refused if the state behind the request changed while the person was deciding. Open-source TypeScript, runnable example, no API key.">
+<link rel="canonical" href="https://buildaharness.com/integrations/ai-sdk">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/integrations/ai-sdk">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Approval for the Vercel AI SDK: refuse when the facts change | Build A Harness">
+<meta property="og:description" content="Add human approval to the Vercel AI SDK that is refused if the state behind the request changed while the person was deciding. Open-source TypeScript, runnable example, no API key.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Approval for the Vercel AI SDK: refuse when the facts change | Build A Harness">
+<meta name="twitter:description" content="Add human approval to the Vercel AI SDK that is refused if the state behind the request changed while the person was deciding. Open-source TypeScript, runnable example, no API key.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">INTEGRATION GUIDE</div>
+    <h1>Approval for <em>the Vercel AI SDK.</em></h1>
+    <p class="hero-sub">Keep the SDK’s own approval flow, and refuse a yes that no longer fits the facts.</p>
+    <p class="lede"><span class="st st-ok">Available today</span> Public alpha, Apache 2.0. The example runs without an API key.</p>
+    <p class="crumb">Other guides: <a class="text-link" href="/integrations/langgraph">LangGraph.js</a> · <a class="text-link" href="/integrations/mastra">Mastra</a> · <a class="text-link" href="/integrations/mcp">MCP servers</a></p>
+  </div>
+</section>
+<section class="section" id="why">
+  <div class="wrap">
+    <h2>What it <em>adds.</em></h2>
+    <p>AI SDK 7 can pause a tool with <code class="inline-code">toolApproval</code>, and can sign the request so that the tool name, call id and input cannot be swapped. It cannot know which of your data the answer depended on. If an order is refunded elsewhere while the person decides, the approved refund still runs.</p>
+    <p>This adapter holds the action when the request is shown, together with the state it was shown against, and runs it once only if that state still holds. A tool inside a subagent that nobody was asked about is refused too. A second middleware starts no model call once a spending cap is reached, for <code class="inline-code">generateText</code> and <code class="inline-code">streamText</code>.</p>
+  </div>
+</section>
+<section class="section alt" id="use">
+  <div class="wrap">
+    <h2>How to <em>use it.</em></h2>
+    <div class="code-card" style="min-width:0;margin-top:14px"><div class="code-bar">install</div><pre><code>{% raw %}npm install @buildaharness/runtime ai zod{% endraw %}</code></pre></div><div class="code-card" style="min-width:0;margin-top:14px"><div class="code-bar">approval.mjs</div><pre><code>{% raw %}import { generateText, isStepCount, tool } from 'ai'
+import { MockLanguageModelV4 } from 'ai/test' // a stand-in, so this runs without a key; use your own model
+import { createApprovals, memoryStore } from '@buildaharness/runtime/approval'
+import { createToolApprovals } from '@buildaharness/runtime/ai-sdk'
+import { z } from 'zod'
+
+const order = { refunded: 0 } // your database
+const inputSchema = z.object({ amount: z.number().positive() })
+
+// 1. Say how the action is checked, shown and applied. Put state that must not change into `basis`.
+const approvals = createApprovals({
+  store: memoryStore(),
+  kinds: {
+    refund: {
+      parse: (raw) =&gt; inputSchema.parse(raw),
+      preview: async ({ amount }) =&gt; ({
+        shown: { summary: `Refund ${amount} (already refunded: ${order.refunded})`, reversible: false },
+        basis: { refunded: order.refunded },
+      }),
+      apply: async ({ amount }) =&gt; ({ refunded: (order.refunded += amount) }),
+    },
+  },
+})
+
+// 2. Connect it to the tool. Make one gate for each conversation.
+const gate = createToolApprovals(approvals, { refund: 'refund' })
+const tools = { refund: tool({ description: 'Refund the order', inputSchema, execute: gate.execute('refund') }) }
+
+const usage = { inputTokens: { total: 1 }, outputTokens: { total: 1 } }
+const model = new MockLanguageModelV4({
+  doGenerate: async ({ prompt }) =&gt;
+    prompt.at(-1).role === 'user'
+      ? { content: [{ type: 'tool-call', toolCallId: 'call-1', toolName: 'refund', input: '{"amount":10}' }], finishReason: { unified: 'tool-calls' }, usage, warnings: [] }
+      : { content: [{ type: 'text', text: 'Done.' }], finishReason: { unified: 'stop' }, usage, warnings: [] },
+})
+
+const messages = [{ role: 'user', content: 'Refund 10' }]
+const run = () =&gt; generateText({ model, messages, tools, toolApproval: gate.toolApproval, stopWhen: isStepCount(3) })
+
+// 3. Show the person what is held.
+const first = await run()
+const [call] = await gate.hold(first.content)
+console.log('Asked:', call.pending.shown.summary)
+
+order.refunded = 85
+console.log('Meanwhile 85 was refunded elsewhere.')
+
+// 4. Send the answer back. `true` is the person's yes.
+messages.push(...first.responseMessages, { role: 'tool', content: [await gate.respond(call, true)] })
+const second = await run()
+const result = second.responseMessages.flatMap((m) =&gt; (m.role === 'tool' ? m.content : [])).find((p) =&gt; p.type === 'tool-result')
+console.log('Answer:', JSON.stringify(result.output.value))
+console.log('Refunded:', order.refunded){% endraw %}</code></pre></div><p>To cap spending, wrap your model:</p><div class="code-card" style="min-width:0;margin-top:14px"><div class="code-bar">spending cap</div><pre><code>{% raw %}import { wrapLanguageModel } from 'ai'
+import { createCapMeter, createMemorySettingsStore } from '@buildaharness/runtime'
+import { spendCap } from '@buildaharness/runtime/ai-sdk'
+
+const meter = await createCapMeter(createMemorySettingsStore(), { backend: 'anthropic', model: 'claude-sonnet-5-6' })
+const capped = wrapLanguageModel({ model, middleware: spendCap({ meter, getCapUsd: () =&gt; 1 }) }){% endraw %}</code></pre></div>
+    <div class="code-card" style="min-width:0;margin-top:14px"><div class="code-bar">what it prints</div><pre><code>{% raw %}Asked: Refund 10 (already refunded: 0)
+Meanwhile 85 was refunded elsewhere.
+Answer: {"status":"refused","reason":"changed"}
+Refunded: 85{% endraw %}</code></pre></div>
+    <p class="fine">The same steps without the adapter: <a class="text-link" href="https://github.com/3IVIS/buildaharness/tree/main/examples/approval/ai-sdk">examples/approval/ai-sdk</a>.</p>
+  </div>
+</section>
+<section class="section" id="limits">
+  <div class="wrap">
+    <h2>What it does not <em>protect against.</em></h2>
+    <ul class="plain-list"><li>Whoever can send the approval response can approve. Do not accept it from a client you have not authenticated.</li><li>The spending cap is checked before a call starts, so calls already running can pass it. The figure is an estimate from a price table, and a stream abandoned before its end is not counted.</li><li>Needs <code class="inline-code">@buildaharness/runtime</code> 0.6.2 or later and AI SDK 7.</li>
+      <li>Nothing checks who is approving. Authentication and authorisation are yours.</li>
+      <li>There is a gap between the last check and the write. If others can write too, make the write itself conditional, for example on a version column.</li>
+      <li>The examples keep everything in memory, so held actions are gone after a restart.</li>
+    </ul>
+    <p>Questions or a problem: <a class="text-link" href="https://github.com/3IVIS/buildaharness/issues">open an issue</a>.</p>
+  </div>
+</section>
+
+{% include footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

@@ -5,7 +5,7 @@ Run from anywhere:  python3 tools/platform-pages/generate.py
 It WRITES (overwrites) these pages, so edit the text here, not in the HTML:
   index.html,
   studio/about.html, safety.html, telemetry.html, keys.html, start/build.html,
-  start/design.html, start/import.html
+  start/design.html, start/import.html, integrations/*.html
 The consent/analytics head block is copied from build.html. Steps in the /start walkthroughs
 must be re-run from a fresh clone of the product repo whenever its setup or the Studio changes.
 Status labels: Available today / Alpha / In development / Coming (one per capability).
@@ -864,3 +864,137 @@ info_page('install-bah.html','BAH · '+('INSTALL ON A MAC' if BAH_RELEASED else 
   </div>
 </section>""",
  'How to install bah, the Build A Harness command-line program for your own machine, on a Mac. Coming soon: there is no release yet.','install-bah')
+
+# ============================================================ integration guides (/integrations/*)
+# The commands and code come from examples/approval in the product repo: run them again when a version changes.
+def code(title, text):
+    return f'<div class="code-card" style="min-width:0;margin-top:14px"><div class="code-bar">{esc(title)}</div><pre><code>{{% raw %}}{html.escape(text.strip(chr(10)), quote=False)}{{% endraw %}}</code></pre></div>'
+
+GUIDES = [('ai-sdk','Vercel AI SDK'),('langgraph','LangGraph.js'),('mastra','Mastra'),('mcp','MCP servers')]
+
+def guide(slug, name, folder, sub, alone, what, blocks, output, limits, lab='Available today'):
+    others = ' · '.join(f'<a class="text-link" href="/integrations/{s}">{n}</a>' for s,n in GUIDES if s != slug)
+    body = f"""
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">INTEGRATION GUIDE</div>
+    <h1>Approval for <em>{name}.</em></h1>
+    <p class="hero-sub">{sub}</p>
+    <p class="lede">{st(lab)} Public alpha, Apache 2.0. The example runs without an API key.</p>
+    <p class="crumb">Other guides: {others}</p>
+  </div>
+</section>
+<section class="section" id="why">
+  <div class="wrap">
+    <h2>What it <em>adds.</em></h2>
+    <p>{alone}</p>
+    <p>{what}</p>
+  </div>
+</section>
+<section class="section alt" id="use">
+  <div class="wrap">
+    <h2>How to <em>use it.</em></h2>
+    {blocks}
+    {code('what it prints', output)}
+    <p class="fine">{'The same steps without the adapter' if slug == 'ai-sdk' else 'Full source'}: <a class="text-link" href="{REPO}/tree/main/examples/approval/{folder}">examples/approval/{folder}</a>.</p>
+  </div>
+</section>
+<section class="section" id="limits">
+  <div class="wrap">
+    <h2>What it does not <em>protect against.</em></h2>
+    <ul class="plain-list">{''.join(f'<li>{x}</li>' for x in limits)}
+      <li>Nothing checks who is approving. Authentication and authorisation are yours.</li>
+      <li>There is a gap between the last check and the write. If others can write too, make the write itself conditional, for example on a version column.</li>
+      <li>The examples keep everything in memory, so held actions are gone after a restart.</li>
+    </ul>
+    <p>Questions or a problem: <a class="text-link" href="{REPO}/issues">open an issue</a>.</p>
+  </div>
+</section>"""
+    page(f'integrations/{slug}.html', f'Approval for {name}: refuse when the facts change | Build A Harness',
+         f'Add human approval to {name} that is refused if the state behind the request changed while the person was deciding. Open-source TypeScript, runnable example, no API key.',
+         f'https://buildaharness.com/integrations/{slug}', 'libraries', body)
+
+def run_it(folder):
+    return code('run the example', f"""git clone https://github.com/3IVIS/buildaharness
+cd buildaharness/examples/approval/{folder}
+npm install && npm start""")
+
+guide('ai-sdk','the Vercel AI SDK','ai-sdk',
+ 'Keep the SDK’s own approval flow, and refuse a yes that no longer fits the facts.',
+ 'AI SDK 7 can pause a tool with <code class="inline-code">toolApproval</code>, and can sign the request so that the tool name, call id and input cannot be swapped. It cannot know which of your data the answer depended on. If an order is refunded elsewhere while the person decides, the approved refund still runs.',
+ 'This adapter holds the action when the request is shown, together with the state it was shown against, and runs it once only if that state still holds. A tool inside a subagent that nobody was asked about is refused too. A second middleware starts no model call once a spending cap is reached, for <code class="inline-code">generateText</code> and <code class="inline-code">streamText</code>.',
+ code('install', 'npm install @buildaharness/runtime ai zod') + code('approval.mjs', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ai-sdk-example.mjs')).read())
+ + '<p>To cap spending, wrap your model:</p>' + code('spending cap', """
+import { wrapLanguageModel } from 'ai'
+import { createCapMeter, createMemorySettingsStore } from '@buildaharness/runtime'
+import { spendCap } from '@buildaharness/runtime/ai-sdk'
+
+const meter = await createCapMeter(createMemorySettingsStore(), { backend: 'anthropic', model: 'claude-sonnet-5-6' })
+const capped = wrapLanguageModel({ model, middleware: spendCap({ meter, getCapUsd: () => 1 }) })"""),
+ """Asked: Refund 10 (already refunded: 0)
+Meanwhile 85 was refunded elsewhere.
+Answer: {"status":"refused","reason":"changed"}
+Refunded: 85""",
+ ['Whoever can send the approval response can approve. Do not accept it from a client you have not authenticated.',
+  'The spending cap is checked before a call starts, so calls already running can pass it. The figure is an estimate from a price table, and a stream abandoned before its end is not counted.',
+  'Needs <code class="inline-code">@buildaharness/runtime</code> 0.6.2 or later and AI SDK 7.'])
+
+guide('langgraph','LangGraph.js','langgraph',
+ 'Pause with interrupt(), and apply the change only if the record is still the one that was shown.',
+ 'LangGraph.js can pause a graph with <code class="inline-code">interrupt()</code> and resume it with an answer. What the record looked like at the time is up to you: if it changes while the graph waits, the approved write still runs.',
+ 'Here one node holds the action and its preview, and the next waits. On a yes, the action runs once if nothing behind it changed. If something did, the graph pauses again with a new preview. The change also goes through a log, so it can be undone.',
+ run_it('langgraph'),
+ """1. Action held
+   shown: c1: email old@example.com -> new@example.com
+   email still: old@example.com
+2. Approval applies it once
+   result: applied | email now: new@example.com
+   same approval again: refused unknown
+3. Undo the applied change
+   restored: c1 | email now: old@example.com | plan kept: free
+4. A changed state is refused
+   shown: c2: email second@example.com -> third@example.com
+   meanwhile plan -> enterprise (the summary would read the same)
+   result: refused changed | email still: second@example.com
+   the graph is paused again with a new fingerprint: true
+   person says no: rejected""",
+ ['Whoever can resume the thread can approve. Do not let a model build the resume value.',
+  'With a durable checkpointer you also need a durable approval store, or a resumed thread finds nothing and is refused.',
+  'Undo does not overwrite an item that changed after the action: it reports a conflict and leaves it.'])
+
+guide('mastra','Mastra','mastra',
+ 'Suspend the tool with a preview, and resume it only for what was shown.',
+ 'Mastra’s own approval can be bound to the tool name and its arguments, as its guide shows. The data those arguments point at can still change: a project’s files can be replaced before an approved delete.',
+ 'Here the tool holds the action and calls <code class="inline-code">suspend()</code> with the preview. Resuming runs it once, and only if the state it was previewed against is the same. It uses <code class="inline-code">suspend()</code> rather than <code class="inline-code">requireApproval</code>, because the preview has to exist before the person decides.',
+ run_it('mastra'),
+ """1. Action held
+   shown: Delete p1 (1 file(s))
+   p1 exists: true
+2. Approval applies it once
+   result: applied | p1 exists: false
+   same approval again: refused unknown
+3. A changed state is refused
+   shown: Delete p2 (1 file(s))
+   meanwhile draft.md -> final.md
+   result: refused changed | p2 exists: true""",
+ ['Do not enable <code class="inline-code">autoResumeSuspendedTools</code>, or anything else that lets the model fill in the resume data. It would be approving its own action.',
+  'Whoever can resume the run can approve it, including through Mastra server routes if you expose them.'])
+
+guide('mcp','MCP servers','mcp-server',
+ 'Ask the person through the host, then run only what they were shown.',
+ 'An MCP tool can ask the person through the host before it acts. The answer says yes to the question, and says nothing about whether the data behind it is still the same.',
+ 'Here the tool holds the change and returns <code class="inline-code">inputRequired</code>, so the host asks the person. The held action travels in signed request state, and runs once if nothing behind it changed. There is no approve tool for a model to call.',
+ run_it('mcp-server'),
+ """1. Action held
+   person is asked: Price of mug: 12 -> 15
+   price meanwhile still: 12
+2. Approval applies it once
+   result: applied | price now: 15
+   same approval again: refused unknown
+3. A changed state is refused
+   person is asked: Price of mug: 15 -> 18
+   price meanwhile still: 15
+   meanwhile currency -> USD
+   result: refused: changed | price still: 15""",
+ ['The host is trusted to ask a real person. One that accepts on its own approves everything.',
+  'A host that cannot ask gets an error, and nothing changes.'])
