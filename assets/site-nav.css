@@ -47,7 +47,7 @@
   display:none;
   position:absolute;
   top:calc(100% + 8px);
-  right:0;
+  inset-inline-end:0;
   min-width:200px;
   flex-direction:column;
   gap:0;
@@ -141,5 +141,11 @@ footer{
 .full-nav-menu .nav-group>summary::after{content:" +"}
 .full-nav-menu .nav-group[open]>summary::after{content:" \2212"}
 .full-nav-menu .nav-group>summary::-webkit-details-marker{display:none}
-.full-nav-menu .nav-group a{display:block;padding-left:28px}
+.full-nav-menu .nav-group a{display:block;padding-inline-start:28px}
 .full-nav-menu{max-height:calc(100vh - 80px);overflow-y:auto}
+
+/* commands and file paths read left to right in every language */
+[dir="rtl"] :where(pre, code){direction:ltr;unicode-bidi:isolate;}
+
+/* Arabic letters join: spacing them apart breaks the words */
+[dir="rtl"] *{letter-spacing:normal !important;}
