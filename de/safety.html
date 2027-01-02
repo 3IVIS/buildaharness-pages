@@ -1,0 +1,160 @@
+---
+active_nav: building
+---
+<!doctype html>
+<html lang="de">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      de: {
+        consentModal: {
+          title: 'Build A Harness — deine Privatsphäre zählt',
+          description: 'Hier siehst du, welche Daten wir über dich erheben, und kannst es anpassen.',
+        },
+        consentNotice: {
+          description: 'Dürfen wir für {purposes} zusätzliche Dienste einschalten? Du kannst deine Zustimmung jederzeit ändern oder zurückziehen.',
+          learnMore: 'Selbst wählen',
+        },
+        decline: 'Alle ablehnen',
+        ok: 'Alle akzeptieren',
+        acceptAll: 'Alle akzeptieren',
+        acceptSelected: 'Auswahl akzeptieren',
+        analytics: {
+          description: 'Erfassung, wie Besucher unsere Website nutzen.',
+        },
+        purposes: {
+          analytics: 'Statistik',
+        },
+      },
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<script src="/assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drei Sicherheitsstufen. | Build A Harness</title>
+<meta name="description" content="Die drei Sicherheitsstufen im Build-A-Harness-Studio: „Immer erst fragen“, „Bei Großem fragen“ und „Nur bei Riskantem fragen“, mit den genauen Werten jeder Stufe. Alpha.">
+<link rel="canonical" href="https://buildaharness.com/de/safety">
+<link rel="alternate" hreflang="en" href="https://buildaharness.com/safety">
+<link rel="alternate" hreflang="de" href="https://buildaharness.com/de/safety">
+<link rel="alternate" hreflang="x-default" href="https://buildaharness.com/safety">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/de/safety">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Drei Sicherheitsstufen. | Build A Harness">
+<meta property="og:description" content="Die drei Sicherheitsstufen im Build-A-Harness-Studio: „Immer erst fragen“, „Bei Großem fragen“ und „Nur bei Riskantem fragen“, mit den genauen Werten jeder Stufe. Alpha.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Drei Sicherheitsstufen. | Build A Harness">
+<meta name="twitter:description" content="Die drei Sicherheitsstufen im Build-A-Harness-Studio: „Immer erst fragen“, „Bei Großem fragen“ und „Nur bei Riskantem fragen“, mit den genauen Werten jeder Stufe. Alpha.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — strukturierte Zusammenfassung für Sprachmodelle">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include de/header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">SICHERHEITSSTUFEN · ALPHA</div>
+    <h1>Drei Sicherheits<em>stufen.</em></h1>
+    <p class="hero-sub">Bestimme, wie viel die App ohne Nachfrage darf.</p>
+    <p class="lede"><span class="st st-alpha">Alpha</span> Du wählst eine Stufe in der Ansicht „Describe an app“ des Studios, und sie wird im Projekt gespeichert. Eine Stufe verschiebt nur Grenzen, die die App schon hat. Sie fügt keinen neuen Mechanismus hinzu.</p>
+    <p class="crumb"><a class="text-link" href="/studio/about">Über das Studio</a> · <a class="text-link" href="/de/safety">Sicherheitsstufen</a> · <a class="text-link" href="/de/keys">Schlüssel</a></p>
+  </div>
+</section>
+
+<section class="section" id="levels">
+  <div class="wrap">
+    <div class="table-wrap"><table class="plain-table">
+      <thead><tr><th>Stufe</th><th>Kurz gesagt</th><th>Die Werte</th></tr></thead>
+      <tbody>
+        <tr><td><b>Immer erst fragen</b></td><td>Die App fragt, bevor sie etwas ändert, hält alles, was sie sendet, kurz zurück, bearbeitet nur wenige Dinge auf einmal und hält früh an, wenn sie Geld ausgibt.</td><td>Schalter, mit denen eine einzelne Änderung ohne Nachfrage passiert: aus. Ausgabengrenze: höchstens 0,25 $. Was sie sendet, wird mindestens 30 Sekunden zurückgehalten. Höchstens 20 Nachrichten je Anfrage.</td></tr>
+        <tr><td><b>Bei Großem fragen</b> (Vorgabe)</td><td>Die App fragt vor allem Großen oder schwer Rückgängigen und hält an, wenn sie den von dir gesetzten Betrag ausgegeben hat. Die übliche Art, eine App zu nutzen.</td><td>Alles, wie die App gebaut wurde. Ausgabengrenze: die von dir gesetzte, oder 1 $, falls keine da ist.</td></tr>
+        <tr><td><b>Nur bei Riskantem fragen</b></td><td>Die App erledigt Kleines, leicht Rückgängiges selbst und fragt nur, wenn etwas echten Ärger machen könnte. Das schaltest du selbst ein.</td><td>Einzelne Änderungen passieren ohne Nachfrage, nur dort, wo eine Person das einschalten darf. Ausgabengrenze: mindestens 2 $. Wird mit den Risiken unten gezeigt und braucht einen Haken.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note-box"><b>Was du bei „Nur bei Riskantem fragen“ aufgibst.</b> Kleine Änderungen passieren ohne Nachfrage; jede wird trotzdem festgehalten und lässt sich zurücknehmen, du siehst sie aber erst danach. Die App darf mehr ausgeben, bevor sie anhält. Ein Fehler in einem kleinen Schritt kann sich oft wiederholen, bevor du ihn bemerkst. Großes oder schwer Rückgängiges wie Senden, Löschen oder Befehle fragt weiterhin, diese Stufe macht die Prüfung aber nicht strenger.</div>
+    <p>Probiere es aus: Schritt 4 der <a class="text-link" href="/start/build#step4">Anleitung „Build“</a>, oder ändere <code class="inline-code">safetyLevel</code> in der <code class="inline-code">project.json</code> eines Projekts in Schritt 8 der <a class="text-link" href="/start/design#step8">Anleitung „Design“</a>. Die Bausteine darunter kannst du <a class="text-link" href="/libraries">einzeln nutzen</a>. <span class="st st-ok">Heute verfügbar</span></p>
+    <div class="note-box"><b>Kosten.</b> Du bezahlst immer deinen eigenen Modellanbieter. Wir verkaufen keine Modellaufrufe.</div>
+  </div>
+</section>
+
+
+{% include de/footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

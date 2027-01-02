@@ -18,6 +18,26 @@ active_nav: building
     hideLearnMore: false,
     noticeAsModal: false,
     translations: {
+      de: {
+        consentModal: {
+          title: 'Build A Harness — deine Privatsphäre zählt',
+          description: 'Hier siehst du, welche Daten wir über dich erheben, und kannst es anpassen.',
+        },
+        consentNotice: {
+          description: 'Dürfen wir für {purposes} zusätzliche Dienste einschalten? Du kannst deine Zustimmung jederzeit ändern oder zurückziehen.',
+          learnMore: 'Selbst wählen',
+        },
+        decline: 'Alle ablehnen',
+        ok: 'Alle akzeptieren',
+        acceptAll: 'Alle akzeptieren',
+        acceptSelected: 'Auswahl akzeptieren',
+        analytics: {
+          description: 'Erfassung, wie Besucher unsere Website nutzen.',
+        },
+        purposes: {
+          analytics: 'Statistik',
+        },
+      },
       en: {
         consentModal: {
           title: 'Build A Harness — We value your privacy',
@@ -53,10 +73,14 @@ active_nav: building
   gtag('config', 'G-HG3KMR8T0N');
 </script>
 <meta charset="utf-8">
+<script src="/assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Usage counts: off unless you say so. | Build A Harness</title>
 <meta name="description" content="How usage counts work in the Build A Harness Studio: off by default, counters only, kept on your device, nothing sent. Alpha.">
 <link rel="canonical" href="https://buildaharness.com/telemetry">
+<link rel="alternate" hreflang="en" href="https://buildaharness.com/telemetry">
+<link rel="alternate" hreflang="de" href="https://buildaharness.com/de/telemetry">
+<link rel="alternate" hreflang="x-default" href="https://buildaharness.com/telemetry">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://buildaharness.com/telemetry">
 <meta property="og:site_name" content="Build A Harness">

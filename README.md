@@ -28,6 +28,12 @@ services) come from the product repo's `docs/stats.md` and `parts.json`, not fro
 
 The front page, `/start/*`, studio, safety, telemetry and keys are generated: edit `tools/platform-pages/generate.py` and run it (see `tools/platform-pages/README.md`).
 
+## Translations
+
+The front page, apps, keys, safety and telemetry pages have German versions under `de/`, built by
+`scripts/translate.py` from the English pages and `i18n/de.json`. After changing English text on one of them, run
+`python3 scripts/translate.py` and add the sentences it lists; `--check` fails until you do.
+
 ## What exists today
 
 In short, available today (the roadmap, "What we are building" and "Today vs coming" pages were removed; status is now on each page):
