@@ -31,7 +31,7 @@ The front page, `/start/*`, studio, safety, telemetry and keys are generated: ed
 ## Translations
 
 The front page, apps, keys, safety and telemetry pages have German versions under `de/`, built by
-`scripts/translate.py` from the English pages and `i18n/<code>.json` (German, Spanish, French, Portuguese, Russian, Chinese, Japanese). After changing English text on one of them, run
+`scripts/translate.py` from the English pages and `i18n/<code>.json` (German, Spanish, French, Portuguese, Russian, Chinese, Japanese, Arabic). After changing English text on one of them, run
 `python3 scripts/translate.py` and add the sentences it lists; `--check` fails until you do.
 
 ## What exists today

@@ -2,10 +2,10 @@
 // in the menu is remembered and always wins. A translated address opened directly is never moved. The apps on this
 // site read the same remembered choice.
 (function () {
-  var NAMES = { en: 'English', de: 'Deutsch', es: 'Español', fr: 'Français', pt: 'Português', ru: 'Русский', zh: '简体中文', ja: '日本語' };
+  var NAMES = { en: 'English', de: 'Deutsch', es: 'Español', fr: 'Français', pt: 'Português', ru: 'Русский', zh: '简体中文', ja: '日本語', ar: 'العربية' };
   var TRANSLATED = ['/', '/apps', '/keys', '/safety', '/telemetry'];
   var KEY = 'buildaharness:language';
-  var match = location.pathname.match(/^\/(de|es|fr|pt|ru|zh|ja)(\/.*)$/);
+  var match = location.pathname.match(/^\/(de|es|fr|pt|ru|zh|ja|ar)(\/.*)$/);
   var current = match ? match[1] : 'en';
   var page = match ? match[2] : location.pathname;
   if (page === '/index.html') page = '/';

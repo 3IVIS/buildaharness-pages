@@ -16,7 +16,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANGUAGES = {'de': 'Deutsch', 'es': 'Español', 'fr': 'Français', 'pt': 'Português', 'ru': 'Русский', 'zh': '简体中文', 'ja': '日本語'}
+LANGUAGES = {'de': 'Deutsch', 'es': 'Español', 'fr': 'Français', 'pt': 'Português', 'ru': 'Русский', 'zh': '简体中文', 'ja': '日本語', 'ar': 'العربية'}
+RIGHT_TO_LEFT = {'ar'}
 PAGES = ['index.html', 'apps.html', 'keys.html', 'safety.html', 'telemetry.html']
 INCLUDES = ['header.html', 'footer.html']
 SITE = 'https://buildaharness.com'
@@ -151,7 +152,8 @@ def translate(source, table, code, missing):
         last = end
     out.append(source[last:])
     page = ''.join(out)
-    page = page.replace('<html lang="en">', f'<html lang="{code}">')
+    direction = ' dir="rtl"' if code in RIGHT_TO_LEFT else ''
+    page = page.replace('<html lang="en">', f'<html lang="{code}"{direction}>')
     # the structured data describes the English page
     page = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', page, flags=re.S)
     # the structured data describes the English page
