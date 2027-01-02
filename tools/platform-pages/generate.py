@@ -48,7 +48,7 @@ def alternates(canonical):
     if canonical not in TRANSLATED:
         return ''
     german = canonical.replace('https://buildaharness.com/', 'https://buildaharness.com/de/')
-    return ''.join(f'<link rel="alternate" hreflang="{code}" href="{url}">\n' for code, url in (('en', canonical), ('de', german), ('es', german.replace('.com/de/', '.com/es/')), ('fr', german.replace('.com/de/', '.com/fr/')), ('x-default', canonical)))
+    return ''.join(f'<link rel="alternate" hreflang="{code}" href="{url}">\n' for code, url in (('en', canonical), ('de', german), ('es', german.replace('.com/de/', '.com/es/')), ('es', german.replace('.com/de/', '.com/es/')), ('fr', german.replace('.com/de/', '.com/fr/')), ('x-default', canonical)))
 
 def page(path, title, desc, canonical, active, body, jsonld='', extra_js=''):
     out = f"""---
