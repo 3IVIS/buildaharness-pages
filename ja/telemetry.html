@@ -1,0 +1,283 @@
+---
+active_nav: building
+---
+<!doctype html>
+<html lang="ja">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      de: {
+        consentModal: {
+          title: 'Build A Harness — deine Privatsphäre zählt',
+          description: 'Hier siehst du, welche Daten wir über dich erheben, und kannst es anpassen.',
+        },
+        consentNotice: {
+          description: 'Dürfen wir für {purposes} zusätzliche Dienste einschalten? Du kannst deine Zustimmung jederzeit ändern oder zurückziehen.',
+          learnMore: 'Selbst wählen',
+        },
+        decline: 'Alle ablehnen',
+        ok: 'Alle akzeptieren',
+        acceptAll: 'Alle akzeptieren',
+        acceptSelected: 'Auswahl akzeptieren',
+        analytics: {
+          description: 'Erfassung, wie Besucher unsere Website nutzen.',
+        },
+        purposes: {
+          analytics: 'Statistik',
+        },
+      },
+      es: {
+        consentModal: {
+          title: 'Build A Harness — tu privacidad importa',
+          description: 'Aquí puedes ver y ajustar la información que recogemos sobre ti.',
+        },
+        consentNotice: {
+          description: '¿Podemos activar servicios adicionales de {purposes}? Puedes cambiar o retirar tu consentimiento cuando quieras.',
+          learnMore: 'Quiero elegir',
+        },
+        decline: 'Rechazar todo',
+        ok: 'Aceptar todo',
+        acceptAll: 'Aceptar todo',
+        acceptSelected: 'Aceptar la selección',
+        analytics: {
+          description: 'Recogida de información sobre cómo se usa nuestra web.',
+        },
+        purposes: {
+          analytics: 'Estadísticas',
+        },
+      },
+      pt: {
+        consentModal: {
+          title: 'Build A Harness — sua privacidade importa',
+          description: 'Aqui você pode ver e ajustar as informações que coletamos sobre você.',
+        },
+        consentNotice: {
+          description: 'Podemos ativar serviços adicionais de {purposes}? Você pode mudar ou retirar seu consentimento quando quiser.',
+          learnMore: 'Quero escolher',
+        },
+        decline: 'Recusar tudo',
+        ok: 'Aceitar tudo',
+        acceptAll: 'Aceitar tudo',
+        acceptSelected: 'Aceitar a seleção',
+        analytics: {
+          description: 'Coleta de informações sobre como os visitantes usam nosso site.',
+        },
+        purposes: {
+          analytics: 'Estatísticas',
+        },
+      },
+      ru: {
+        consentModal: {
+          title: 'Build A Harness — ваша конфиденциальность важна',
+          description: 'Здесь можно посмотреть и настроить, какие сведения о вас мы собираем.',
+        },
+        consentNotice: {
+          description: 'Можно включить дополнительные сервисы: {purposes}? Согласие можно изменить или отозвать в любое время.',
+          learnMore: 'Выбрать самому',
+        },
+        decline: 'Отклонить всё',
+        ok: 'Принять всё',
+        acceptAll: 'Принять всё',
+        acceptSelected: 'Принять выбранное',
+        analytics: {
+          description: 'Сбор сведений о том, как посетители пользуются нашим сайтом.',
+        },
+        purposes: {
+          analytics: 'Статистика',
+        },
+      },
+      zh: {
+        consentModal: {
+          title: 'Build A Harness — 我们重视你的隐私',
+          description: '你可以在这里查看并调整我们收集的关于你的信息。',
+        },
+        consentNotice: {
+          description: '我们可以启用额外服务（{purposes}）吗？你可以随时更改或撤回同意。',
+          learnMore: '我来选择',
+        },
+        decline: '全部拒绝',
+        ok: '全部接受',
+        acceptAll: '全部接受',
+        acceptSelected: '接受所选',
+        analytics: {
+          description: '收集访问者如何使用本网站的信息。',
+        },
+        purposes: {
+          analytics: '统计分析',
+        },
+      },
+      ja: {
+        consentModal: {
+          title: 'Build A Harness — プライバシーを大切にします',
+          description: '私たちが収集する情報をここで確認・調整できます。',
+        },
+        consentNotice: {
+          description: '追加のサービス（{purposes}）を有効にしてもよいですか？同意はいつでも変更・撤回できます。',
+          learnMore: '自分で選ぶ',
+        },
+        decline: 'すべて拒否',
+        ok: 'すべて同意',
+        acceptAll: 'すべて同意',
+        acceptSelected: '選択を同意',
+        analytics: {
+          description: '訪問者が当サイトをどう使うかの情報収集。',
+        },
+        purposes: {
+          analytics: '分析',
+        },
+      },
+      fr: {
+        consentModal: {
+          title: 'Build A Harness — ta vie privée compte',
+          description: 'Ici, tu peux voir et ajuster les informations que nous recueillons à ton sujet.',
+        },
+        consentNotice: {
+          description: 'Pouvons-nous activer des services supplémentaires pour : {purposes} ? Tu peux modifier ou retirer ton consentement à tout moment.',
+          learnMore: 'Je choisis',
+        },
+        decline: 'Tout refuser',
+        ok: 'Tout accepter',
+        acceptAll: 'Tout accepter',
+        acceptSelected: 'Accepter la sélection',
+        analytics: {
+          description: 'Collecte d’informations sur la façon dont les visiteurs utilisent notre site.',
+        },
+        purposes: {
+          analytics: 'Statistiques',
+        },
+      },
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<script src="/assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>利用カウント：望まない限りオフ。 | Build A Harness</title>
+<meta name="description" content="Build A Harness Studio の利用カウントの仕組み：既定オフ、カウンターのみ、端末に保存、送信なし。アルファ版。">
+<link rel="canonical" href="https://buildaharness.com/ja/telemetry">
+<link rel="alternate" hreflang="en" href="https://buildaharness.com/telemetry">
+<link rel="alternate" hreflang="de" href="https://buildaharness.com/de/telemetry">
+<link rel="alternate" hreflang="es" href="https://buildaharness.com/es/telemetry">
+<link rel="alternate" hreflang="fr" href="https://buildaharness.com/fr/telemetry">
+<link rel="alternate" hreflang="pt" href="https://buildaharness.com/pt/telemetry">
+<link rel="alternate" hreflang="ru" href="https://buildaharness.com/ru/telemetry">
+<link rel="alternate" hreflang="zh" href="https://buildaharness.com/zh/telemetry">
+<link rel="alternate" hreflang="ja" href="https://buildaharness.com/ja/telemetry">
+<link rel="alternate" hreflang="x-default" href="https://buildaharness.com/telemetry">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/ja/telemetry">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="利用カウント：望まない限りオフ。 | Build A Harness">
+<meta property="og:description" content="Build A Harness Studio の利用カウントの仕組み：既定オフ、カウンターのみ、端末に保存、送信なし。アルファ版。">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="利用カウント：望まない限りオフ。 | Build A Harness">
+<meta name="twitter:description" content="Build A Harness Studio の利用カウントの仕組み：既定オフ、カウンターのみ、端末に保存、送信なし。アルファ版。">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt：LLM 向けの構造化サマリー">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include ja/header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">利用カウント · アルファ版</div>
+    <h1>利用カウント：<em>あなたが望まない限りオフ。</em></h1>
+    <p class="hero-sub">Studio が数えるもの、しないこと。</p>
+    <p class="lede"><span class="st st-alpha">アルファ版</span> カウントはオフです。Studio でチェックすると、端末に簡単なカウントを残します。私たちや他者には何も送りません。</p>
+    <p class="crumb"><a class="text-link" href="/studio/about">Studio について</a> · <a class="text-link" href="/ja/safety">安全レベル</a> · <a class="text-link" href="/ja/keys">キー</a></p>
+  </div>
+</section>
+
+<section class="section" id="rules">
+  <div class="wrap">
+    <ul class="plain-list">
+      <li><b>既定はオフ。</b>実行ページの<b>この端末に簡単なカウントを残す</b>にチェックするまで、Studio は何も数えません。</li>
+      <li><b>カウンターのみ。</b>カウンターは「実行完了」「プロジェクト書き出し」などの名前とテンプレート名です。文書、キー、回答、指示文は含みません。</li>
+      <li><b>お使いの端末に保存。</b>ブラウザのサイトデータを消すと削除されます。</li>
+      <li><b>現在はどこにも何も送りません。</b>そのためのサーバーもありません。</li>
+    </ul>
+    <div class="note-box"><b>未実装。</b><span class="st st-soon">近日対応</span>何が使われているか知るためのカウンター送信。作る場合は任意でカウンターのみとし、各項目と目的をこのページに記載します。</div>
+    <p class="fine">このサイトの Cookie は<a class="text-link" href="/privacy.html">プライバシーポリシー</a>に記載しています。</p>
+  </div>
+</section>
+
+
+{% include ja/footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

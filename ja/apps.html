@@ -1,0 +1,346 @@
+---
+active_nav: apps
+---
+<!doctype html>
+<html lang="ja">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      de: {
+        consentModal: {
+          title: 'Build A Harness — deine Privatsphäre zählt',
+          description: 'Hier siehst du, welche Daten wir über dich erheben, und kannst es anpassen.',
+        },
+        consentNotice: {
+          description: 'Dürfen wir für {purposes} zusätzliche Dienste einschalten? Du kannst deine Zustimmung jederzeit ändern oder zurückziehen.',
+          learnMore: 'Selbst wählen',
+        },
+        decline: 'Alle ablehnen',
+        ok: 'Alle akzeptieren',
+        acceptAll: 'Alle akzeptieren',
+        acceptSelected: 'Auswahl akzeptieren',
+        analytics: {
+          description: 'Erfassung, wie Besucher unsere Website nutzen.',
+        },
+        purposes: {
+          analytics: 'Statistik',
+        },
+      },
+      es: {
+        consentModal: {
+          title: 'Build A Harness — tu privacidad importa',
+          description: 'Aquí puedes ver y ajustar la información que recogemos sobre ti.',
+        },
+        consentNotice: {
+          description: '¿Podemos activar servicios adicionales de {purposes}? Puedes cambiar o retirar tu consentimiento cuando quieras.',
+          learnMore: 'Quiero elegir',
+        },
+        decline: 'Rechazar todo',
+        ok: 'Aceptar todo',
+        acceptAll: 'Aceptar todo',
+        acceptSelected: 'Aceptar la selección',
+        analytics: {
+          description: 'Recogida de información sobre cómo se usa nuestra web.',
+        },
+        purposes: {
+          analytics: 'Estadísticas',
+        },
+      },
+      pt: {
+        consentModal: {
+          title: 'Build A Harness — sua privacidade importa',
+          description: 'Aqui você pode ver e ajustar as informações que coletamos sobre você.',
+        },
+        consentNotice: {
+          description: 'Podemos ativar serviços adicionais de {purposes}? Você pode mudar ou retirar seu consentimento quando quiser.',
+          learnMore: 'Quero escolher',
+        },
+        decline: 'Recusar tudo',
+        ok: 'Aceitar tudo',
+        acceptAll: 'Aceitar tudo',
+        acceptSelected: 'Aceitar a seleção',
+        analytics: {
+          description: 'Coleta de informações sobre como os visitantes usam nosso site.',
+        },
+        purposes: {
+          analytics: 'Estatísticas',
+        },
+      },
+      ru: {
+        consentModal: {
+          title: 'Build A Harness — ваша конфиденциальность важна',
+          description: 'Здесь можно посмотреть и настроить, какие сведения о вас мы собираем.',
+        },
+        consentNotice: {
+          description: 'Можно включить дополнительные сервисы: {purposes}? Согласие можно изменить или отозвать в любое время.',
+          learnMore: 'Выбрать самому',
+        },
+        decline: 'Отклонить всё',
+        ok: 'Принять всё',
+        acceptAll: 'Принять всё',
+        acceptSelected: 'Принять выбранное',
+        analytics: {
+          description: 'Сбор сведений о том, как посетители пользуются нашим сайтом.',
+        },
+        purposes: {
+          analytics: 'Статистика',
+        },
+      },
+      zh: {
+        consentModal: {
+          title: 'Build A Harness — 我们重视你的隐私',
+          description: '你可以在这里查看并调整我们收集的关于你的信息。',
+        },
+        consentNotice: {
+          description: '我们可以启用额外服务（{purposes}）吗？你可以随时更改或撤回同意。',
+          learnMore: '我来选择',
+        },
+        decline: '全部拒绝',
+        ok: '全部接受',
+        acceptAll: '全部接受',
+        acceptSelected: '接受所选',
+        analytics: {
+          description: '收集访问者如何使用本网站的信息。',
+        },
+        purposes: {
+          analytics: '统计分析',
+        },
+      },
+      ja: {
+        consentModal: {
+          title: 'Build A Harness — プライバシーを大切にします',
+          description: '私たちが収集する情報をここで確認・調整できます。',
+        },
+        consentNotice: {
+          description: '追加のサービス（{purposes}）を有効にしてもよいですか？同意はいつでも変更・撤回できます。',
+          learnMore: '自分で選ぶ',
+        },
+        decline: 'すべて拒否',
+        ok: 'すべて同意',
+        acceptAll: 'すべて同意',
+        acceptSelected: '選択を同意',
+        analytics: {
+          description: '訪問者が当サイトをどう使うかの情報収集。',
+        },
+        purposes: {
+          analytics: '分析',
+        },
+      },
+      fr: {
+        consentModal: {
+          title: 'Build A Harness — ta vie privée compte',
+          description: 'Ici, tu peux voir et ajuster les informations que nous recueillons à ton sujet.',
+        },
+        consentNotice: {
+          description: 'Pouvons-nous activer des services supplémentaires pour : {purposes} ? Tu peux modifier ou retirer ton consentement à tout moment.',
+          learnMore: 'Je choisis',
+        },
+        decline: 'Tout refuser',
+        ok: 'Tout accepter',
+        acceptAll: 'Tout accepter',
+        acceptSelected: 'Accepter la sélection',
+        analytics: {
+          description: 'Collecte d’informations sur la façon dont les visiteurs utilisent notre site.',
+        },
+        purposes: {
+          analytics: 'Statistiques',
+        },
+      },
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<script src="/assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アプリ：Build A Harness の部品で作った Aielia の 5 つのアプリ</title>
+<meta name="description" content="Aielia Chat、Write、Plan、ルーティン、メールは、あなたも導入できる同じ Build A Harness ライブラリで作ったオープンソースアプリです。各アプリの内容、構成、まだ初期の部分を紹介します。">
+<link rel="canonical" href="https://buildaharness.com/ja/apps">
+<link rel="alternate" hreflang="en" href="https://buildaharness.com/apps">
+<link rel="alternate" hreflang="de" href="https://buildaharness.com/de/apps">
+<link rel="alternate" hreflang="es" href="https://buildaharness.com/es/apps">
+<link rel="alternate" hreflang="fr" href="https://buildaharness.com/fr/apps">
+<link rel="alternate" hreflang="pt" href="https://buildaharness.com/pt/apps">
+<link rel="alternate" hreflang="ru" href="https://buildaharness.com/ru/apps">
+<link rel="alternate" hreflang="zh" href="https://buildaharness.com/zh/apps">
+<link rel="alternate" hreflang="ja" href="https://buildaharness.com/ja/apps">
+<link rel="alternate" hreflang="x-default" href="https://buildaharness.com/apps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/ja/apps">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="アプリ：Build A Harness の部品で作った Aielia の 5 つのアプリ">
+<meta property="og:description" content="Aielia Chat、Write、Plan、ルーティン、メールは、あなたも導入できる同じ Build A Harness ライブラリで作ったオープンソースアプリです。各アプリの内容、構成、まだ初期の部分を紹介します。">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="アプリ：Build A Harness の部品で作った Aielia の 5 つのアプリ">
+<meta name="twitter:description" content="Aielia Chat、Write、Plan、ルーティン、メールは、あなたも導入できる同じ Build A Harness ライブラリで作ったオープンソースアプリです。各アプリの内容、構成、まだ初期の部分を紹介します。">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt：LLM 向けの構造化サマリー">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261218">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include ja/header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">実証</div>
+    <h1>5 つのアプリを<em>同じ部品で。</em></h1>
+    <p class="hero-sub">Aielia Chat、Write、Plan、ルーティン、メールは、あなたが導入できるライブラリで動いています。</p>
+    <p class="lede">実際に何かが依存しているライブラリは信頼しやすいものです。以下のアプリが依存し、部品が実際の利用で何をするかを示します。部品を誠実に保つ役目もあり、部品が直ればすべてのアプリに反映されます。</p>
+    <div class="cta-row"><a class="btn" href="https://myaielia.com">Aielia を開く ↗</a><a class="btn" style="background:transparent;color:var(--ink);border-color:var(--line);" href="/libraries">ライブラリ →</a><a class="btn" style="background:transparent;color:var(--ink);border-color:var(--line);" href="/start/design">自分のものを設計 →</a></div>
+  </div>
+</section>
+
+<section class="section" id="apps">
+  <div class="wrap">
+    <div class="section-eyebrow">アプリ</div>
+    <h2>5 つのアプリ、<em>1 つの部品コード。</em></h2>
+    <p class="section-lede">画面とプラットフォーム固有のコードは各アプリに残し、2 つ目のアプリが使えるものはライブラリに移して取り込み直しています。</p>
+    <div class="cell-grid cols-3">
+      
+      <div class="cell">
+        <div class="chip-row"><span class="pchip ok">利用可能</span><span class="pchip">CLI · ブラウザ · デスクトップ</span></div>
+        <h3>Aielia Chat</h3>
+        <p>複数ステップの作業を任せられる汎用アシスタント。取り消せない操作（ファイル書き込み、コマンド、メール送信）は先に承認を待ちます。</p>
+        <p style="font-size:14px;"><b>構成：</b>表示内容に紐づく承認、変更履歴と取り消し、ツールループと関門、利用上限、事実の記憶、11 レイヤーのハーネス。</p>
+        <span class="more"><a href="https://myaielia.com">myaielia.com</a> · <a href="https://myaielia.com/install">インストール</a></span>
+      </div>
+      
+      <div class="cell">
+        <div class="chip-row"><span class="pchip warn">アルファ版</span><span class="pchip">ブラウザ · デスクトップ</span></div>
+        <h3>Aielia Write</h3>
+        <p>横にアシスタントを置いて記事を書くページ。主張と出典を追跡し、ウェブページ、コードファイル、リポジトリと照合し、承認した提案だけで本文を変えます。</p>
+        <p style="font-size:14px;"><b>構成：</b>主張のチェック、編集しても残る本文の目印、出典の抜粋、版、変更前の提案、信頼できない内容の隔離。</p>
+        <span class="more"><a href="https://myaielia.com/write">myaielia.com/write</a></span>
+      </div>
+      
+      <div class="cell">
+        <div class="chip-row"><span class="pchip warn">アルファ版</span><span class="pchip">ブラウザ · デスクトップ</span></div>
+        <h3>Aielia Plan</h3>
+        <p>タスク、日付、依存関係をアウトライン、タイムライン、グラフで表示し、手かチャットで編集します。チャットの変更提案は承認を待ちます。</p>
+        <p style="font-size:14px;"><b>構成：</b>作業計画の操作と依存チェック、承認する提案、変更履歴と取り消し、利用上限。</p>
+        <span class="more"><a href="https://myaielia.com/plan/">myaielia.com/plan</a></span>
+      </div>
+      
+      <div class="cell">
+        <div class="chip-row"><span class="pchip warn">アルファ版</span><span class="pchip">ブラウザ · デスクトップ · CLI</span></div>
+        <h3>Aielia ルーティン</h3>
+        <p>決まった手順を予定どおり実行する作業。何かを送る手順は、許可しない限り先に確認します。</p>
+        <p style="font-size:14px;"><b>構成：</b>ルーティンの保存と実行、予定、送信前の承認、変更の取り消し、利用上限。</p>
+        <span class="more"><a href="https://myaielia.com/routines/">myaielia.com/routines</a></span>
+      </div>
+      
+      <div class="cell">
+        <div class="chip-row"><span class="pchip warn">開発中</span><span class="pchip">デスクトップ</span></div>
+        <h3>Aielia メール</h3>
+        <p>メールボックスの確認、To Do、ルール、振り分け。送信と移動は承認待ちです。IMAP、Gmail、Microsoft Graph、Apple Mail に対応。</p>
+        <p style="font-size:14px;"><b>構成：</b>メールの仕分け、ルール、承認と取り消しつきの送信・移動、プロバイダー接続、メール本文を信頼できないものとして隔離。</p>
+        <span class="more">Aielia デスクトップアプリ内</span>
+      </div>
+      <div class="cell">
+        <div class="chip-row"><span class="pchip">あなたのもの</span></div>
+        <h3>あなたのアプリ</h3>
+        <p>同じ部品でアプリを説明するか、手順を自分で選びます。アカウントなしで Studio で試せます。</p>
+        <span class="more"><a href="/start/build">説明する</a> · <a href="/start/design">設計する</a></span>
+      </div>
+    </div>
+    <div class="note-box"><b>アプリに残るもの。</b>画面、プラットフォーム接続（ターミナル、ブラウザ、デスクトップ）、特定アプリのデータに結びつくものはそのアプリに残ります。共有するのは部品で、製品ではありません。</div>
+  </div>
+</section>
+
+<section class="section alt" id="why">
+  <div class="wrap">
+    <div class="section-eyebrow">なぜ大事か</div>
+    <h2>部品の修正は<em>すべてのアプリに届きます。</em></h2>
+    <div class="split">
+      <div>
+        <h3>得られるもの</h3>
+        <p>承認や取り消しの不具合はライブラリで一度直せば、5 つのアプリすべてに反映されます。ライブラリに依存するあなたも同じです。</p>
+        <p>部品が、チャットループ、長文エディタ、プロジェクト計画、予定ジョブ、メールボックスなど形の違うアプリで鍛えられることも意味します。1 つのデモではありません。</p>
+      </div>
+      <div>
+        <h3>自分で作る</h3>
+        <p>設計ファイルでアプリを記述すると、生成器が同じ部品の上に独立したプロジェクトを書き出します（コマンドラインとテストつき）。画面はあなたのものです。</p>
+        <p><a class="text-link" href="/build#generate">部品からアプリを設計 →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+{% include ja/footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>
