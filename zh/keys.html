@@ -1,0 +1,291 @@
+---
+active_nav: building
+---
+<!doctype html>
+<html lang="zh">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      de: {
+        consentModal: {
+          title: 'Build A Harness — deine Privatsphäre zählt',
+          description: 'Hier siehst du, welche Daten wir über dich erheben, und kannst es anpassen.',
+        },
+        consentNotice: {
+          description: 'Dürfen wir für {purposes} zusätzliche Dienste einschalten? Du kannst deine Zustimmung jederzeit ändern oder zurückziehen.',
+          learnMore: 'Selbst wählen',
+        },
+        decline: 'Alle ablehnen',
+        ok: 'Alle akzeptieren',
+        acceptAll: 'Alle akzeptieren',
+        acceptSelected: 'Auswahl akzeptieren',
+        analytics: {
+          description: 'Erfassung, wie Besucher unsere Website nutzen.',
+        },
+        purposes: {
+          analytics: 'Statistik',
+        },
+      },
+      es: {
+        consentModal: {
+          title: 'Build A Harness — tu privacidad importa',
+          description: 'Aquí puedes ver y ajustar la información que recogemos sobre ti.',
+        },
+        consentNotice: {
+          description: '¿Podemos activar servicios adicionales de {purposes}? Puedes cambiar o retirar tu consentimiento cuando quieras.',
+          learnMore: 'Quiero elegir',
+        },
+        decline: 'Rechazar todo',
+        ok: 'Aceptar todo',
+        acceptAll: 'Aceptar todo',
+        acceptSelected: 'Aceptar la selección',
+        analytics: {
+          description: 'Recogida de información sobre cómo se usa nuestra web.',
+        },
+        purposes: {
+          analytics: 'Estadísticas',
+        },
+      },
+      pt: {
+        consentModal: {
+          title: 'Build A Harness — sua privacidade importa',
+          description: 'Aqui você pode ver e ajustar as informações que coletamos sobre você.',
+        },
+        consentNotice: {
+          description: 'Podemos ativar serviços adicionais de {purposes}? Você pode mudar ou retirar seu consentimento quando quiser.',
+          learnMore: 'Quero escolher',
+        },
+        decline: 'Recusar tudo',
+        ok: 'Aceitar tudo',
+        acceptAll: 'Aceitar tudo',
+        acceptSelected: 'Aceitar a seleção',
+        analytics: {
+          description: 'Coleta de informações sobre como os visitantes usam nosso site.',
+        },
+        purposes: {
+          analytics: 'Estatísticas',
+        },
+      },
+      ru: {
+        consentModal: {
+          title: 'Build A Harness — ваша конфиденциальность важна',
+          description: 'Здесь можно посмотреть и настроить, какие сведения о вас мы собираем.',
+        },
+        consentNotice: {
+          description: 'Можно включить дополнительные сервисы: {purposes}? Согласие можно изменить или отозвать в любое время.',
+          learnMore: 'Выбрать самому',
+        },
+        decline: 'Отклонить всё',
+        ok: 'Принять всё',
+        acceptAll: 'Принять всё',
+        acceptSelected: 'Принять выбранное',
+        analytics: {
+          description: 'Сбор сведений о том, как посетители пользуются нашим сайтом.',
+        },
+        purposes: {
+          analytics: 'Статистика',
+        },
+      },
+      zh: {
+        consentModal: {
+          title: 'Build A Harness — 我们重视你的隐私',
+          description: '你可以在这里查看并调整我们收集的关于你的信息。',
+        },
+        consentNotice: {
+          description: '我们可以启用额外服务（{purposes}）吗？你可以随时更改或撤回同意。',
+          learnMore: '我来选择',
+        },
+        decline: '全部拒绝',
+        ok: '全部接受',
+        acceptAll: '全部接受',
+        acceptSelected: '接受所选',
+        analytics: {
+          description: '收集访问者如何使用本网站的信息。',
+        },
+        purposes: {
+          analytics: '统计分析',
+        },
+      },
+      ja: {
+        consentModal: {
+          title: 'Build A Harness — プライバシーを大切にします',
+          description: '私たちが収集する情報をここで確認・調整できます。',
+        },
+        consentNotice: {
+          description: '追加のサービス（{purposes}）を有効にしてもよいですか？同意はいつでも変更・撤回できます。',
+          learnMore: '自分で選ぶ',
+        },
+        decline: 'すべて拒否',
+        ok: 'すべて同意',
+        acceptAll: 'すべて同意',
+        acceptSelected: '選択を同意',
+        analytics: {
+          description: '訪問者が当サイトをどう使うかの情報収集。',
+        },
+        purposes: {
+          analytics: '分析',
+        },
+      },
+      fr: {
+        consentModal: {
+          title: 'Build A Harness — ta vie privée compte',
+          description: 'Ici, tu peux voir et ajuster les informations que nous recueillons à ton sujet.',
+        },
+        consentNotice: {
+          description: 'Pouvons-nous activer des services supplémentaires pour : {purposes} ? Tu peux modifier ou retirer ton consentement à tout moment.',
+          learnMore: 'Je choisis',
+        },
+        decline: 'Tout refuser',
+        ok: 'Tout accepter',
+        acceptAll: 'Tout accepter',
+        acceptSelected: 'Accepter la sélection',
+        analytics: {
+          description: 'Collecte d’informations sur la façon dont les visiteurs utilisent notre site.',
+        },
+        purposes: {
+          analytics: 'Statistiques',
+        },
+      },
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<script src="/assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>你的模型密钥及其存放位置。 | Build A Harness</title>
+<meta name="description" content="Build A Harness Studio 和 bah 目前如何处理你的模型密钥：Studio 中仅为标签页保存，bah 从环境读取，绝不放进项目。Alpha。">
+<link rel="canonical" href="https://buildaharness.com/zh/keys">
+<link rel="alternate" hreflang="en" href="https://buildaharness.com/keys">
+<link rel="alternate" hreflang="de" href="https://buildaharness.com/de/keys">
+<link rel="alternate" hreflang="es" href="https://buildaharness.com/es/keys">
+<link rel="alternate" hreflang="fr" href="https://buildaharness.com/fr/keys">
+<link rel="alternate" hreflang="pt" href="https://buildaharness.com/pt/keys">
+<link rel="alternate" hreflang="ru" href="https://buildaharness.com/ru/keys">
+<link rel="alternate" hreflang="zh" href="https://buildaharness.com/zh/keys">
+<link rel="alternate" hreflang="ja" href="https://buildaharness.com/ja/keys">
+<link rel="alternate" hreflang="x-default" href="https://buildaharness.com/keys">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/zh/keys">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="你的模型密钥及其存放位置。 | Build A Harness">
+<meta property="og:description" content="Build A Harness Studio 和 bah 目前如何处理你的模型密钥：Studio 中仅为标签页保存，bah 从环境读取，绝不放进项目。Alpha。">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="你的模型密钥及其存放位置。 | Build A Harness">
+<meta name="twitter:description" content="Build A Harness Studio 和 bah 目前如何处理你的模型密钥：Studio 中仅为标签页保存，bah 从环境读取，绝不放进项目。Alpha。">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt——供大语言模型使用的结构化摘要">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include zh/header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">安全与密钥 · ALPHA</div>
+    <h1>你的模型密钥，<em>以及它存在哪里。</em></h1>
+    <p class="hero-sub">密钥在 Studio 和 bah 中去向何处，以及绝不去哪里。</p>
+    <p class="lede"><span class="st st-alpha">Alpha</span> 本页说明当你在浏览器使用 Studio 或从仓库运行 bah 时，Studio 和 <code class="inline-code">bah</code> 目前的行为。</p>
+    <p class="crumb"><a class="text-link" href="/studio/about">关于 Studio</a> · <a class="text-link" href="/zh/safety">安全级别</a> · <a class="text-link" href="/zh/keys">密钥</a></p>
+  </div>
+</section>
+
+<section class="section" id="keys">
+  <div class="wrap">
+    <div class="table-wrap"><table class="plain-table">
+      <thead><tr><th>位置</th><th>你的密钥会怎样</th></tr></thead>
+      <tbody><tr><td><b>在 Studio 中</b></td><td>在你关闭标签页前保存在内存中，只发给你选择的模型服务商。不存储，也不放进网址。Studio 的“模型密钥”链接会打开添加窗口。</td></tr><tr><td><b>在 <code>bah</code> 中</b></td><td>从环境中读取（<code>ANTHROPIC_API_KEY</code> 等）。从不打印或写入。缺少时命令会指出缺哪个变量，绝不显示值。<code>bah measure</code> 也可以用 <code>claude</code> 命令和你自己的登录，完全无需密钥。</td></tr><tr><td><b>在项目中（<code>.bah</code>）</b></td><td>绝不会。项目只保存模型名称和支出上限，不保存密钥。其中每个文本文件都扫描密钥形态，一旦匹配整个项目会被拒绝，并指明文件和密钥类型，但绝不显示密钥本身。</td></tr><tr><td><b>在网关的审计文件中</b></td><td>看起来含有密钥的输入会被整体丢弃。</td></tr></tbody>
+    </table></div>
+    <div class="note-box"><b>尚未实现。</b><span class="st st-soon">即将推出</span>在设备上记住密钥（需主动开启并有明确警告）、保存到系统钥匙串、让 Studio 指向你自己的代理使密钥不进浏览器。</div>
+    <div class="note-box"><b>如实说明局限。</b>浏览器标签页中的密钥，会暴露给该页面中运行的任何内容，因此只为该标签页保存。把外部文字标记为数据可降低应用被劫持的风险，但不能消除。完整列表见<a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/threat-model.md">威胁模型</a>。</div>
+    <p class="fine">报告安全问题请见 <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/SECURITY.md">SECURITY.md</a>。你的提示发给你所用密钥对应的模型服务商，适用其条款。</p>
+  </div>
+</section>
+<section class="section alt" id="get-a-key">
+  <div class="wrap">
+    <div class="section-eyebrow">获取密钥</div>
+    <h2>分步指南，<em>按服务商。</em></h2>
+    <div class="cell-grid cols-2"><div class="cell"><h3><a href="/get-a-key/openrouter">OpenRouter</a></h3><p>新手首选：一个账户使用多种 AI 模型，预付额度，支出上限由你控制。</p></div><div class="cell"><h3><a href="/get-a-key/anthropic">Anthropic（Claude）</a></h3><p>直接来自 Claude 的开发者。预付额度、按量付费。</p></div><div class="cell"><h3><a href="/get-a-key/openai">OpenAI（ChatGPT 模型）</a></h3><p>按量付费。需要在 OpenAI 账户中开通计费。</p></div><div class="cell"><h3><a href="/get-a-key/deepseek">DeepSeek</a></h3><p>DeepSeek 官方 API：价格很低、上下文很长。预付余额、按量付费。</p></div></div>
+    <p class="fine">已经有了？<a class="text-link" href="/studio/#key">在 Studio 中添加密钥</a>。</p>
+  </div>
+</section>
+
+
+
+{% include zh/footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>

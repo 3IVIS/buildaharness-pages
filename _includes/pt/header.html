@@ -1,0 +1,61 @@
+<header>
+  <div class="wrap site-inner">
+
+    <a class="brand" href="/pt/" aria-label="Início do Build A Harness">
+      <span class="name">Build A Harness</span>
+      <span title="Projeto em estágio inicial: espere falhas, mudanças incompatíveis e recursos incompletos." style="display:inline-block;margin-left:8px;padding:1px 7px;border:1px solid var(--accent-ink, #4F46E5);border-radius:99px;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink, #4F46E5);vertical-align:middle;">Alfa</span>
+    </a>
+
+    <nav class="nav">
+      <a href="/studio">Studio</a>
+      <a href="/build"{% if page.active_nav == "build" %} style="color:var(--accent-ink);"{% endif %}>Desenvolvedores</a>
+      <a href="/libraries"{% if page.active_nav == "libraries" %} style="color:var(--accent-ink);"{% endif %}>Bibliotecas</a>
+      <a href="/pt/apps"{% if page.active_nav == "apps" %} style="color:var(--accent-ink);"{% endif %}>Apps</a>
+      <a href="/canvas"{% if page.active_nav == "canvas" %} style="color:var(--accent-ink);"{% endif %}>Canvas</a>
+    </nav>
+
+    <div class="hdr-actions">
+      <a class="btn" href="https://github.com/3IVIS/buildaharness">
+        GitHub
+      </a>
+
+      <div class="full-nav">
+        <button class="full-nav-toggle" id="fullNavToggle" aria-label="Abrir o menu do site" aria-expanded="false" aria-controls="fullNavMenu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none"><circle cx="5" cy="12" r="1.6"></circle><circle cx="12" cy="12" r="1.6"></circle><circle cx="19" cy="12" r="1.6"></circle></svg>
+        </button>
+        <nav class="full-nav-menu" id="fullNavMenu">
+          <div class="nav-h">Construir</div>
+          <a href="/studio">O Studio</a>
+          <a href="/build"{% if page.active_nav == "build" %} style="color:var(--accent-ink);"{% endif %}>Desenvolvedores</a>
+          <a href="/libraries"{% if page.active_nav == "libraries" %} style="color:var(--accent-ink);"{% endif %}>Bibliotecas</a>
+          <a href="/parts">Todas as peças</a>
+          <a href="/pt/apps"{% if page.active_nav == "apps" %} style="color:var(--accent-ink);"{% endif %}>Apps</a>
+          <a href="/canvas"{% if page.active_nav == "canvas" %} style="color:var(--accent-ink);"{% endif %}>Canvas</a>
+          <a href="https://myaielia.com">Aielia ↗</a>
+          <div class="nav-h">Aprender</div>
+          <a href="/harness-engineering"{% if page.active_nav == "harness-engineering" %} style="color:var(--accent-ink);"{% endif %}>Engenharia de harness</a>
+          <a href="https://myaielia.com/harness-comparison">Comparação ↗</a>
+          <a href="https://github.com/3IVIS/buildaharness/tree/main/docs">Documentação</a>
+          <a href="https://github.com/3IVIS/buildaharness/discussions">Discussões</a>
+          <details class="nav-group"><summary>Observatórios</summary>
+          <a href="/ai_agent_frameworks.html">Frameworks de agentes</a>
+          <a href="/ai_agent_memory_frameworks.html">Frameworks de memória</a>
+          <a href="/ai_agents.html">Agentes de IA</a>
+          <a href="/agent_harnesses.html">Harnesses de agentes</a>
+          <a href="/mcp_servers.html">Servidores MCP</a>
+          <a href="/agent_skills.html">Skills de agentes</a>
+          </details>
+          <details class="nav-group"><summary>Segurança e aspectos legais</summary>
+          <a href="/pt/keys">Segurança e chaves</a>
+          <a href="/pt/telemetry">Telemetria</a>
+          <a href="/terms.html">Termos</a>
+          <a href="/privacy.html">Privacidade</a>
+          <a href="/impressum.html">Impressum</a>
+            <a href="#" onclick="if(window.klaro)klaro.show();return false;">Configurações de cookies</a>
+          </details>
+        </nav>
+      </div>
+    </div>
+
+  </div>
+</header>

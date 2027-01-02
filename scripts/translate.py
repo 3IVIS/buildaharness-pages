@@ -16,7 +16,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANGUAGES = {'de': 'Deutsch', 'es': 'Español', 'fr': 'Français'}
+LANGUAGES = {'de': 'Deutsch', 'es': 'Español', 'fr': 'Français', 'pt': 'Português', 'ru': 'Русский', 'zh': '简体中文', 'ja': '日本語'}
 PAGES = ['index.html', 'apps.html', 'keys.html', 'safety.html', 'telemetry.html']
 INCLUDES = ['header.html', 'footer.html']
 SITE = 'https://buildaharness.com'

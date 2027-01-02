@@ -2,10 +2,10 @@
 // in the menu is remembered and always wins. A translated address opened directly is never moved. The apps on this
 // site read the same remembered choice.
 (function () {
-  var NAMES = { en: 'English', de: 'Deutsch', es: 'Español', fr: 'Français' };
+  var NAMES = { en: 'English', de: 'Deutsch', es: 'Español', fr: 'Français', pt: 'Português', ru: 'Русский', zh: '简体中文', ja: '日本語' };
   var TRANSLATED = ['/', '/apps', '/keys', '/safety', '/telemetry'];
   var KEY = 'buildaharness:language';
-  var match = location.pathname.match(/^\/(de|es|fr)(\/.*)$/);
+  var match = location.pathname.match(/^\/(de|es|fr|pt|ru|zh|ja)(\/.*)$/);
   var current = match ? match[1] : 'en';
   var page = match ? match[2] : location.pathname;
   if (page === '/index.html') page = '/';
@@ -17,7 +17,9 @@
   var preferred = navigator.languages || [navigator.language || 'en'];
   var wanted = NAMES[chosen] ? chosen : null;
   for (var i = 0; !wanted && i < preferred.length; i++) {
-    var code = String(preferred[i]).toLowerCase().split(/[-_]/)[0];
+    var parts = String(preferred[i]).toLowerCase().split(/[-_]/);
+    var code = parts[0];
+    if (code === 'zh' && (parts.indexOf('hant') > 0 || (parts.indexOf('hans') < 0 && /^(tw|hk|mo)$/.test(parts[1] || '')))) continue;
     if (NAMES[code]) wanted = code;
   }
   if (current === 'en' && wanted && wanted !== 'en') {

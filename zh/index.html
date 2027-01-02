@@ -1,0 +1,332 @@
+---
+active_nav: home
+---
+<!doctype html>
+<html lang="zh">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      de: {
+        consentModal: {
+          title: 'Build A Harness — deine Privatsphäre zählt',
+          description: 'Hier siehst du, welche Daten wir über dich erheben, und kannst es anpassen.',
+        },
+        consentNotice: {
+          description: 'Dürfen wir für {purposes} zusätzliche Dienste einschalten? Du kannst deine Zustimmung jederzeit ändern oder zurückziehen.',
+          learnMore: 'Selbst wählen',
+        },
+        decline: 'Alle ablehnen',
+        ok: 'Alle akzeptieren',
+        acceptAll: 'Alle akzeptieren',
+        acceptSelected: 'Auswahl akzeptieren',
+        analytics: {
+          description: 'Erfassung, wie Besucher unsere Website nutzen.',
+        },
+        purposes: {
+          analytics: 'Statistik',
+        },
+      },
+      es: {
+        consentModal: {
+          title: 'Build A Harness — tu privacidad importa',
+          description: 'Aquí puedes ver y ajustar la información que recogemos sobre ti.',
+        },
+        consentNotice: {
+          description: '¿Podemos activar servicios adicionales de {purposes}? Puedes cambiar o retirar tu consentimiento cuando quieras.',
+          learnMore: 'Quiero elegir',
+        },
+        decline: 'Rechazar todo',
+        ok: 'Aceptar todo',
+        acceptAll: 'Aceptar todo',
+        acceptSelected: 'Aceptar la selección',
+        analytics: {
+          description: 'Recogida de información sobre cómo se usa nuestra web.',
+        },
+        purposes: {
+          analytics: 'Estadísticas',
+        },
+      },
+      pt: {
+        consentModal: {
+          title: 'Build A Harness — sua privacidade importa',
+          description: 'Aqui você pode ver e ajustar as informações que coletamos sobre você.',
+        },
+        consentNotice: {
+          description: 'Podemos ativar serviços adicionais de {purposes}? Você pode mudar ou retirar seu consentimento quando quiser.',
+          learnMore: 'Quero escolher',
+        },
+        decline: 'Recusar tudo',
+        ok: 'Aceitar tudo',
+        acceptAll: 'Aceitar tudo',
+        acceptSelected: 'Aceitar a seleção',
+        analytics: {
+          description: 'Coleta de informações sobre como os visitantes usam nosso site.',
+        },
+        purposes: {
+          analytics: 'Estatísticas',
+        },
+      },
+      ru: {
+        consentModal: {
+          title: 'Build A Harness — ваша конфиденциальность важна',
+          description: 'Здесь можно посмотреть и настроить, какие сведения о вас мы собираем.',
+        },
+        consentNotice: {
+          description: 'Можно включить дополнительные сервисы: {purposes}? Согласие можно изменить или отозвать в любое время.',
+          learnMore: 'Выбрать самому',
+        },
+        decline: 'Отклонить всё',
+        ok: 'Принять всё',
+        acceptAll: 'Принять всё',
+        acceptSelected: 'Принять выбранное',
+        analytics: {
+          description: 'Сбор сведений о том, как посетители пользуются нашим сайтом.',
+        },
+        purposes: {
+          analytics: 'Статистика',
+        },
+      },
+      zh: {
+        consentModal: {
+          title: 'Build A Harness — 我们重视你的隐私',
+          description: '你可以在这里查看并调整我们收集的关于你的信息。',
+        },
+        consentNotice: {
+          description: '我们可以启用额外服务（{purposes}）吗？你可以随时更改或撤回同意。',
+          learnMore: '我来选择',
+        },
+        decline: '全部拒绝',
+        ok: '全部接受',
+        acceptAll: '全部接受',
+        acceptSelected: '接受所选',
+        analytics: {
+          description: '收集访问者如何使用本网站的信息。',
+        },
+        purposes: {
+          analytics: '统计分析',
+        },
+      },
+      ja: {
+        consentModal: {
+          title: 'Build A Harness — プライバシーを大切にします',
+          description: '私たちが収集する情報をここで確認・調整できます。',
+        },
+        consentNotice: {
+          description: '追加のサービス（{purposes}）を有効にしてもよいですか？同意はいつでも変更・撤回できます。',
+          learnMore: '自分で選ぶ',
+        },
+        decline: 'すべて拒否',
+        ok: 'すべて同意',
+        acceptAll: 'すべて同意',
+        acceptSelected: '選択を同意',
+        analytics: {
+          description: '訪問者が当サイトをどう使うかの情報収集。',
+        },
+        purposes: {
+          analytics: '分析',
+        },
+      },
+      fr: {
+        consentModal: {
+          title: 'Build A Harness — ta vie privée compte',
+          description: 'Ici, tu peux voir et ajuster les informations que nous recueillons à ton sujet.',
+        },
+        consentNotice: {
+          description: 'Pouvons-nous activer des services supplémentaires pour : {purposes} ? Tu peux modifier ou retirer ton consentement à tout moment.',
+          learnMore: 'Je choisis',
+        },
+        decline: 'Tout refuser',
+        ok: 'Tout accepter',
+        acceptAll: 'Tout accepter',
+        acceptSelected: 'Accepter la sélection',
+        analytics: {
+          description: 'Collecte d’informations sur la façon dont les visiteurs utilisent notre site.',
+        },
+        purposes: {
+          analytics: 'Statistiques',
+        },
+      },
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<script src="/assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build A Harness：打造你能信任的 AI 应用</title>
+<meta name="description" content="描述你想要什么，决定它可以做什么，看它如何表现。用于批准、撤销、支出上限和不可信内容处理的开源部件、生成器、流程画布，以及五个应用。公开 alpha。">
+<link rel="canonical" href="https://buildaharness.com/zh/">
+<link rel="alternate" hreflang="en" href="https://buildaharness.com/">
+<link rel="alternate" hreflang="de" href="https://buildaharness.com/de/">
+<link rel="alternate" hreflang="es" href="https://buildaharness.com/es/">
+<link rel="alternate" hreflang="fr" href="https://buildaharness.com/fr/">
+<link rel="alternate" hreflang="pt" href="https://buildaharness.com/pt/">
+<link rel="alternate" hreflang="ru" href="https://buildaharness.com/ru/">
+<link rel="alternate" hreflang="zh" href="https://buildaharness.com/zh/">
+<link rel="alternate" hreflang="ja" href="https://buildaharness.com/ja/">
+<link rel="alternate" hreflang="x-default" href="https://buildaharness.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/zh/">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Build A Harness：打造你能信任的 AI 应用">
+<meta property="og:description" content="描述你想要什么，决定它可以做什么，看它如何表现。用于批准、撤销、支出上限和不可信内容处理的开源部件、生成器、流程画布，以及五个应用。公开 alpha。">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Build A Harness：打造你能信任的 AI 应用">
+<meta name="twitter:description" content="描述你想要什么，决定它可以做什么，看它如何表现。用于批准、撤销、支出上限和不可信内容处理的开源部件、生成器、流程画布，以及五个应用。公开 alpha。">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt——供大语言模型使用的结构化摘要">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
+<link rel="stylesheet" href="/assets/site-nav.css">
+</head>
+<body>
+
+{% include zh/header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <h1>打造<em>你能信任的</em><br>AI 应用。</h1>
+    <p class="hero-sub">先问再做、由你掌控的应用。选择起步方式。</p>
+  </div>
+</section>
+
+<section class="section" id="options">
+  <div class="wrap">
+    <div class="cell-grid cols-3 options">
+      <div class="cell option clickable">
+        <div class="lane-top"><span class="st st-alpha">Alpha</span></div>
+        <h2>构建</h2>
+        <p class="opt-sub">描述你想要什么。</p>
+        <p>用你自己的话告诉我们应用该做什么。我们展示它如何工作，你决定它能自行做什么，并在依赖前先试。</p>
+        <p class="opt-for">无需写代码。只需你自己的模型密钥。</p>
+        <a class="btn" href="/start/build">从“构建”开始 →</a>
+      </div>
+      <div class="cell option clickable">
+        <div class="lane-top"><span class="st st-ok">现已可用</span></div>
+        <h2>设计</h2>
+        <p class="opt-sub">自行选择步骤。</p>
+        <p>用画布或代码挑选步骤、工具和上限。使用现成的批准、撤销和支出限制部件，生成可运行的项目。</p>
+        <p class="opt-for">面向开发者。</p>
+        <a class="btn" href="/start/design">从“设计”开始 →</a>
+      </div>
+      <div class="cell option clickable">
+        <div class="lane-top"><span class="st st-alpha">Alpha</span></div>
+        <h2>导入</h2>
+        <p class="opt-sub">带上你已有的智能体。</p>
+        <p>在别处构建的智能体前面加上批准、支出上限和每个操作的记录。</p>
+        <p class="opt-for">面向开发者。需要 <code>bah</code> 命令，尚未发布，从仓库运行。</p>
+        <a class="btn" href="/start/import">从“导入”开始 →</a>
+      </div>
+    </div>
+    <p class="fine opt-note">“构建”和“设计”是带实时 Studio 的分步演练；“导入”在你自己的机器上配置。“构建”和“导入”处于 alpha。<a class="text-link" href="/studio/about">关于 Studio</a></p>
+  </div>
+</section>
+
+<section class="section" id="what-app" style="padding-top:0;padding-bottom:8px">
+  <div class="wrap">
+    <p style="max-width:62ch;margin:0;font-size:17px;line-height:1.55"><b>这里说的应用是什么？</b>一小组用模型处理你文件的操作。改动前会先问，可撤销，并在达到支出上限时停止。</p>
+  </div>
+</section>
+
+<section class="section" id="keystrip" style="padding-top:0;padding-bottom:16px">
+  <div class="wrap">
+    <div class="note-box" style="margin:0"><b>已经有模型密钥？</b><a class="text-link" href="/studio/#key">添加你的密钥</a>。在 Studio 中密钥仅为当前标签页保存在内存里。它绝不写入存储或放进网址，只发给你选择的服务商。还没有密钥：可从 <a class="text-link" href="/get-a-key/openrouter">OpenRouter</a>、<a class="text-link" href="/get-a-key/anthropic">Anthropic</a>、<a class="text-link" href="/get-a-key/openai">OpenAI</a> 或 <a class="text-link" href="/get-a-key/deepseek">DeepSeek</a> 获取。运行现成应用的用例无需密钥。</div>
+  </div>
+</section>
+
+<section class="section" id="why" style="padding-top:0">
+  <div class="wrap">
+    <p style="max-width:62ch;margin:0;font-size:17px;line-height:1.55"><b>为何存在。</b>能操作你的文件或邮件的应用，改动前需要批准、撤销方式和支出上限。Build A Harness 以开源共享部件提供这些，并带有 Studio，可在浏览器中无账户试用小应用。面向想安全试用小型 AI 应用的人，以及想在自己代码中加入批准、撤销和支出限制的开发者。目前是早期 alpha。</p>
+  </div>
+</section>
+
+<section class="section alt" id="aielia">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="section-eyebrow">先看它运行</div>
+        <h2 style="font-size:32px;">试用一个<em>这样做出的应用。</em></h2>
+      </div>
+      <div>
+        <p><b>Aielia</b> 是用这些部件构建的助手。发邮件、改文件或运行命令前它会先问。它免费开源，使用你自己的模型密钥。<span class="st st-ok">现已可用</span></p>
+        <div class="cta-row"><a class="btn" href="https://myaielia.com">试用 Aielia ↗</a></div>
+        <p class="fine" style="margin-top:14px;">Aielia Chat <span class="st st-ok">现已可用</span> · Write <span class="st st-alpha">Alpha</span> · Plan <span class="st st-alpha">Alpha</span> · 例行任务 <span class="st st-alpha">Alpha</span> · 邮件 <span class="st st-dev">开发中</span> · <a class="text-link" href="/zh/apps">关于这些应用</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+{% include zh/footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>
