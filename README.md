@@ -32,7 +32,7 @@ The front page, `/start/*`, studio, safety, telemetry and keys are generated: ed
 
 In short, available today (the roadmap, "What we are building" and "Today vs coming" pages were removed; status is now on each page):
 
-- **Libraries** on npm (`@buildaharness/runtime`, `harness`, `app-node`, `flow-spec`, `app-generator`, `app-exporter`, plus `react` and `canvas`): approval, undo, spending caps, untrusted-content handling, memory rules, the tool loop and a test kit. 296 parts.
+- **Libraries** on npm (`@buildaharness/runtime`, `harness`, `app-node`, `flow-spec`, `app-generator`, `app-exporter`, `memory` (agent memory, usable on its own), plus `react` and `canvas`): approval, undo, spending caps, untrusted-content handling, memory rules, the tool loop and a test kit. 296 parts.
 - **App design file, generator and exporter**: a design file becomes a standalone TypeScript project; exports to LangGraph, CrewAI, Mastra and Microsoft Agent Framework are partial.
 - **Visual canvas** with 29 node types (16 execution + 13 harness); runs locally, 13 services with `docker compose up`.
 - **FlowSpec**, the open JSON format for flows.
