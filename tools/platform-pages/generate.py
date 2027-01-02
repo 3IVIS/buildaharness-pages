@@ -217,6 +217,12 @@ home_body = f"""
   </div>
 </section>
 
+<section class="section" id="what-app" style="padding-top:0;padding-bottom:8px">
+  <div class="wrap">
+    <p style="max-width:62ch;margin:0;font-size:17px;line-height:1.55"><b>What is an app here?</b> A small set of actions that work on your files with a model. It asks before it changes anything, you can undo, and it stops at your spending limit.</p>
+  </div>
+</section>
+
 <section class="section" id="keystrip" style="padding-top:0;padding-bottom:8px">
   <div class="wrap">
     <div class="note-box" style="margin:0"><b>Already have a model key?</b> <a class="text-link" href="/studio/#key">Add your key</a>. {KEY_NOTE_ALPHA} No key yet: get one from <a class="text-link" href="/get-a-key/openrouter">OpenRouter</a>, <a class="text-link" href="/get-a-key/anthropic">Anthropic</a>, <a class="text-link" href="/get-a-key/openai">OpenAI</a> or <a class="text-link" href="/get-a-key/deepseek">DeepSeek</a>. Running the ready-made apps’ cases needs no key.</div>
