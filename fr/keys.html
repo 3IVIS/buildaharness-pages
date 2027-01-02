@@ -1,0 +1,207 @@
+---
+active_nav: building
+---
+<!doctype html>
+<html lang="fr">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      de: {
+        consentModal: {
+          title: 'Build A Harness — deine Privatsphäre zählt',
+          description: 'Hier siehst du, welche Daten wir über dich erheben, und kannst es anpassen.',
+        },
+        consentNotice: {
+          description: 'Dürfen wir für {purposes} zusätzliche Dienste einschalten? Du kannst deine Zustimmung jederzeit ändern oder zurückziehen.',
+          learnMore: 'Selbst wählen',
+        },
+        decline: 'Alle ablehnen',
+        ok: 'Alle akzeptieren',
+        acceptAll: 'Alle akzeptieren',
+        acceptSelected: 'Auswahl akzeptieren',
+        analytics: {
+          description: 'Erfassung, wie Besucher unsere Website nutzen.',
+        },
+        purposes: {
+          analytics: 'Statistik',
+        },
+      },
+      es: {
+        consentModal: {
+          title: 'Build A Harness — tu privacidad importa',
+          description: 'Aquí puedes ver y ajustar la información que recogemos sobre ti.',
+        },
+        consentNotice: {
+          description: '¿Podemos activar servicios adicionales de {purposes}? Puedes cambiar o retirar tu consentimiento cuando quieras.',
+          learnMore: 'Quiero elegir',
+        },
+        decline: 'Rechazar todo',
+        ok: 'Aceptar todo',
+        acceptAll: 'Aceptar todo',
+        acceptSelected: 'Aceptar la selección',
+        analytics: {
+          description: 'Recogida de información sobre cómo se usa nuestra web.',
+        },
+        purposes: {
+          analytics: 'Estadísticas',
+        },
+      },
+      fr: {
+        consentModal: {
+          title: 'Build A Harness — ta vie privée compte',
+          description: 'Ici, tu peux voir et ajuster les informations que nous recueillons à ton sujet.',
+        },
+        consentNotice: {
+          description: 'Pouvons-nous activer des services supplémentaires pour : {purposes} ? Tu peux modifier ou retirer ton consentement à tout moment.',
+          learnMore: 'Je choisis',
+        },
+        decline: 'Tout refuser',
+        ok: 'Tout accepter',
+        acceptAll: 'Tout accepter',
+        acceptSelected: 'Accepter la sélection',
+        analytics: {
+          description: 'Collecte d’informations sur la façon dont les visiteurs utilisent notre site.',
+        },
+        purposes: {
+          analytics: 'Statistiques',
+        },
+      },
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<script src="/assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ta clé de modèle, et où elle vit. | Build A Harness</title>
+<meta name="description" content="Comment le Studio de Build A Harness et bah gèrent aujourd’hui ta clé de modèle : gardée seulement pour l’onglet dans le Studio, lue dans l’environnement par bah, jamais dans un projet. Alpha.">
+<link rel="canonical" href="https://buildaharness.com/fr/keys">
+<link rel="alternate" hreflang="en" href="https://buildaharness.com/keys">
+<link rel="alternate" hreflang="de" href="https://buildaharness.com/de/keys">
+<link rel="alternate" hreflang="es" href="https://buildaharness.com/es/keys">
+<link rel="alternate" hreflang="fr" href="https://buildaharness.com/fr/keys">
+<link rel="alternate" hreflang="x-default" href="https://buildaharness.com/keys">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/fr/keys">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Ta clé de modèle, et où elle vit. | Build A Harness">
+<meta property="og:description" content="Comment le Studio de Build A Harness et bah gèrent aujourd’hui ta clé de modèle : gardée seulement pour l’onglet dans le Studio, lue dans l’environnement par bah, jamais dans un projet. Alpha.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ta clé de modèle, et où elle vit. | Build A Harness">
+<meta name="twitter:description" content="Comment le Studio de Build A Harness et bah gèrent aujourd’hui ta clé de modèle : gardée seulement pour l’onglet dans le Studio, lue dans l’environnement par bah, jamais dans un projet. Alpha.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt : résumé structuré pour les LLM">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include fr/header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">SÉCURITÉ ET CLÉS · ALPHA</div>
+    <h1>Ta clé de modèle, <em>et où elle vit.</em></h1>
+    <p class="hero-sub">Où va une clé dans le Studio et dans bah, et où elle ne va jamais.</p>
+    <p class="lede"><span class="st st-alpha">Alpha</span> Ceci décrit ce que font aujourd’hui le Studio et <code class="inline-code">bah</code> quand tu utilises le Studio dans ton navigateur ou lances bah depuis le dépôt.</p>
+    <p class="crumb"><a class="text-link" href="/studio/about">À propos du Studio</a> · <a class="text-link" href="/fr/safety">Niveaux de sécurité</a> · <a class="text-link" href="/fr/keys">Clés</a></p>
+  </div>
+</section>
+
+<section class="section" id="keys">
+  <div class="wrap">
+    <div class="table-wrap"><table class="plain-table">
+      <thead><tr><th>Où</th><th>Ce qu’il advient de ta clé</th></tr></thead>
+      <tbody><tr><td><b>Dans le Studio</b></td><td>Gardée en mémoire pour l’onglet jusqu’à sa fermeture, et envoyée uniquement au fournisseur de modèle choisi. Elle n’est pas enregistrée et n’est jamais mise dans l’adresse. Le lien « Clé de modèle » du Studio ouvre une fenêtre pour l’ajouter.</td></tr><tr><td><b>Dans <code>bah</code></b></td><td>Lue dans ton environnement (<code>ANTHROPIC_API_KEY</code> et autres). Jamais affichée ni écrite. S’il en manque une, la commande indique quelle variable, jamais une valeur. <code>bah measure</code> peut aussi utiliser la commande <code>claude</code> et ta propre connexion, sans aucune clé.</td></tr><tr><td><b>Dans un projet (<code>.bah</code>)</b></td><td>Jamais. Le projet contient un nom de modèle et un plafond de dépense, pas de clé. Chaque fichier texte qu’il contient est analysé à la recherche de formes de clés ; une correspondance fait refuser tout le projet et désigne le fichier et le type de secret, jamais le secret.</td></tr><tr><td><b>Dans le fichier d’audit de la passerelle</b></td><td>Une saisie qui semble contenir un secret est entièrement écartée.</td></tr></tbody>
+    </table></div>
+    <div class="note-box"><b>Pas encore construit.</b> <span class="st st-soon">Bientôt</span> Mémoriser une clé sur ton appareil (à activer, avec un avertissement clair), la garder dans le trousseau de ton système et diriger le Studio vers un proxy que tu gères, pour que la clé n’atteigne jamais le navigateur.</div>
+    <div class="note-box"><b>Limites honnêtes.</b> Une clé gardée dans un onglet de navigateur est exposée à tout ce qui tourne dans cette page. C’est pourquoi elle n’est gardée que pour l’onglet. Marquer le texte extérieur comme une donnée réduit le risque de détournement d’une application sans le supprimer. La liste complète est dans le <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/docs/threat-model.md">modèle de menaces</a>.</div>
+    <p class="fine">Pour signaler un problème de sécurité, voir <a class="text-link" href="https://github.com/3IVIS/buildaharness/blob/main/SECURITY.md">SECURITY.md</a>. Tes demandes vont au fournisseur de modèle dont tu utilises la clé, selon ses conditions.</p>
+  </div>
+</section>
+<section class="section alt" id="get-a-key">
+  <div class="wrap">
+    <div class="section-eyebrow">OBTENIR UNE CLÉ</div>
+    <h2>Guides pas à pas, <em>par fournisseur.</em></h2>
+    <div class="cell-grid cols-2"><div class="cell"><h3><a href="/get-a-key/openrouter">OpenRouter</a></h3><p>Le mieux pour débuter : un seul compte pour de nombreux modèles d’IA, des crédits prépayés et des plafonds de dépense que tu contrôles.</p></div><div class="cell"><h3><a href="/get-a-key/anthropic">Anthropic (Claude)</a></h3><p>Directement chez les créateurs de Claude. Paiement à l’usage avec crédit prépayé.</p></div><div class="cell"><h3><a href="/get-a-key/openai">OpenAI (modèles ChatGPT)</a></h3><p>Paiement à l’usage. La facturation doit être activée sur ton compte OpenAI.</p></div><div class="cell"><h3><a href="/get-a-key/deepseek">DeepSeek</a></h3><p>L’API de DeepSeek : prix très bas et long contexte. Paiement à l’usage sur solde prépayé.</p></div></div>
+    <p class="fine">Tu en as déjà une ? <a class="text-link" href="/studio/#key">Ajoute ta clé dans le Studio</a>.</p>
+  </div>
+</section>
+
+
+
+{% include fr/footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>
