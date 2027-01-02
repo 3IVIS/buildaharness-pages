@@ -40,6 +40,16 @@ def st(label):
     cls = {'Available today':'ok','Alpha':'alpha','In development':'dev','Coming':'soon'}[label]
     return f'<span class="st st-{cls}">{label}</span>'
 
+# pages with a translation (scripts/translate.py): they load the language choice and name their other versions
+TRANSLATED = tuple('https://buildaharness.com/' + p for p in ('', 'apps', 'keys', 'safety', 'telemetry'))
+LANG_SCRIPT = '<script src="/assets/lang.js"></script>\n'
+
+def alternates(canonical):
+    if canonical not in TRANSLATED:
+        return ''
+    german = canonical.replace('https://buildaharness.com/', 'https://buildaharness.com/de/')
+    return ''.join(f'<link rel="alternate" hreflang="{code}" href="{url}">\n' for code, url in (('en', canonical), ('de', german), ('x-default', canonical)))
+
 def page(path, title, desc, canonical, active, body, jsonld='', extra_js=''):
     out = f"""---
 active_nav: {active}
@@ -49,11 +59,11 @@ active_nav: {active}
 <head>
 {HEAD_COMMON}
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+{LANG_SCRIPT if canonical in TRANSLATED else ''}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canonical}">
-<meta property="og:type" content="website">
+{alternates(canonical)}<meta property="og:type" content="website">
 <meta property="og:url" content="{canonical}">
 <meta property="og:site_name" content="Build A Harness">
 <meta property="og:title" content="{esc(title)}">

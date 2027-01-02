@@ -1,0 +1,157 @@
+---
+active_nav: building
+---
+<!doctype html>
+<html lang="de">
+<head>
+<!-- Klaro Consent Management -->
+<script type="text/javascript">
+  var klaroConfig = {
+    storageMethod: 'cookie',
+    cookieName: 'klaro',
+    cookieExpiresAfterDays: 365,
+    privacyPolicy: '/privacy.html',
+    default: false,
+    mustConsent: false,
+    acceptAll: true,
+    hideDeclineAll: false,
+    hideLearnMore: false,
+    noticeAsModal: false,
+    translations: {
+      de: {
+        consentModal: {
+          title: 'Build A Harness — deine Privatsphäre zählt',
+          description: 'Hier siehst du, welche Daten wir über dich erheben, und kannst es anpassen.',
+        },
+        consentNotice: {
+          description: 'Dürfen wir für {purposes} zusätzliche Dienste einschalten? Du kannst deine Zustimmung jederzeit ändern oder zurückziehen.',
+          learnMore: 'Selbst wählen',
+        },
+        decline: 'Alle ablehnen',
+        ok: 'Alle akzeptieren',
+        acceptAll: 'Alle akzeptieren',
+        acceptSelected: 'Auswahl akzeptieren',
+        analytics: {
+          description: 'Erfassung, wie Besucher unsere Website nutzen.',
+        },
+        purposes: {
+          analytics: 'Statistik',
+        },
+      },
+      en: {
+        consentModal: {
+          title: 'Build A Harness — We value your privacy',
+          description: 'Here you can see and customize the information that we collect about you.',
+        },
+        decline: 'Reject all',
+        ok: 'Accept all',
+        analytics: {
+          description: 'Collection of information about how visitors use our website.',
+        },
+        purposes: {
+          analytics: 'Analytics',
+        },
+      },
+    },
+    services: [
+      {
+        name: 'analytics',
+        title: 'Analytics & Tracking',
+        purposes: ['analytics'],
+        required: false,
+      },
+    ],
+  };
+</script>
+<script defer src="/assets/klaro/v0.7.18/klaro.js" integrity="sha384-KQbnBU8iDt0SMuhtGjj+8HRiRdU9XaOAu96g6LV/RaM/8BGGeRkhD/9wwZd6py8a"></script>
+<!-- Google tag (gtag.js) — loaded only after analytics consent via Klaro above -->
+<script async type="text/plain" data-type="text/javascript" data-name="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-HG3KMR8T0N"></script>
+<script type="text/plain" data-type="text/javascript" data-name="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HG3KMR8T0N');
+</script>
+<meta charset="utf-8">
+<script src="/assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nutzungszähler: aus, solange du nichts anderes sagst. | Build A Harness</title>
+<meta name="description" content="So funktionieren Nutzungszähler im Build-A-Harness-Studio: standardmäßig aus, nur Zähler, auf deinem Gerät, nichts wird gesendet. Alpha.">
+<link rel="canonical" href="https://buildaharness.com/de/telemetry">
+<link rel="alternate" hreflang="en" href="https://buildaharness.com/telemetry">
+<link rel="alternate" hreflang="de" href="https://buildaharness.com/de/telemetry">
+<link rel="alternate" hreflang="x-default" href="https://buildaharness.com/telemetry">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildaharness.com/de/telemetry">
+<meta property="og:site_name" content="Build A Harness">
+<meta property="og:title" content="Nutzungszähler: aus, solange du nichts anderes sagst. | Build A Harness">
+<meta property="og:description" content="So funktionieren Nutzungszähler im Build-A-Harness-Studio: standardmäßig aus, nur Zähler, auf deinem Gerät, nichts wird gesendet. Alpha.">
+<meta property="og:image" content="https://buildaharness.com/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nutzungszähler: aus, solange du nichts anderes sagst. | Build A Harness">
+<meta name="twitter:description" content="So funktionieren Nutzungszähler im Build-A-Harness-Studio: standardmäßig aus, nur Zähler, auf deinem Gerät, nichts wird gesendet. Alpha.">
+<meta name="twitter:image" content="https://buildaharness.com/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="3IVIS">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — strukturierte Zusammenfassung für Sprachmodelle">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site-base.css?v=20261209">
+<link rel="stylesheet" href="/assets/library.css?v=20261221">
+<link rel="stylesheet" href="/assets/site-nav.css">
+
+</head>
+<body>
+
+{% include de/header.html %}
+
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow">NUTZUNGSZÄHLER · ALPHA</div>
+    <h1>Nutzungszähler: <em>aus, solange du nichts anderes sagst.</em></h1>
+    <p class="hero-sub">Was das Studio zählen kann und was es nie tut.</p>
+    <p class="lede"><span class="st st-alpha">Alpha</span> Das Zählen ist aus. Kreuzt du im Studio ein Kästchen an, führt es einfache Zähler auf deinem Gerät. Nichts wird an uns oder sonst jemanden gesendet.</p>
+    <p class="crumb"><a class="text-link" href="/studio/about">Über das Studio</a> · <a class="text-link" href="/de/safety">Sicherheitsstufen</a> · <a class="text-link" href="/de/keys">Schlüssel</a></p>
+  </div>
+</section>
+
+<section class="section" id="rules">
+  <div class="wrap">
+    <ul class="plain-list">
+      <li><b>Standardmäßig aus.</b> Das Studio zählt nichts, bis du auf der Seite „Run“ <b>Keep simple counts on this device</b> ankreuzt.</li>
+      <li><b>Nur Zähler.</b> Gezählt wird ein Name, etwa „Lauf beendet“ oder „Projekt exportiert“, mit dem Namen der Vorlage. Nie ein Dokument, ein Schlüssel, eine Antwort oder der Text einer Anfrage.</li>
+      <li><b>Bleibt auf deinem Gerät.</b> Löschst du die Websitedaten im Browser, sind sie weg.</li>
+      <li><b>Heute wird nirgendwohin etwas gesendet.</b> Es gibt keinen Server dafür.</li>
+    </ul>
+    <div class="note-box"><b>Noch nicht gebaut.</b> <span class="st st-soon">Kommt noch</span> Zähler an uns senden, damit wir sehen, was genutzt wird. Falls wir das bauen, dann nur auf Wunsch, nur Zähler, und jeder wird auf dieser Seite mit seinem Zweck aufgeführt.</div>
+    <p class="fine">Zu den Cookies dieser Website siehe die <a class="text-link" href="/privacy.html">Datenschutzerklärung</a>.</p>
+  </div>
+</section>
+
+
+{% include de/footer.html %}
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.js-copy-cmd');
+  if(!btns.length||!navigator.clipboard)return;
+  btns.forEach(function(btn){
+    var original=btn.innerHTML;
+    btn.addEventListener('click',function(){
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')||btn.textContent.trim()).then(function(){
+        btn.textContent='copied ✓';
+        setTimeout(function(){btn.innerHTML=original;},1600);
+      }).catch(function(){});
+    });
+  });
+})();
+</script>
+
+<script src="/assets/site-nav.js"></script>
+</body>
+</html>
